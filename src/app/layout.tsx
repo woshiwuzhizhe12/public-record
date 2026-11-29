@@ -6,6 +6,7 @@ import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { PersonRail } from "@/components/person-rail";
 import { ScopeSwitch } from "@/components/scope-switch";
+import { ScrollToTop } from "@/components/scroll-to-top";
 import { Providers } from "@/components/providers";
 import "./globals.css";
 
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
           {`try{if(localStorage.getItem("pr-theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}`}
         </Script>
         <Providers>
+          <ScrollToTop />
           <div className="h-[3px] w-full bg-coral" />
           <ScopeSwitch />
           <div className="flex min-h-0 flex-1 flex-col md:flex-row">

@@ -12,7 +12,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { getVideo, scopeFromLocation, scopeHome, scopeTimeline } from "@/data/catalogue";
+import { getVideo, scopeFromLocation, scopeHome, scopeTimeline, type BrowseScope } from "@/data/catalogue";
 import { useI18n, type Lang } from "@/lib/i18n";
 import { useTheme } from "@/components/providers";
 import { cn } from "cn";
@@ -37,7 +37,8 @@ function HeaderBar() {
     company: search.get("company"),
     video: record,
   });
-  const onVideos = pathname === "/" || pathname.startsWith("/v/");
+  const onPosts = pathname === "/" && search.get("view") === "posts";
+  const onVideos = (pathname === "/" || pathname.startsWith("/v/")) && !onPosts;
   const onTimeline = pathname.startsWith("/timeline");
   const onAbout = pathname.startsWith("/about");
 
@@ -56,6 +57,9 @@ function HeaderBar() {
         <nav className="order-3 flex w-full flex-wrap gap-x-5 gap-y-1 text-sm lg:order-none lg:w-auto">
           <NavLink href={scopeHome(scope)} active={onVideos}>
             {t.videos}
+          </NavLink>
+          <NavLink href={postsHome(scope)} active={onPosts}>
+            {t.xPosts}
           </NavLink>
           <NavLink href={scopeTimeline(scope)} active={onTimeline}>
             {t.timeline}
@@ -95,6 +99,11 @@ function HeaderBar() {
       </div>
     </header>
   );
+}
+
+function postsHome(scope: BrowseScope): string {
+  const home = scopeHome(scope);
+  return home.includes("?") ? `${home}&view=posts` : `${home}?view=posts`;
 }
 
 function NavLink({ href, active, children }: { href: string; active: boolean; children: ReactNode }) {

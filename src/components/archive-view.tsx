@@ -14,6 +14,8 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { Thumb, VideoCard } from "@/components/video-card";
 import { catalogueStats, scopeFromLocation, scopeVideoHref, videosFor, videosForCompany, type Video } from "@/data/catalogue";
+import { accountForCompany, accountForPerson, postsFor } from "@/data/x-posts";
+import { XPostsPanel } from "@/components/x-posts-view";
 import {
   countForTag,
   filterVideos,
@@ -26,6 +28,7 @@ import {
   type SortKey,
 } from "@/lib/filter";
 import { formatDate, formatDuration } from "@/lib/format";
+import { accountState, formatCount } from "@/lib/x-posts";
 import { labelForTag, useI18n } from "@/lib/i18n";
 import { cn } from "cn";
 
@@ -137,6 +140,26 @@ export function ArchiveView() {
     router.push(scopeVideoHref(pick.id, scope));
   }
 
+  const showPosts = search.get("view") === "posts";
+  const account = scope.kind === "company" ? accountForCompany(scope.company.slug) : accountForPerson(scope.person.slug);
+  const postState = accountState(account);
+  const postCount = postsFor(account).length;
+
+  function hrefWith(mutate: (params: URLSearchParams) => void) {
+    const params = new URLSearchParams(search.toString());
+    mutate(params);
+    const qs = params.toString();
+    return qs ? `${pathname}?${qs}` : pathname;
+  }
+
+  const videosHref = hrefWith((params) => {
+    params.delete("view");
+    params.delete("only");
+  });
+  const postsHref = hrefWith((params) => {
+    params.set("view", "posts");
+  });
+
   const headline = scope.kind === "company" ? scope.company.headline[lang] : scope.person.headline[lang];
   const lede = scope.kind === "company" ? scope.company.lede[lang] : scope.person.lede[lang];
   const displayName =
@@ -158,14 +181,35 @@ export function ArchiveView() {
           {headline[1]}
         </h1>
         <p className="mt-6 max-w-[46rem] text-[15px] leading-7 text-muted-foreground sm:text-base">{lede}</p>
-        <p className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm">
-          <Stat n={stats.count} label={lang === "zh" ? "条视频" : stats.count === 1 ? "video" : "videos"} />
-          <Stat n={stats.hours} label={lang === "zh" ? "小时" : stats.hours === 1 ? "hour" : "hours"} />
-          <Stat n={stats.chapters} label={t.chaptersStat} />
-          <span className="font-semibold text-foreground">
-            {stats.yearStart}–{stats.yearEnd}
-          </span>
-        </p>
+        <div className="mt-6 inline-flex rounded-full border border-border p-0.5 text-sm" role="group" aria-label={t.fileSection}>
+          <FileLink href={videosHref} active={!showPosts}>
+            {t.videos}
+          </FileLink>
+          <FileLink href={postsHref} active={showPosts}>
+            {t.xPosts}
+          </FileLink>
+        </div>
+        {showPosts ? (
+          <p className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            {postState === "snapshot" ? (
+              <>
+                <Count n={postCount} label={t.xInSnapshot} />
+                {account?.tweetCount != null ? <Count n={account.tweetCount} label={t.xOnAccount} /> : null}
+              </>
+            ) : (
+              <span className="font-semibold text-foreground">{postState === "no-posts" ? t.xNoPostsShort : t.xNoAccountShort}</span>
+            )}
+          </p>
+        ) : (
+          <p className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            <Stat n={stats.count} label={lang === "zh" ? "条视频" : stats.count === 1 ? "video" : "videos"} />
+            <Stat n={stats.hours} label={lang === "zh" ? "小时" : stats.hours === 1 ? "hour" : "hours"} />
+            <Stat n={stats.chapters} label={t.chaptersStat} />
+            <span className="font-semibold text-foreground">
+              {stats.yearStart}–{stats.yearEnd}
+            </span>
+          </p>
+        )}
 
         <section className="mt-8 rounded-2xl border border-[#ffc3ca] bg-[#fff6f7] px-5 py-5 sm:px-6 dark:border-[#ff5c6c]/50 dark:bg-[#241114]">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
@@ -185,6 +229,10 @@ export function ArchiveView() {
         </section>
       </section>
 
+      {showPosts ? (
+        <XPostsPanel scope={scope} displayName={displayName} />
+      ) : (
+      <>
       <div className="sticky top-0 z-30 mt-8 border-b border-border bg-background/95 backdrop-blur-md">
         <div className="mx-auto max-w-[1120px] px-5 py-3 sm:px-8">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
@@ -339,7 +387,34 @@ export function ArchiveView() {
           </div>
         ) : null}
       </div>
+      </>
+      )}
     </div>
+  );
+}
+
+function FileLink({ href, active, children }: { href: string; active: boolean; children: string }) {
+  return (
+    <Link
+      href={href}
+      aria-current={active ? "page" : undefined}
+      className={cn(
+        "rounded-full px-3.5 py-1 font-semibold",
+        active ? "bg-foreground text-background" : "text-muted-foreground hover:text-foreground",
+      )}
+    >
+      {children}
+    </Link>
+  );
+}
+
+function Count({ n, label }: { n: number; label: string }) {
+  const { lang } = useI18n();
+  return (
+    <span>
+      <span className="font-semibold text-foreground tabular-nums">{formatCount(n, lang)}</span>{" "}
+      <span className="text-muted-foreground">{label}</span>
+    </span>
   );
 }
 

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { getVideo, scopeFromLocation, switchScopeHref, type BrowseScope } from "@/data/catalogue";
 import { useI18n } from "@/lib/i18n";
+import { appendPostsView } from "@/lib/x-posts";
 import { cn } from "cn";
 
 export function ScopeSwitch() {
@@ -27,14 +28,18 @@ function ScopeSwitchBar() {
     video,
   });
 
+  const keepPosts = pathname === "/" && search.get("view") === "posts";
+  const personHref = appendPostsView(switchScopeHref("person", scope, video), keepPosts ? "posts" : null, search.get("only"));
+  const companyHref = appendPostsView(switchScopeHref("company", scope, video), keepPosts ? "posts" : null, search.get("only"));
+
   return (
     <div className="border-b border-border">
       <div className="mx-auto flex max-w-[1120px] items-center px-5 py-2 sm:px-8">
         <div className="inline-flex rounded-full border border-border p-0.5 text-sm" role="group" aria-label={`${t.people} / ${t.companies}`}>
-          <ModeLink href={switchScopeHref("person", scope, video)} active={scope.kind === "person"}>
+          <ModeLink href={personHref} active={scope.kind === "person"}>
             {t.people}
           </ModeLink>
-          <ModeLink href={switchScopeHref("company", scope, video)} active={scope.kind === "company"}>
+          <ModeLink href={companyHref} active={scope.kind === "company"}>
             {t.companies}
           </ModeLink>
         </div>

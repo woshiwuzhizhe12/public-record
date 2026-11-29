@@ -1,11 +1,12 @@
 "use client";
 
-import { Suspense, useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { activeCompanies, activePeople, companyHome, getVideo, personHome, scopeFromLocation, type BrowseScope } from "@/data/catalogue";
 import { portraits } from "@/data/portraits";
 import { useI18n, type Lang } from "@/lib/i18n";
+import { appendPostsView } from "@/lib/x-posts";
 import { cn } from "cn";
 
 export function PersonRail() {
@@ -38,6 +39,11 @@ function PersonRailBody() {
   });
   const [pinned, setPinned] = useState<string | null | undefined>(undefined);
   const entries = useMemo(() => entriesFor(scope, lang), [scope, lang]);
+  // Letters are a different alphabet in 简体中文, so a pinned English letter
+  // would open the wrong name. Follow the file that is actually open.
+  useEffect(() => {
+    setPinned(undefined);
+  }, [lang, scope.kind]);
   const currentSlug = scope.kind === "company" ? scope.company.slug : scope.person.slug;
 
   const groups = useMemo(() => {
@@ -57,7 +63,7 @@ function PersonRailBody() {
   const shown = groups.find(([letter]) => letter === shownLetter)?.[1] ?? [];
 
   return (
-    <aside aria-label={scope.kind === "company" ? t.companies : t.personSwitch} className="sticky top-0 z-20 flex max-h-[40vh] shrink-0 flex-col border-b border-border bg-background md:h-screen md:max-h-screen md:w-[4.25rem] md:border-r md:border-b-0 data-[open=true]:md:w-64" data-open={shownLetter ? "true" : "false"}>
+    <aside aria-label={scope.kind === "company" ? t.companies : t.personSwitch} className="sticky top-0 z-20 flex max-h-[40vh] shrink-0 flex-col border-b border-border bg-background md:h-[calc(100dvh-3.5rem)] md:max-h-[calc(100dvh-3.5rem)] md:w-[4.25rem] md:border-r md:border-b-0 data-[open=true]:md:w-64" data-open={shownLetter ? "true" : "false"}>
       <div className="flex gap-1 overflow-x-auto px-2 py-2 md:flex-1 md:flex-col md:overflow-y-auto md:px-2 md:py-4">
         {groups.map(([letter]) => {
           const selected = letter === currentLetter;
@@ -92,7 +98,11 @@ function PersonRailBody() {
               <li key={entry.slug}>
                 <button
                   type="button"
-                  onClick={() => router.push(scope.kind === "company" ? companyHome(entry.slug) : personHome(entry.slug))}
+                  onClick={() => {
+                    const home = scope.kind === "company" ? companyHome(entry.slug) : personHome(entry.slug);
+                    const keepPosts = pathname === "/" && search.get("view") === "posts";
+                    router.push(appendPostsView(home, keepPosts ? "posts" : null, search.get("only")));
+                  }}
                   className={cn(
                     "flex w-full items-center gap-2 rounded-full py-1 pr-3 text-left",
                     selected ? "bg-muted" : "hover:bg-muted",
