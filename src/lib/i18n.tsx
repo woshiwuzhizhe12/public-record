@@ -82,6 +82,7 @@ const copy = {
     xInSnapshot: "in this snapshot",
     xOnAccount: "on the account",
     xNoAccountShort: "No official X account",
+    xUnconfirmedShort: "Official X account not confirmed",
     xNoPostsShort: "Official account, no posts",
     xSnapshotLead:
       "A public snapshot of {fetched} posts. The account has about {total} posts, so this is not a complete archive and not a live feed.",
@@ -94,6 +95,9 @@ const copy = {
       "Snapshot taken {date}. Retweets are excluded. Replies and quote posts are included. A preview, when it loads, is the image X hosts. Opening a post leaves this site.",
     xNoAccountTitle: "No official X account",
     xNoAccountBody: "{name} has no official X account. This page does not add a handle or posts.",
+    xUnconfirmedTitle: "Official X account not confirmed",
+    xUnconfirmedBody:
+      "This file has not confirmed an official X account for {name}. It does not list a handle, a follower count, or any posts.",
     xNoPostsTitle: "This account has not posted",
     xNoPostsBody: "@{handle} is an official account. As of {date} its public post count is 0. This page does not add posts.",
     xUnlistedTitle: "No official account in this snapshot",
@@ -160,7 +164,7 @@ const copy = {
     } as Record<string, string>,
     aboutTitle: "About",
     aboutIntro:
-      "不破不立 is an unofficial index of public appearances. The open files follow Elon Musk, Jensen Huang, Joe Rogan, Steve Jobs, Lisa Su, and Zhang Yiming. Rogan's file is the full-length Joe Rogan Experience and JRE MMA shows posted on his official YouTube channel. Episodes with Musk or Huang also stay on the guest's file. Zhang Yiming’s file has no verified appearance yet. Company files are separate and list official uploads from that company's own channel. The first companies are SpaceX, Tesla, NVIDIA, AMD, and Apple.",
+      "不破不立 is an unofficial index of public appearances. The open files follow Elon Musk, Jensen Huang, Joe Rogan, Steve Jobs, Lisa Su, Zhang Yiming, Naval Ravikant, Charlie Munger, and Warren Buffett. Rogan's file is the full-length Joe Rogan Experience and JRE MMA shows posted on his official YouTube channel. Episodes with Musk, Huang, or Naval also stay on the guest's file. Zhang Yiming’s file has no verified appearance yet. Charlie Munger died on 28 November 2023; his file is a historical archive, like Steve Jobs. Company files are separate and list official uploads from that company's own channel. The first companies are SpaceX, Tesla, NVIDIA, AMD, and Apple.",
     aboutSections: [
       {
         title: "How it is built",
@@ -184,13 +188,13 @@ const copy = {
       {
         title: "Another person",
         paragraphs: [
-          "The catalogue is a list of people plus a list of videos. A video can name more than one person, which is how a Joe Rogan episode stays on both his file and the guest's. The left rail lists the initials of people already in the file. In English the letter is the first letter of the display name. In 简体中文 it is the pinyin initial used on this site: 马斯克 is M, 黄仁勋 is H, 乔·罗根 and 乔布斯 are Q, 苏姿丰 is S, 张一鸣 is Z. Another person is a new entry in that list.",
+          "The catalogue is a list of people plus a list of videos. A video can name more than one person, which is how a Joe Rogan episode stays on both his file and the guest's. The left rail lists the initials of people already in the file. In English the letter is the first letter of the display name. In 简体中文 it is the pinyin initial used on this site: 马斯克 is M, 黄仁勋 is H, 乔·罗根 and 乔布斯 are Q, 苏姿丰 is S, 张一鸣 is Z, 纳瓦尔 is N, 查理·芒格 is C, and 巴菲特 is B. Another person is a new entry in that list.",
         ],
       },
       {
         title: "Official X posts",
         paragraphs: [
-          "Person and company files can also list official public posts from X. The list is a public snapshot stored with this site and loaded from static files, not a complete history and not a live feed. The browser does not call X. Elon Musk’s account has more than a hundred thousand posts; the snapshot is still being filled, and the page shows how many are saved next to that official count. Jensen Huang’s export has no further page, and it is still a snapshot. Steve Jobs and Zhang Yiming have no official X account, so their files say so and do not invent one. Apple’s official account is listed, and as of the snapshot it had not posted.",
+          "Person and company files can also list official public posts from X. The list is a public snapshot stored with this site and loaded from static files, not a complete history and not a live feed. The browser does not call X. Elon Musk’s account has more than a hundred thousand posts; the snapshot is still being filled, and the page shows how many are saved next to that official count. Jensen Huang’s export has no further page, and it is still a snapshot. Steve Jobs, Zhang Yiming, and Charlie Munger have no official X account, so their files say so and do not invent one. Naval Ravikant and Warren Buffett are not confirmed in this snapshot, so their files do not list a handle or posts. Apple’s official account is listed, and as of the snapshot it had not posted.",
           "Each post links to the original on X. This site does not re-host the videos or images. A preview, when one is shown, is loaded from X. Retweets are left out. Replies and quote posts are included. Posts are split by account and year so the Musk file can keep growing. Replacing the snapshot means replacing those static files. The site does not scrape X from the browser.",
         ],
       },
@@ -277,6 +281,7 @@ const copy = {
     xInSnapshot: "在这份快照里",
     xOnAccount: "账号上的总数",
     xNoAccountShort: "没有官方 X 账号",
+    xUnconfirmedShort: "官方 X 账号尚未核实",
     xNoPostsShort: "官方账号，尚无帖子",
     xSnapshotLead: "一份公开快照，共 {fetched} 条。该账号约有 {total} 条帖子，所以这不是完整档案，也不是实时动态。",
     xSnapshotGrowing: "一份仍在增加的公开快照：已保存 {fetched} 条，账号上约有 {total} 条。这不是完整档案，也不是实时动态。",
@@ -286,6 +291,8 @@ const copy = {
     xFetchedNote: "快照时间：{date}。不含转帖，包含回复和引用。预览图由 X 托管，打不开时仍可前往原帖。打开帖子会离开本站。",
     xNoAccountTitle: "没有官方 X 账号",
     xNoAccountBody: "{name}没有官方 X 账号。本页不会补一个用户名，也不会编造帖子。",
+    xUnconfirmedTitle: "官方 X 账号尚未核实",
+    xUnconfirmedBody: "这份档案尚未核实{name}的官方 X 账号。这里不列出用户名或粉丝数，也不收录帖子。",
     xNoPostsTitle: "这个账号还没有发过帖",
     xNoPostsBody: "@{handle} 是官方账号。截至 {date}，公开帖子数为 0。本页不会编造帖子。",
     xUnlistedTitle: "这份快照没有列出官方账号",
@@ -352,7 +359,7 @@ const copy = {
     } as Record<string, string>,
     aboutTitle: "关于",
     aboutIntro:
-      "不破不立是一份非官方的公开出场索引。目前的档案跟随埃隆·马斯克、黄仁勋、乔·罗根、乔布斯、苏姿丰和张一鸣。乔·罗根这份收录他官方 YouTube 频道上的完整 Joe Rogan Experience 和 JRE MMA 节目。与马斯克或黄仁勋的那几期，也仍留在嘉宾自己的档案里。张一鸣这份还没有核对过的公开出场。公司档案是分开的，只收录该公司自己频道上的官方上传。最先列入的是太空探索技术公司、特斯拉、英伟达、超威和苹果。",
+      "不破不立是一份非官方的公开出场索引。目前的档案跟随埃隆·马斯克、黄仁勋、乔·罗根、乔布斯、苏姿丰、张一鸣、纳瓦尔、查理·芒格和巴菲特。乔·罗根这份收录他官方 YouTube 频道上的完整 Joe Rogan Experience 和 JRE MMA 节目。与马斯克、黄仁勋或纳瓦尔的那几期，也仍留在嘉宾自己的档案里。张一鸣这份还没有核对过的公开出场。查理·芒格于 2023 年 11 月 28 日去世；他的档案是一份历史档案，和乔布斯的一样。公司档案是分开的，只收录该公司自己频道上的官方上传。最先列入的是太空探索技术公司、特斯拉、英伟达、超威和苹果。",
     aboutSections: [
       {
         title: "如何做成",
@@ -376,13 +383,13 @@ const copy = {
       {
         title: "下一位人物",
         paragraphs: [
-          "目录由人物列表和视频列表组成。一条视频可以同时属于多位人物，所以乔·罗根的一期节目会同时出现在他和嘉宾的档案里。左侧列出已收录人物的首字母。英文按显示名的首字母；简体中文按本站使用的拼音首字母：马斯克是 M，黄仁勋是 H，乔·罗根和乔布斯是 Q，苏姿丰是 S，张一鸣是 Z。再加一位公众人物，只要在列表里新增一条。",
+          "目录由人物列表和视频列表组成。一条视频可以同时属于多位人物，所以乔·罗根的一期节目会同时出现在他和嘉宾的档案里。左侧列出已收录人物的首字母。英文按显示名的首字母；简体中文按本站使用的拼音首字母：马斯克是 M，黄仁勋是 H，乔·罗根和乔布斯是 Q，苏姿丰是 S，张一鸣是 Z，纳瓦尔是 N，查理·芒格是 C，巴菲特是 B。再加一位公众人物，只要在列表里新增一条。",
         ],
       },
       {
         title: "官方 X 帖子",
         paragraphs: [
-          "人物和公司档案也可以列出 X 上的官方公开帖子。这份列表存在本站的静态文件里，由页面按需读取，不是全部历史，也不是实时动态。浏览器不会去请求 X。仅埃隆·马斯克的账号就超过十万条；这份快照仍在补齐，页面会把已保存的条数和官方公开总数放在一起。黄仁勋的导出没有下一页，但仍然只是快照。乔布斯和张一鸣没有官方 X 账号，档案会直接写明，不会编造。苹果的官方账号有收录，截至这份快照，该账号还没有发过帖。",
+          "人物和公司档案也可以列出 X 上的官方公开帖子。这份列表存在本站的静态文件里，由页面按需读取，不是全部历史，也不是实时动态。浏览器不会去请求 X。仅埃隆·马斯克的账号就超过十万条；这份快照仍在补齐，页面会把已保存的条数和官方公开总数放在一起。黄仁勋的导出没有下一页，但仍然只是快照。乔布斯、张一鸣和查理·芒格没有官方 X 账号，档案会直接写明，不会编造。纳瓦尔和巴菲特的官方账号在这份快照里尚未核实，所以不列出用户名，也不收录帖子。苹果的官方账号有收录，截至这份快照，该账号还没有发过帖。",
           "每条帖子都链到 X 上的原文。本站不转存视频或图片。若显示预览，图片来自 X。转帖不收录。回复和引用帖收录。帖子按账号和年份拆开，马斯克的档案才能继续变大。更新快照是更换这些静态文件，不是在浏览器里抓取 X。",
         ],
       },

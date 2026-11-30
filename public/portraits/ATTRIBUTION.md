@@ -39,3 +39,26 @@ These files are small square crops stored in this repository for the letter-rail
 - Source: https://commons.wikimedia.org/wiki/File:AMD_CEO_Lisa_Su_20130415_cropped.jpg
 - Credit: AMD Global — https://www.flickr.com/photos/amd/16340234721
 - License: CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0
+
+## Naval Ravikant — `naval-ravikant.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:Naval_Ravikant_in_2011_(cropped).jpg
+- Photographer: kris krüg
+- Credit: https://www.flickr.com/photos/kk/5471727779/
+- License: CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0
+- The file here is a tighter square crop of the face from that photograph. This crop is shared under the same license.
+
+## Charlie Munger — `charlie-munger.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:Charlie_Munger_2_(cropped).jpg
+- Photographer: Nick Webb
+- Credit: https://www.flickr.com/photos/nickwebb/4588663010/
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0
+- The file here is a tighter square crop of the face from that photograph.
+
+## Warren Buffett — `warren-buffett.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:Warren_Buffett_in_2010_(cropped).jpg
+- Credit: Official White House photograph — https://www.whitehouse.gov/photos-and-video/video/2011/02/16/2010-presidential-medal-freedom-recipient-warren-buffett
+- License: Public domain (work of the United States government)
+- The file here is that Commons crop, stored at the letter-rail size.

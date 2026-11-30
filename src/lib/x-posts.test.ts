@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readdirSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { describe, it } from "node:test";
 import { accountForCompany, accountForPerson, savedCount, xAccounts, xFetchedAt, xSource, type XPost } from "../data/x-posts.ts";
 import { loadYearPosts, parseYear, POSTS_PAGE_SIZE, shardUrl, sortPosts } from "./x-archive.ts";
@@ -44,6 +44,9 @@ describe("official X snapshot wiring", () => {
         "person:jensen-huang",
         "person:steve-jobs",
         "person:zhang-yiming",
+        "person:charlie-munger",
+        "person:naval-ravikant",
+        "person:warren-buffett",
         "company:spacex",
         "company:tesla",
         "company:nvidia",
@@ -137,6 +140,31 @@ describe("official X snapshot wiring", () => {
     assert.deepEqual(zhang?.years, []);
     assert.equal(accountState(zhang), "no-account");
     assert.equal(accountState(accountForPerson("nobody")), "unlisted");
+
+    const munger = accountForPerson("charlie-munger");
+    assert.equal(munger?.handle, null);
+    assert.equal(munger?.userId, null);
+    assert.equal(munger?.url, null);
+    assert.equal(munger?.followers, null);
+    assert.equal(munger?.tweetCount, null);
+    assert.equal(savedCount(munger), 0);
+    assert.deepEqual(munger?.years, []);
+    assert.equal(accountState(munger), "no-account");
+    assert.match(munger?.note ?? "", /28 November 2023/);
+
+    for (const slug of ["naval-ravikant", "warren-buffett"]) {
+      const account = accountForPerson(slug);
+      assert.equal(account?.handle, null);
+      assert.equal(account?.userId, null);
+      assert.equal(account?.url, null);
+      assert.equal(account?.followers, null);
+      assert.equal(account?.tweetCount, null);
+      assert.equal(account?.fetched, 0);
+      assert.equal(account?.confirmation, "unconfirmed");
+      assert.deepEqual(account?.years, []);
+      assert.equal(savedCount(account), 0);
+      assert.equal(accountState(account), "unconfirmed");
+    }
   });
 
   it("wires companies, including Apple with an empty official account", () => {
@@ -277,6 +305,55 @@ describe("on-demand year files", () => {
     assert.match(attribution, /Zhang Yiming/);
     assert.match(attribution, /CC BY-SA 4\.0/);
     assert.equal(statSync(new URL("../../public/portraits/zhang-yiming.jpg", import.meta.url)).size > 0, true);
+  });
+
+  it("adds Naval, Munger, and Buffett without a second JRE row or invented X posts", () => {
+    const catalogue = readJson(new URL("../data/catalogue.json", import.meta.url)) as {
+      people: Array<{ slug: string; name: string; nameZh: string; active: boolean; letter: { en: string; zh: string } }>;
+      videos: Array<{ id: string; person?: string; people?: string[]; companies?: string[] }>;
+    };
+    const bySlug = new Map(catalogue.people.map((person) => [person.slug, person]));
+    assert.equal(bySlug.get("naval-ravikant")?.nameZh, "纳瓦尔");
+    assert.deepEqual(bySlug.get("naval-ravikant")?.letter, { en: "N", zh: "N" });
+    assert.equal(bySlug.get("charlie-munger")?.nameZh, "查理·芒格");
+    assert.deepEqual(bySlug.get("charlie-munger")?.letter, { en: "C", zh: "C" });
+    assert.equal(bySlug.get("charlie-munger")?.active, true);
+    assert.equal(bySlug.get("warren-buffett")?.nameZh, "巴菲特");
+    assert.deepEqual(bySlug.get("warren-buffett")?.letter, { en: "W", zh: "B" });
+
+    const ids = catalogue.videos.map((video) => video.id);
+    assert.equal(ids.filter((id) => id === "3qHkcs3kG44").length, 1);
+    const jre = catalogue.videos.find((video) => video.id === "3qHkcs3kG44");
+    assert.equal(jre?.person, "joe-rogan");
+    assert.deepEqual(jre?.people, ["joe-rogan", "naval-ravikant"]);
+
+    const visible = (slug: string) =>
+      catalogue.videos.filter((video) => video.person === slug || video.people?.includes(slug)).length;
+    assert.equal(visible("naval-ravikant"), 45);
+    assert.equal(visible("charlie-munger"), 15);
+    assert.equal(visible("warren-buffett"), 12);
+    assert.equal(
+      catalogue.videos.some((video) => video.companies?.includes("berkshire-hathaway")),
+      false,
+    );
+
+    const attribution = readFileSync(new URL("../../public/portraits/ATTRIBUTION.md", import.meta.url), "utf8");
+    assert.match(attribution, /Naval Ravikant/);
+    assert.match(attribution, /CC BY-SA 2\.0/);
+    assert.match(attribution, /Charlie Munger/);
+    assert.match(attribution, /CC BY 2\.0/);
+    assert.match(attribution, /Warren Buffett/);
+    assert.match(attribution, /Public domain/);
+    for (const slug of ["naval-ravikant", "charlie-munger", "warren-buffett"]) {
+      assert.equal(statSync(new URL(`../../public/portraits/${slug}.jpg`, import.meta.url)).size > 0, true);
+      assert.equal(existsSync(new URL(`../../public/x-posts/${slug}`, import.meta.url)), false);
+    }
+    const index = readJson(indexUrl) as { accounts: Array<{ slug: string; handle: string | null; userId: string | null }> };
+    for (const slug of ["naval-ravikant", "charlie-munger", "warren-buffett"]) {
+      const account = index.accounts.find((row) => row.slug === slug);
+      assert.equal(account?.handle, null);
+      assert.equal(account?.userId, null);
+    }
   });
 });
 
