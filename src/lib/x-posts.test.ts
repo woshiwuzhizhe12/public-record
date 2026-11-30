@@ -67,8 +67,8 @@ describe("official X snapshot wiring", () => {
     assert.equal(musk?.handle, "elonmusk");
     assert.equal(musk?.userId, "44196397");
     assert.equal(musk?.tweetCount, 113173);
-    assert.equal(musk?.fetched, 1266);
-    assert.equal(savedCount(musk), 1266);
+    assert.equal(musk?.fetched, 2964);
+    assert.equal(savedCount(musk), 2964);
     assert.equal(musk?.hasNextPage, true);
     assert.equal(accountState(musk), "snapshot");
     assert.equal(isNearComplete(musk!), false);
@@ -76,9 +76,9 @@ describe("official X snapshot wiring", () => {
     assert.deepEqual(
       musk?.years.map((row) => [row.year, row.count]),
       [
-        [2026, 125],
-        [2025, 100],
-        [2024, 100],
+        [2026, 1075],
+        [2025, 525],
+        [2024, 423],
         [2023, 198],
         [2022, 200],
         [2021, 50],
@@ -204,7 +204,7 @@ describe("on-demand year files", () => {
     assert.equal(posts.length, 1);
     assert.equal(posts[0]?.createdAt.slice(0, 4), "2010");
     assert.equal(shardUrl("JensenHuang", 2026, "/public-record"), "/public-record/x-posts/JensenHuang/2026.json");
-    assert.equal(POSTS_PAGE_SIZE < 1266, true);
+    assert.equal(POSTS_PAGE_SIZE < 2964, true);
 
     const loader = readFileSync(new URL("./x-archive.ts", import.meta.url), "utf8");
     assert.equal(loader.includes("api.x.com"), false);
@@ -240,9 +240,12 @@ describe("on-demand year files", () => {
         }
       }
     }
-    assert.equal(ids.size, 1266);
-    assert.equal(replies, 802);
-    assert.equal(original, 464);
+    assert.equal(ids.size, 2964);
+    assert.equal(replies, 1881);
+    assert.equal(original, 1083);
+    const muskPosts = musk.years.flatMap((row) => shardFile("elonmusk", row.year));
+    assert.equal(muskPosts.filter((post) => post.isQuote).length, 659);
+    assert.equal(muskPosts.filter((post) => post.media.length > 0).length, 134);
     assert.equal(parseYear(null, musk.years), 2026);
     assert.equal(parseYear("2011", musk.years), 2011);
     assert.equal(parseYear("1999", musk.years), 2026);
