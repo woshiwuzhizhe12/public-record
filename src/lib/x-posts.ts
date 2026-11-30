@@ -1,12 +1,13 @@
 export type PostKindFilter = "all" | "original" | "replies";
 
-export type XAccountState = "unlisted" | "no-account" | "no-posts" | "snapshot";
+export type XAccountState = "unlisted" | "no-account" | "unconfirmed" | "no-posts" | "snapshot";
 
 type AccountLike = {
   handle: string | null;
   tweetCount: number | null;
   hasNextPage: boolean;
   fetched: number;
+  confirmation?: "unconfirmed" | null;
 };
 
 export type TextPart =
@@ -29,7 +30,7 @@ export function filterPosts<T extends { isReply: boolean }>(posts: readonly T[],
 
 export function accountState(account: AccountLike | undefined): XAccountState {
   if (!account) return "unlisted";
-  if (!account.handle) return "no-account";
+  if (!account.handle) return account.confirmation === "unconfirmed" ? "unconfirmed" : "no-account";
   if (account.tweetCount === 0) return "no-posts";
   return "snapshot";
 }

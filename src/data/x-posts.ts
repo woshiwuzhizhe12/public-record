@@ -51,6 +51,7 @@ export type XAccount = {
   affiliation?: string;
   accountCreated?: string;
   note?: string;
+  confirmation?: "unconfirmed";
 };
 
 type SnapshotFile = {

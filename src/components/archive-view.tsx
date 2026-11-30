@@ -197,7 +197,9 @@ export function ArchiveView() {
                 {account?.tweetCount != null ? <Count n={account.tweetCount} label={t.xOnAccount} /> : null}
               </>
             ) : (
-              <span className="font-semibold text-foreground">{postState === "no-posts" ? t.xNoPostsShort : t.xNoAccountShort}</span>
+              <span className="font-semibold text-foreground">
+                {postState === "no-posts" ? t.xNoPostsShort : postState === "unconfirmed" ? t.xUnconfirmedShort : t.xNoAccountShort}
+              </span>
             )}
           </p>
         ) : (

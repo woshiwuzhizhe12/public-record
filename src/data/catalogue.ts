@@ -1,4 +1,4 @@
-import raw from "./catalogue.json";
+import catalogueFile from "./catalogue.json";
 import { companies, companyBySlug, companySearchAliases, type Company } from "@/data/companies";
 import { periodId } from "@/lib/format";
 import type { Filterable } from "@/lib/filter";
@@ -47,11 +47,37 @@ export type Video = Filterable & {
   extraSearch: string[];
 };
 
-type RawVideo = (typeof raw.videos)[number] & {
-  bilibili?: BilibiliSource | null;
+type RawVideo = {
+  id: string;
+  person: string;
   people?: string[];
   companies?: string[];
+  title: string;
+  channel: string;
+  channelUrl: string;
+  platform: "youtube";
+  date: string;
+  uploadDate: string;
+  dateKind: string;
+  year: number;
+  durationSec: number;
+  topics: string[];
+  format: string;
+  sourceKind: string;
+  dateNote: { en: string; zh: string } | null;
+  chapters: Chapter[];
+  verifiedOn: string;
+  bilibili?: BilibiliSource | null;
 };
+
+type RawCatalogue = {
+  verifiedOn: string;
+  people: Person[];
+  videos: RawVideo[];
+};
+
+// The file is too large for TypeScript to infer the JSON module, so the shape is declared here.
+const raw = catalogueFile as RawCatalogue;
 
 const JRE_ALIASES = ["乔·罗根", "乔罗根", "Joe Rogan", "Rogan", "PowerfulJRE", "JRE"];
 
@@ -85,6 +111,9 @@ function decorate(entry: RawVideo): Video {
     ...(isJre ? JRE_ALIASES : []),
     ...(peopleOnVideo.includes("steve-jobs") ? ["乔布斯", "Steve Jobs"] : []),
     ...(peopleOnVideo.includes("lisa-su") ? ["苏姿丰", "苏资丰", "Lisa Su"] : []),
+    ...(peopleOnVideo.includes("naval-ravikant") ? ["纳瓦尔", "Naval Ravikant"] : []),
+    ...(peopleOnVideo.includes("charlie-munger") ? ["查理·芒格", "芒格", "Charlie Munger"] : []),
+    ...(peopleOnVideo.includes("warren-buffett") ? ["沃伦·巴菲特", "巴菲特", "Warren Buffett"] : []),
     ...companySlugs.flatMap((slug) => companySearchAliases[slug] ?? []),
     ...(bilibili ? [bilibili.title, bilibili.channel, ...bilibili.chapters.map((chapter) => chapter.title)] : []),
   ];

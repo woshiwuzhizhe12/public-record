@@ -65,13 +65,12 @@ export function XPostsPanel({ scope, displayName }: { scope: BrowseScope; displa
     };
   }, [state, account?.handle, year, attempt]);
 
-  if (state === "no-account" || state === "unlisted") {
+  if (state === "no-account" || state === "unlisted" || state === "unconfirmed") {
+    const title = state === "no-account" ? t.xNoAccountTitle : state === "unconfirmed" ? t.xUnconfirmedTitle : t.xUnlistedTitle;
+    const body = state === "no-account" ? t.xNoAccountBody : state === "unconfirmed" ? t.xUnconfirmedBody : t.xUnlistedBody;
     return (
       <div className="mx-auto max-w-[1120px] px-5 py-8 sm:px-8">
-        <EmptyState
-          title={state === "no-account" ? t.xNoAccountTitle : t.xUnlistedTitle}
-          body={fillTemplate(state === "no-account" ? t.xNoAccountBody : t.xUnlistedBody, { name: displayName })}
-        />
+        <EmptyState title={title} body={fillTemplate(body, { name: displayName })} />
       </div>
     );
   }

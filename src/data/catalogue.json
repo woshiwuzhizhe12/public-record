@@ -144,6 +144,78 @@
         "en": "ByteDance’s founder. This unofficial file has no verified public appearance yet, and no official X account. The public page is https://weibo.com/zhangyiming.",
         "zh": "字节跳动创始人。这份非官方档案还没有核对过的公开出场，也没有官方 X 账号。公开页面是 https://weibo.com/zhangyiming 。"
       }
+    },
+    {
+      "slug": "naval-ravikant",
+      "name": "Naval Ravikant",
+      "nameZh": "纳瓦尔",
+      "active": true,
+      "letter": {
+        "en": "N",
+        "zh": "N"
+      },
+      "headline": {
+        "en": [
+          "Naval Ravikant,",
+          "the open file."
+        ],
+        "zh": [
+          "纳瓦尔，",
+          "一份公开档案。"
+        ]
+      },
+      "lede": {
+        "en": "Official Naval podcast episodes and long interviews, kept in one unofficial file. Videos play from the official Naval channel or the interviewer or conference that published them. Shorts, clip cuts, and unofficial re-uploads are left out. Dates and runtimes were checked against YouTube.",
+        "zh": "官方 Naval 播客和长访谈，收在一份非官方档案里。视频在官方 Naval 频道，或发表它们的访谈者和会议频道播放。短视频、剪辑和非官方转载不收录。日期和时长已对照 YouTube 核对。"
+      }
+    },
+    {
+      "slug": "charlie-munger",
+      "name": "Charlie Munger",
+      "nameZh": "查理·芒格",
+      "active": true,
+      "letter": {
+        "en": "C",
+        "zh": "C"
+      },
+      "headline": {
+        "en": [
+          "Charlie Munger,",
+          "the open file."
+        ],
+        "zh": [
+          "查理·芒格，",
+          "一份公开档案。"
+        ]
+      },
+      "lede": {
+        "en": "Daily Journal annual meetings, university conversations, and long interviews, kept in one unofficial file. Charlie Munger died on November 28, 2023; this is a historical archive, like the Steve Jobs file. Berkshire meetings he shared with Warren Buffett also stay on Buffett’s file. Videos play from CNBC, Yahoo Finance, or the university or interviewer that published them. Dates and runtimes were checked against YouTube.",
+        "zh": "Daily Journal 年会、大学对谈和长访谈，收在一份非官方档案里。查理·芒格于 2023 年 11 月 28 日去世；这是一份历史档案，和乔布斯的档案一样。他与沃伦·巴菲特共同出席的伯克希尔股东大会，也仍留在巴菲特的档案中。视频在 CNBC、Yahoo Finance，或发表它们的大学和访谈者频道播放。日期和时长已对照 YouTube 核对。"
+      }
+    },
+    {
+      "slug": "warren-buffett",
+      "name": "Warren Buffett",
+      "nameZh": "巴菲特",
+      "active": true,
+      "letter": {
+        "en": "W",
+        "zh": "B"
+      },
+      "headline": {
+        "en": [
+          "Warren Buffett,",
+          "the open file."
+        ],
+        "zh": [
+          "沃伦·巴菲特，",
+          "一份公开档案。"
+        ]
+      },
+      "lede": {
+        "en": "Berkshire Hathaway annual meetings and long interviews, kept in one unofficial file. Official CNBC Television full-meeting videos start in 2023; earlier authorized meetings live mainly on the CNBC Warren Buffett Archive, which this site cannot embed. Videos here play from CNBC, Yahoo Finance, or the university that published them. Dates and runtimes were checked against YouTube.",
+        "zh": "伯克希尔·哈撒韦股东大会和长访谈，收在一份非官方档案里。CNBC Television 上的完整官方会议录像从 2023 年起；更早的授权录像主要在 CNBC 的沃伦·巴菲特档案中，本站无法嵌入。这里的视频在 CNBC、Yahoo Finance 或发表它们的大学频道播放。日期和时长已对照 YouTube 核对。"
+      }
     }
   ],
   "videos": [
@@ -35266,7 +35338,8 @@
       "id": "3qHkcs3kG44",
       "person": "joe-rogan",
       "people": [
-        "joe-rogan"
+        "joe-rogan",
+        "naval-ravikant"
       ],
       "title": "Joe Rogan Experience #1309 - Naval Ravikant",
       "channel": "PowerfulJRE",
@@ -47139,6 +47212,7000 @@
         }
       ],
       "verifiedOn": "2026-11-25"
+    },
+    {
+      "id": "1-TZqOsVCNM",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "How to Get Rich",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2019-12-25",
+      "uploadDate": "2019-12-25",
+      "dateKind": "upload",
+      "year": 2019,
+      "durationSec": 12937,
+      "topics": [
+        "society"
+      ],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "This official compilation was published on December 25, 2019. The “How to Get Rich” tweetstorm it draws on was posted in 2018.",
+        "zh": "这条官方合集于 2019 年 12 月 25 日发布。它所依据的 “How to Get Rich” 推文串发布于 2018 年。"
+      },
+      "chapters": [
+        {
+          "start": 111,
+          "title": "Seek Wealth, Not Money or Status"
+        },
+        {
+          "start": 420,
+          "title": "Make Abundance for the World"
+        },
+        {
+          "start": 639,
+          "title": "Free Markets Are Intrinsic to Humans"
+        },
+        {
+          "start": 877,
+          "title": "Making Money Isn’t About Luck"
+        },
+        {
+          "start": 1181,
+          "title": "Make Luck Your Destiny"
+        },
+        {
+          "start": 1456,
+          "title": "You Won’t Get Rich Renting Out Your Time"
+        },
+        {
+          "start": 1735,
+          "title": "Live Below Your Means for Freedom"
+        },
+        {
+          "start": 1875,
+          "title": "Give Society What It Doesn’t Know How to Get"
+        },
+        {
+          "start": 2038,
+          "title": "The Internet Has Massively Broadened Career Possibilities"
+        },
+        {
+          "start": 2316,
+          "title": "Play Long-term Games With Long-term People"
+        },
+        {
+          "start": 2676,
+          "title": "Pick Partners With Intelligence, Energy and Integrity"
+        },
+        {
+          "start": 2960,
+          "title": "Partner With Rational Optimists"
+        },
+        {
+          "start": 3284,
+          "title": "Arm Yourself With Specific Knowledge"
+        },
+        {
+          "start": 3664,
+          "title": "Specific Knowledge Is Highly Creative or Technical"
+        },
+        {
+          "start": 3994,
+          "title": "Learn to Sell, Learn to Build"
+        },
+        {
+          "start": 4329,
+          "title": "Read What You Love Until You Love to Read"
+        },
+        {
+          "start": 4617,
+          "title": "The Foundations Are Math and Logic"
+        },
+        {
+          "start": 4815,
+          "title": "There’s No Actual Skill Called “Business”"
+        },
+        {
+          "start": 5145,
+          "title": "Embrace Accountability to Get Leverage"
+        },
+        {
+          "start": 5413,
+          "title": "Take Accountability to Earn Equity"
+        },
+        {
+          "start": 5708,
+          "title": "Labor and Capital Are Old Leverage"
+        },
+        {
+          "start": 5989,
+          "title": "Product and Media are New Leverage"
+        },
+        {
+          "start": 6303,
+          "title": "Product Leverage is Egalitarian"
+        },
+        {
+          "start": 6612,
+          "title": "Pick a Business Model With Leverage"
+        },
+        {
+          "start": 6957,
+          "title": "Example: From Laborer to Entrepreneur"
+        },
+        {
+          "start": 7281,
+          "title": "Judgment Is the Decisive Skill"
+        },
+        {
+          "start": 7667,
+          "title": "Set an Aspirational Hourly Rate"
+        },
+        {
+          "start": 7891,
+          "title": "Work As Hard As You Can"
+        },
+        {
+          "start": 8198,
+          "title": "Be Too Busy to “Do Coffee”"
+        },
+        {
+          "start": 8442,
+          "title": "Keep Redefining What You Do"
+        },
+        {
+          "start": 8565,
+          "title": "Escape Competition Through Authenticity"
+        },
+        {
+          "start": 8901,
+          "title": "Play Stupid Games, Win Stupid Prizes"
+        },
+        {
+          "start": 9057,
+          "title": "Eventually You Will Get What You Deserve"
+        },
+        {
+          "start": 9304,
+          "title": "Reject Most Advice"
+        },
+        {
+          "start": 9479,
+          "title": "A Calm Mind, a Fit Body, a House Full of Love"
+        },
+        {
+          "start": 9725,
+          "title": "There Are No Get Rich Quick Schemes"
+        },
+        {
+          "start": 10006,
+          "title": "Productize Yourself"
+        },
+        {
+          "start": 10120,
+          "title": "Accountability Means Letting People Criticize You"
+        },
+        {
+          "start": 10337,
+          "title": "We Should Eventually Be Working for Ourselves"
+        },
+        {
+          "start": 10602,
+          "title": "Being Ethical Is Long-Term Greedy"
+        },
+        {
+          "start": 10807,
+          "title": "Envy Can Be Useful, or It Can Eat You Alive"
+        },
+        {
+          "start": 11016,
+          "title": "Principal-Agent Problem: Act Like an Owner"
+        },
+        {
+          "start": 11418,
+          "title": "Kelly Criterion: Avoid Ruin"
+        },
+        {
+          "start": 11519,
+          "title": "Schelling Point: Cooperating Without Communicating"
+        },
+        {
+          "start": 11619,
+          "title": "Turn Short-Term Games Into Long-Term Games"
+        },
+        {
+          "start": 11780,
+          "title": "Compounding Relationships Make Life Easier"
+        },
+        {
+          "start": 11929,
+          "title": "Price Discrimination: Charge Some People More"
+        },
+        {
+          "start": 11999,
+          "title": "Consumer Surplus: Getting More Than You Paid For"
+        },
+        {
+          "start": 12047,
+          "title": "Net Present Value: What Future Income Is Worth Today"
+        },
+        {
+          "start": 12109,
+          "title": "Externalities: Calculating the Hidden Costs of Products"
+        },
+        {
+          "start": 12211,
+          "title": "Bonus Material: Finding Time to Invest in Yourself"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "YLFHVye3Q7w",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "How to Angel Invest, Part 1",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2019-11-17",
+      "uploadDate": "2019-11-17",
+      "dateKind": "upload",
+      "year": 2019,
+      "durationSec": 2361,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 173,
+          "title": "Risks, rewards, and timing"
+        },
+        {
+          "start": 334,
+          "title": "Investing versus founding"
+        },
+        {
+          "start": 449,
+          "title": "The importance of tech hubs"
+        },
+        {
+          "start": 638,
+          "title": "Evaluating startup ecosystems"
+        },
+        {
+          "start": 736,
+          "title": "Returns and tax advantages"
+        },
+        {
+          "start": 840,
+          "title": "The new Wall Street"
+        },
+        {
+          "start": 971,
+          "title": "Reinvesting capital"
+        },
+        {
+          "start": 1092,
+          "title": "Deal flow, judgment, and access"
+        },
+        {
+          "start": 1266,
+          "title": "The power of brand"
+        },
+        {
+          "start": 1453,
+          "title": "Strategies for building reputation"
+        },
+        {
+          "start": 1736,
+          "title": "Authentic brand expression"
+        },
+        {
+          "start": 1953,
+          "title": "Specialization versus diversification"
+        },
+        {
+          "start": 2138,
+          "title": "Pre-seed and pro-rata rights"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "VGhR8NVqB3M",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "How to Angel Invest, Part 2",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2020-06-12",
+      "uploadDate": "2020-06-12",
+      "dateKind": "upload",
+      "year": 2020,
+      "durationSec": 2188,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "33plHpo3rzU",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Matt Ridley: How Innovation Works, Part 1",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2020-07-09",
+      "uploadDate": "2020-07-09",
+      "dateKind": "upload",
+      "year": 2020,
+      "durationSec": 1791,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 92,
+          "title": "Ridley's background"
+        },
+        {
+          "start": 172,
+          "title": "How innovation works"
+        },
+        {
+          "start": 311,
+          "title": "Innovation and freedom"
+        },
+        {
+          "start": 370,
+          "title": "Evolutionary innovation"
+        },
+        {
+          "start": 576,
+          "title": "Dispelling invention myths"
+        },
+        {
+          "start": 688,
+          "title": "Collaboration and concentration"
+        },
+        {
+          "start": 829,
+          "title": "The role of ecosystems"
+        },
+        {
+          "start": 1020,
+          "title": "The future of innovation"
+        },
+        {
+          "start": 1210,
+          "title": "Limits to innovation"
+        },
+        {
+          "start": 1312,
+          "title": "Threats from authorities"
+        },
+        {
+          "start": 1460,
+          "title": "Physical vs digital"
+        },
+        {
+          "start": 1666,
+          "title": "Environment and optimism"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "pJSwY1LQRGk",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Matt Ridley: How Innovation Works, Part 2",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2020-07-15",
+      "uploadDate": "2020-07-15",
+      "dateKind": "upload",
+      "year": 2020,
+      "durationSec": 1833,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "sBtuqpNZwio",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Kapil Gupta: Conquering the Mind",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2021-02-19",
+      "uploadDate": "2021-02-19",
+      "dateKind": "upload",
+      "year": 2021,
+      "durationSec": 2448,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 113,
+          "title": "Futility of prescriptions"
+        },
+        {
+          "start": 310,
+          "title": "Utility and performance"
+        },
+        {
+          "start": 414,
+          "title": "Specific knowledge"
+        },
+        {
+          "start": 526,
+          "title": "Murky path to greatness"
+        },
+        {
+          "start": 649,
+          "title": "Societal fictions"
+        },
+        {
+          "start": 783,
+          "title": "Freedom from the mind"
+        },
+        {
+          "start": 944,
+          "title": "Internal problems"
+        },
+        {
+          "start": 1046,
+          "title": "Solving anxiety"
+        },
+        {
+          "start": 1216,
+          "title": "Inspiration vs action"
+        },
+        {
+          "start": 1397,
+          "title": "Self-conflict and truth"
+        },
+        {
+          "start": 1507,
+          "title": "Destinations over journeys"
+        },
+        {
+          "start": 1614,
+          "title": "Concretizing problems"
+        },
+        {
+          "start": 1858,
+          "title": "The power of exposure"
+        },
+        {
+          "start": 2027,
+          "title": "The desire to teach"
+        },
+        {
+          "start": 2209,
+          "title": "Instruments of examination"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "3amLsamhtCg",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Happiness",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2021-03-11",
+      "uploadDate": "2021-03-11",
+      "dateKind": "upload",
+      "year": 2021,
+      "durationSec": 1642,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 95,
+          "title": "Happiness Without Material Comfort Is Playing on Hard Mode"
+        },
+        {
+          "start": 234,
+          "title": "Happiness Is Not Science or Math"
+        },
+        {
+          "start": 322,
+          "title": "Happiness Is a Skill You Can Develop"
+        },
+        {
+          "start": 396,
+          "title": "Desire Is a Contract You Make to Be Unhappy"
+        },
+        {
+          "start": 465,
+          "title": "If You’re So Smart, Why Aren’t You Happy?"
+        },
+        {
+          "start": 637,
+          "title": "Being Unhappy Is Extremely Inefficient"
+        },
+        {
+          "start": 743,
+          "title": "Work the Least for It"
+        },
+        {
+          "start": 857,
+          "title": "The Modern Struggle Is Fighting Weaponized Addiction"
+        },
+        {
+          "start": 955,
+          "title": "Breaking Addiction Is Socially Unacceptable"
+        },
+        {
+          "start": 1061,
+          "title": "Finding Peace from Mind"
+        },
+        {
+          "start": 1190,
+          "title": "Happiness Is Peace in Motion"
+        },
+        {
+          "start": 1337,
+          "title": "The Closer You Are to the Truth, the More Silent You Become Inside"
+        },
+        {
+          "start": 1412,
+          "title": "Groups Search for Consensus, Individuals Search for Truth"
+        },
+        {
+          "start": 1537,
+          "title": "The Path to Peace Is Truth"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "jEmJIA0pEf0",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "The Beginning of Infinity, Part 1",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2021-07-02",
+      "uploadDate": "2021-07-02",
+      "dateKind": "upload",
+      "year": 2021,
+      "durationSec": 3971,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 133,
+          "title": "This Book Changed the Way I Think"
+        },
+        {
+          "start": 251,
+          "title": "Nullius in Verba"
+        },
+        {
+          "start": 385,
+          "title": "Explanations That Reach the Entire Universe"
+        },
+        {
+          "start": 499,
+          "title": "Read the Best 100 Books Over and Over Again"
+        },
+        {
+          "start": 621,
+          "title": "We’re at the Beginning of an Infinity of Knowledge"
+        },
+        {
+          "start": 738,
+          "title": "People Are a Force of Nature"
+        },
+        {
+          "start": 876,
+          "title": "It’s Impossible to Predict the Growth of Knowledge"
+        },
+        {
+          "start": 990,
+          "title": "Humans Are Unique in Our Ability to Understand Things"
+        },
+        {
+          "start": 1056,
+          "title": "Good Explanations Are Acts of Creativity"
+        },
+        {
+          "start": 1155,
+          "title": "Good Explanations Are Hard to Vary"
+        },
+        {
+          "start": 1301,
+          "title": "There Is No End of Science"
+        },
+        {
+          "start": 1428,
+          "title": "There Is No Settled Mathematics"
+        },
+        {
+          "start": 1603,
+          "title": "The Methods of Mathematics Are Fallible"
+        },
+        {
+          "start": 1767,
+          "title": "All Knowledge Is Conjectural"
+        },
+        {
+          "start": 1956,
+          "title": "Is the Universe Discrete or Continuous?"
+        },
+        {
+          "start": 2084,
+          "title": "Every Theory Is Held Inside a Physical Substrate"
+        },
+        {
+          "start": 2187,
+          "title": "We Can’t Prove Most Theorems with Known Physics"
+        },
+        {
+          "start": 2283,
+          "title": "Probability Is Subjective"
+        },
+        {
+          "start": 2409,
+          "title": "Is Light a Particle or a Wave?"
+        },
+        {
+          "start": 2608,
+          "title": "The Multiverse"
+        },
+        {
+          "start": 2710,
+          "title": "We Explain the Seen in Terms of the Unseen"
+        },
+        {
+          "start": 2796,
+          "title": "Science Expands Our Vision of Reality"
+        },
+        {
+          "start": 2888,
+          "title": "Science Is an Error-Correcting Mechanism"
+        },
+        {
+          "start": 3012,
+          "title": "Theories Are Explanations, Not Predictions"
+        },
+        {
+          "start": 3164,
+          "title": "Make Bold Guesses and Weed Out the Failures"
+        },
+        {
+          "start": 3296,
+          "title": "Science Advances One Funeral at a Time"
+        },
+        {
+          "start": 3373,
+          "title": "It’s Rare to Have Competing, Viable, Scientific Theories"
+        },
+        {
+          "start": 3553,
+          "title": "We’re All Equal in Our Infinite Ignorance"
+        },
+        {
+          "start": 3638,
+          "title": "It’s Easy to Extrapolate How Things Will Get Worse"
+        },
+        {
+          "start": 3734,
+          "title": "Pessimism Seems Like an Intellectually Serious Position"
+        },
+        {
+          "start": 3851,
+          "title": "Rational Optimism Is the Way Out"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "0EPuJZWIBJk",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "The Beginning of Infinity, Part 2",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2021-12-22",
+      "uploadDate": "2021-12-22",
+      "dateKind": "upload",
+      "year": 2021,
+      "durationSec": 3173,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 95,
+          "title": "No Truth Can Be Justified"
+        },
+        {
+          "start": 229,
+          "title": "There Can Be No Final Theory of Gravity"
+        },
+        {
+          "start": 423,
+          "title": "Genetic Evolution Was a Prelude to Memetic Evolution"
+        },
+        {
+          "start": 567,
+          "title": "Humans Are Exceptional"
+        },
+        {
+          "start": 705,
+          "title": "We Are Qualitatively Different From Other Species"
+        },
+        {
+          "start": 798,
+          "title": "More Compute Power Doesn’t Produce AGI"
+        },
+        {
+          "start": 895,
+          "title": "It’s Mind Blowing That Our Minds Can’t Be Blown"
+        },
+        {
+          "start": 1049,
+          "title": "Where Are the Aliens?"
+        },
+        {
+          "start": 1113,
+          "title": "Intelligent Species Have Risen Only Once on Planet Earth"
+        },
+        {
+          "start": 1300,
+          "title": "The Probability of Human Existence Is Infinitesimally Small"
+        },
+        {
+          "start": 1383,
+          "title": "If You Can’t Program It, You Haven’t Understood It"
+        },
+        {
+          "start": 1426,
+          "title": "Aliens Might Just Be Too Far Away"
+        },
+        {
+          "start": 1559,
+          "title": "Aliens Would Visit for Knowledge, Not Resources"
+        },
+        {
+          "start": 1699,
+          "title": "Ideas Are the New Oil"
+        },
+        {
+          "start": 1882,
+          "title": "One Einstein Is Worth A Legion Of PhD Drones"
+        },
+        {
+          "start": 1964,
+          "title": "Don’t Rely on Credibility Stamps"
+        },
+        {
+          "start": 2067,
+          "title": "Innovation Requires Decentralization and a Frontier"
+        },
+        {
+          "start": 2241,
+          "title": "The Poverty of Compromise"
+        },
+        {
+          "start": 2418,
+          "title": "Free Markets Provide the Best Feedback"
+        },
+        {
+          "start": 2572,
+          "title": "Making Something Social Destroys the Truth of It"
+        },
+        {
+          "start": 2717,
+          "title": "Groups Never Admit Failure"
+        },
+        {
+          "start": 2844,
+          "title": "Knowledge Makes the Existence of Resources Infinite"
+        },
+        {
+          "start": 2996,
+          "title": "To a Caveman Very Few Things Are Resources"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "g87ZSTomZDY",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Vitalik: Ethereum, Part 1",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2022-04-08",
+      "uploadDate": "2022-04-08",
+      "dateKind": "upload",
+      "year": 2022,
+      "durationSec": 2767,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 22,
+          "title": "Haseeb’s background"
+        },
+        {
+          "start": 163,
+          "title": "Vitalik’s background"
+        },
+        {
+          "start": 422,
+          "title": "A blockchain you can build any app on top of"
+        },
+        {
+          "start": 618,
+          "title": "Eth trades efficiency for transparency"
+        },
+        {
+          "start": 761,
+          "title": "Like plain text, Eth is simple and efficient"
+        },
+        {
+          "start": 788,
+          "title": "Only high-value transactions can afford the blockchain"
+        },
+        {
+          "start": 849,
+          "title": "Doing away with ‘trusted’ third parties"
+        },
+        {
+          "start": 883,
+          "title": "Trading performance for security"
+        },
+        {
+          "start": 983,
+          "title": "‘Impregnable castles made of math’"
+        },
+        {
+          "start": 1016,
+          "title": "Ethereum’s limitations are latency and privacy"
+        },
+        {
+          "start": 1172,
+          "title": "There are ways to get back your privacy"
+        },
+        {
+          "start": 1239,
+          "title": "Can Eth provide a high level of decentralization and a high level of scaling at the same time?"
+        },
+        {
+          "start": 1309,
+          "title": "Sharding leads to more centralization"
+        },
+        {
+          "start": 1440,
+          "title": "Verifiability at the expense of scaling"
+        },
+        {
+          "start": 1511,
+          "title": "How much decentralization is the right amount?"
+        },
+        {
+          "start": 1627,
+          "title": "What happens when subsidies to join nodes disappear?"
+        },
+        {
+          "start": 1698,
+          "title": "Stateless clients make it possible to verify the chain with very little on your hard drive"
+        },
+        {
+          "start": 1732,
+          "title": "Staking culture is difficult to cultivate"
+        },
+        {
+          "start": 1794,
+          "title": "New blockchain players tend to go for minimum viable decentralization"
+        },
+        {
+          "start": 1832,
+          "title": "People don’t value privacy until somebody goes to jail over it"
+        },
+        {
+          "start": 1872,
+          "title": "Eth is ‘simple at the base’"
+        },
+        {
+          "start": 1904,
+          "title": "Social recovery wallets make it easier to be your own bank"
+        },
+        {
+          "start": 1961,
+          "title": "Block space is getting expensive"
+        },
+        {
+          "start": 2015,
+          "title": "There’s not a lot of innovation on Bitcoin, by design"
+        },
+        {
+          "start": 2097,
+          "title": "Blockchain’s ‘free-rider effect’"
+        },
+        {
+          "start": 2134,
+          "title": "Innovation is slowest at Layer 1"
+        },
+        {
+          "start": 2219,
+          "title": "Layer 2 moves faster because it’s permissionless"
+        },
+        {
+          "start": 2245,
+          "title": "What if we froze Layer 1 today?"
+        },
+        {
+          "start": 2337,
+          "title": "Data for computation trade-off"
+        },
+        {
+          "start": 2402,
+          "title": "Benchmarking blockchains apples-to-apples"
+        },
+        {
+          "start": 2503,
+          "title": "Enshrining decentralization"
+        },
+        {
+          "start": 2547,
+          "title": "Tensions between scaling and preserving value"
+        },
+        {
+          "start": 2634,
+          "title": "There will be multiple stores of value"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "CdgjGykrByM",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Vitalik: Ethereum, Part 2",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2022-04-14",
+      "uploadDate": "2022-04-14",
+      "dateKind": "upload",
+      "year": 2022,
+      "durationSec": 1501,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 82,
+          "title": "The Ethereum community"
+        },
+        {
+          "start": 154,
+          "title": "The DAO hack"
+        },
+        {
+          "start": 318,
+          "title": "Vitalik’s finest and worst moments in protocol politics"
+        },
+        {
+          "start": 465,
+          "title": "Becoming a Twitter memelord"
+        },
+        {
+          "start": 539,
+          "title": "Vitalik’s influence on Eth today"
+        },
+        {
+          "start": 638,
+          "title": "It’s getting harder to do big things in Eth"
+        },
+        {
+          "start": 737,
+          "title": "Goals outside Ethereum"
+        },
+        {
+          "start": 900,
+          "title": "Crypto needs the good-natured"
+        },
+        {
+          "start": 1086,
+          "title": "Russia"
+        },
+        {
+          "start": 1191,
+          "title": "Vitalik’s lifestyle"
+        },
+        {
+          "start": 1326,
+          "title": "Closing thoughts"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "euzoOkBUzsQ",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Let Us Not Talk Falsely Now",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2022-04-26",
+      "uploadDate": "2022-04-26",
+      "dateKind": "upload",
+      "year": 2022,
+      "durationSec": 5254,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 87,
+          "title": "‘Web3 is the business model for open source’"
+        },
+        {
+          "start": 198,
+          "title": "Web3 doesn't have to go mainstream to be valuable"
+        },
+        {
+          "start": 353,
+          "title": "Life is a single player game"
+        },
+        {
+          "start": 752,
+          "title": "Be carful mixing the truth with what you want to be true"
+        },
+        {
+          "start": 952,
+          "title": "In the modern world, clarity of thought is everything"
+        },
+        {
+          "start": 1242,
+          "title": "Pseudonymity and accountability"
+        },
+        {
+          "start": 1500,
+          "title": "Read what you love until you love to read"
+        },
+        {
+          "start": 2086,
+          "title": "Physicists get the ultimate feedback from reality"
+        },
+        {
+          "start": 2464,
+          "title": "‘People who converge on the truth converge together’"
+        },
+        {
+          "start": 2557,
+          "title": "‘extraordinary claims require extraordinary evidence’"
+        },
+        {
+          "start": 2772,
+          "title": "Ruthlessly prioritize your time"
+        },
+        {
+          "start": 2969,
+          "title": "Web3 in the developing world"
+        },
+        {
+          "start": 3333,
+          "title": "Being wrong in the digital world doesn't cost as much"
+        },
+        {
+          "start": 3541,
+          "title": "Don’t take on problems you can’t solve"
+        },
+        {
+          "start": 3662,
+          "title": "Knowledge is what makes a resource a resource"
+        },
+        {
+          "start": 3905,
+          "title": "Pessimism is intellectually seductive"
+        },
+        {
+          "start": 4015,
+          "title": "Don’t worship at the alter of credentials"
+        },
+        {
+          "start": 4127,
+          "title": "Be wary of scare tactics"
+        },
+        {
+          "start": 4452,
+          "title": "The ‘final boss’ for crypto is the state"
+        },
+        {
+          "start": 4870,
+          "title": "Crypto is the Internet’s immune response to overregulation"
+        },
+        {
+          "start": 4991,
+          "title": "History will look unkindly on attacks on free speech"
+        },
+        {
+          "start": 5218,
+          "title": "Outro"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "YyxepLfH1ZU",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "David Deutsch: Knowledge Creation and The Human Race, Part 1",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2023-02-12",
+      "uploadDate": "2023-02-12",
+      "dateKind": "upload",
+      "year": 2023,
+      "durationSec": 2631,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 131,
+          "title": "The Human Race"
+        },
+        {
+          "start": 754,
+          "title": "Knowledge Creation"
+        },
+        {
+          "start": 950,
+          "title": "AGI"
+        },
+        {
+          "start": 1410,
+          "title": "Taking Children Seriously"
+        },
+        {
+          "start": 1669,
+          "title": "Good Explanations"
+        },
+        {
+          "start": 2195,
+          "title": "Quantum Computers"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "aQfeYBa1MTk",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "David Deutsch: Knowledge Creation and The Human Race, Part 2",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2023-08-11",
+      "uploadDate": "2023-08-11",
+      "dateKind": "upload",
+      "year": 2023,
+      "durationSec": 2042,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 138,
+          "title": "Creative Guesses"
+        },
+        {
+          "start": 265,
+          "title": "Experiments, Demonstrations, and Measurements"
+        },
+        {
+          "start": 625,
+          "title": "Taking Theories Seriously"
+        },
+        {
+          "start": 958,
+          "title": "New Paradigms"
+        },
+        {
+          "start": 1410,
+          "title": "Foundations of Science"
+        },
+        {
+          "start": 1539,
+          "title": "The Enlightenment"
+        },
+        {
+          "start": 1785,
+          "title": "Misinformation"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "NI1l94sT4oc",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "The Deutsch Files I",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2024-01-11",
+      "uploadDate": "2024-01-11",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 3294,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 128,
+          "title": "Good Science Fiction is Hard to Vary"
+        },
+        {
+          "start": 336,
+          "title": "ChatGPT is Not a Step Towards AGI"
+        },
+        {
+          "start": 815,
+          "title": "Creativity is Fundamentally Impossible to Define"
+        },
+        {
+          "start": 1421,
+          "title": "The Binary of Personhood and Non-Personhood"
+        },
+        {
+          "start": 1926,
+          "title": "David Deutsch’s Life Philosophy"
+        },
+        {
+          "start": 2643,
+          "title": "The Clash of Civilizations"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "I6GNK6BR4E8",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "The Deutsch Files II",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2024-01-26",
+      "uploadDate": "2024-01-26",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 4469,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 296,
+          "title": "The growth of knowledge begins with problems"
+        },
+        {
+          "start": 597,
+          "title": "Problems are clashes between ideas"
+        },
+        {
+          "start": 890,
+          "title": "Evolution is not the survival of the fittest"
+        },
+        {
+          "start": 1606,
+          "title": "Bad philosophy in quantum theory"
+        },
+        {
+          "start": 2021,
+          "title": "Free will is intimately connected with knowledge-creation"
+        },
+        {
+          "start": 2943,
+          "title": "Wealth is not a number, it is a set of transformations"
+        },
+        {
+          "start": 3207,
+          "title": "The principle of optimism"
+        },
+        {
+          "start": 3441,
+          "title": "Constructor Theory"
+        },
+        {
+          "start": 4205,
+          "title": "How to make a better world"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "fizPWAAo-lc",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "The Deutsch Files III",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2024-02-17",
+      "uploadDate": "2024-02-17",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 3559,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 185,
+          "title": "Creativity is not just mixing things together"
+        },
+        {
+          "start": 468,
+          "title": "The superiority of explanatory knowledge"
+        },
+        {
+          "start": 756,
+          "title": "Knowledge laden information is more resilient than any physical object"
+        },
+        {
+          "start": 905,
+          "title": "The problems of cloning people"
+        },
+        {
+          "start": 1163,
+          "title": "Objections to Taking Children Seriously"
+        },
+        {
+          "start": 2297,
+          "title": "“Do what you like” is bad advice"
+        },
+        {
+          "start": 2517,
+          "title": "Creativity versus nature"
+        },
+        {
+          "start": 2872,
+          "title": "Deutsch’s “fanciful” conjectures"
+        },
+        {
+          "start": 3186,
+          "title": "We must give up on the idea of an ultimate explanation"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "WUEUozkGXes",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "The Deutsch Files IV",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2024-10-11",
+      "uploadDate": "2024-10-11",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 5106,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 34,
+          "title": "Connecting the Four Theories into a Unified Whole"
+        },
+        {
+          "start": 198,
+          "title": "Emergence Is Fundamental"
+        },
+        {
+          "start": 510,
+          "title": "Constructor Theory Could Transform Multiple Fields"
+        },
+        {
+          "start": 1366,
+          "title": "Innovation Often Emerges Unexpectedly"
+        },
+        {
+          "start": 1771,
+          "title": "Knowledge Evolves Independently Across Universes"
+        },
+        {
+          "start": 1870,
+          "title": "Anti-Rational Memes Hinder Human Progress"
+        },
+        {
+          "start": 2252,
+          "title": "The West Versus the Rest"
+        },
+        {
+          "start": 2866,
+          "title": "Error-correcting Institutions"
+        },
+        {
+          "start": 3119,
+          "title": "The Bucket Theory of the Mind"
+        },
+        {
+          "start": 4032,
+          "title": "Wokeism and the West"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "SIkf-4r4DuU",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "In the Arena",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2025-10-14",
+      "uploadDate": "2025-10-15",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 2505,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "nav.al dates the episode to October 14, 2025. YouTube lists the upload as October 15, 2025.",
+        "zh": "nav.al 写明这一集在 2025 年 10 月 14 日。YouTube 显示的上传日期是 2025 年 10 月 15 日。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "S8x978NnZSI",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "On Recruiting",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2025-11-08",
+      "uploadDate": "2025-11-08",
+      "dateKind": "upload",
+      "year": 2025,
+      "durationSec": 3123,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 229,
+          "title": "You'll Never Be Able to Hire Anybody Better Than You"
+        },
+        {
+          "start": 405,
+          "title": "Break Every Rule to Get the Best People"
+        },
+        {
+          "start": 619,
+          "title": "It Just Takes a Small Group of People to Create Something Great"
+        },
+        {
+          "start": 896,
+          "title": "Find Undiscovered Talent Before Everyone Else"
+        },
+        {
+          "start": 1144,
+          "title": "Great People Have Taste in Other People"
+        },
+        {
+          "start": 1284,
+          "title": "Every Great Engineer Is Also an Artist"
+        },
+        {
+          "start": 1534,
+          "title": "Early Teams Look Like Cults"
+        },
+        {
+          "start": 1679,
+          "title": "You Can’t Make a Product that is Simple Enough"
+        },
+        {
+          "start": 1837,
+          "title": "The Founder's Personality Is the Company"
+        },
+        {
+          "start": 2085,
+          "title": "Good Teams Throw Away Far More Product Than They Keep"
+        },
+        {
+          "start": 2321,
+          "title": "All New Information Starts as Misinformation"
+        },
+        {
+          "start": 2447,
+          "title": "Geniuses Only"
+        },
+        {
+          "start": 2664,
+          "title": "Practice Your Craft At the Edge of Your Capability"
+        },
+        {
+          "start": 2954,
+          "title": "Curate People"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "sXCKgEl9hBo",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "On Artificial Intelligence",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2026-02-19",
+      "uploadDate": "2026-02-19",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 3126,
+      "topics": [
+        "ai"
+      ],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 133,
+          "title": "Vibe coding is the new product management"
+        },
+        {
+          "start": 409,
+          "title": "Training models is the new coding"
+        },
+        {
+          "start": 613,
+          "title": "Is traditional software engineering dead?"
+        },
+        {
+          "start": 787,
+          "title": "There is no demand for average"
+        },
+        {
+          "start": 852,
+          "title": "The hottest new programming language is English"
+        },
+        {
+          "start": 1116,
+          "title": "AI is adapting to us faster than we are adapting to it"
+        },
+        {
+          "start": 1376,
+          "title": "No entrepreneur is worried about AI taking their job"
+        },
+        {
+          "start": 1606,
+          "title": "The goal is not to have a job"
+        },
+        {
+          "start": 1789,
+          "title": "AIs are not alive"
+        },
+        {
+          "start": 1975,
+          "title": "AI fails the only true test of intelligence"
+        },
+        {
+          "start": 2209,
+          "title": "Early adopters of AI have an enormous edge"
+        },
+        {
+          "start": 2377,
+          "title": "AI meets you exactly where you are"
+        },
+        {
+          "start": 2582,
+          "title": "Always leverage the best intelligence"
+        },
+        {
+          "start": 2677,
+          "title": "If you can't define it, you can't program it"
+        },
+        {
+          "start": 2977,
+          "title": "The solution to AI anxiety is action"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "hTdSU7q5WCo",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "On Vibe Coding",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2026-04-28",
+      "uploadDate": "2026-04-28",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 1777,
+      "topics": [
+        "ai"
+      ],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "lIUEJqIDPcA",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "‘Nothing Ever Happens’ Is Over",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2026-05-04",
+      "uploadDate": "2026-05-04",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 1182,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 254,
+          "title": "You Don’t Need the Explicit Intranet Anymore"
+        },
+        {
+          "start": 415,
+          "title": "May You Live in Interesting Times"
+        },
+        {
+          "start": 640,
+          "title": "Drones Democratize Violence"
+        },
+        {
+          "start": 763,
+          "title": "Biothreats Could Also Get Democratized"
+        },
+        {
+          "start": 909,
+          "title": "AI Interfaces Unlock Hardware"
+        },
+        {
+          "start": 1055,
+          "title": "Optimism Requires Creativity"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "l1DQgwomzxU",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Sell the Truth",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2026-05-11",
+      "uploadDate": "2026-05-11",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 1660,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "v6MWNrVbM4E",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Full Episode: The AI Industrial Revolution",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2026-06-01",
+      "uploadDate": "2026-06-01",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 4202,
+      "topics": [
+        "ai"
+      ],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 87,
+          "title": "AI Software Factories"
+        },
+        {
+          "start": 255,
+          "title": "Waste Tokens, Save Time"
+        },
+        {
+          "start": 347,
+          "title": "Models Instructing Humans"
+        },
+        {
+          "start": 569,
+          "title": "Is Pure Software Dead?"
+        },
+        {
+          "start": 723,
+          "title": "You Don't Get Stuck Anymore"
+        },
+        {
+          "start": 879,
+          "title": "Vibe Coding a Turbine Blade"
+        },
+        {
+          "start": 1087,
+          "title": "Open Source Compounds China's Advantage"
+        },
+        {
+          "start": 1215,
+          "title": "You Always Want the Smartest Model"
+        },
+        {
+          "start": 1364,
+          "title": "Software Still Needs Hands"
+        },
+        {
+          "start": 1483,
+          "title": "Humans Are Becoming Verifiers"
+        },
+        {
+          "start": 1673,
+          "title": "The Regulatory Red Queen Race"
+        },
+        {
+          "start": 1952,
+          "title": "Why There's No Innovation in Healthcare"
+        },
+        {
+          "start": 2209,
+          "title": "We Need a True 50-State Experiment"
+        },
+        {
+          "start": 2431,
+          "title": "China's FDA Is Beating Ours"
+        },
+        {
+          "start": 2617,
+          "title": "Healthcare Is a Communist Society Inside Capitalism"
+        },
+        {
+          "start": 2757,
+          "title": "Sid's Story: N-of-1 Medicine"
+        },
+        {
+          "start": 2869,
+          "title": "Autonomous Infrastructure"
+        },
+        {
+          "start": 3085,
+          "title": "Your Job Is to Train the Agent"
+        },
+        {
+          "start": 3294,
+          "title": "The Next Lord of the Rings"
+        },
+        {
+          "start": 3548,
+          "title": "What's Your Definition of Art?"
+        },
+        {
+          "start": 3900,
+          "title": "Can AI Have New Ideas?"
+        },
+        {
+          "start": 4023,
+          "title": "A Very Large Number of Small Teams"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "6m-ZZBCiiEE",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Riding AGI, AI Anxiety, Who Funded COVID, Defending Taiwan, and California Empire",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2026-07-03",
+      "uploadDate": "2026-07-03",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 4072,
+      "topics": [
+        "ai"
+      ],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 155,
+          "title": "Live in the Future"
+        },
+        {
+          "start": 238,
+          "title": "Will AI Outsmart us?"
+        },
+        {
+          "start": 463,
+          "title": "In the Anthropic Breadline"
+        },
+        {
+          "start": 599,
+          "title": "The Tech Genie Is Out"
+        },
+        {
+          "start": 753,
+          "title": "We Invested in COVID?!"
+        },
+        {
+          "start": 865,
+          "title": "Good Writing Is Novelty"
+        },
+        {
+          "start": 1130,
+          "title": "Living Like It’s 2028"
+        },
+        {
+          "start": 1472,
+          "title": "Truth dot ai"
+        },
+        {
+          "start": 1818,
+          "title": "Does China have the Weights?"
+        },
+        {
+          "start": 2138,
+          "title": "Everyone has AI Anxiety"
+        },
+        {
+          "start": 2372,
+          "title": "Have Your Agent Talk to My Agent"
+        },
+        {
+          "start": 2521,
+          "title": "What if Open Source takes the Lead?"
+        },
+        {
+          "start": 2643,
+          "title": "The Sun is Setting on Google"
+        },
+        {
+          "start": 2880,
+          "title": "Ride the AGI"
+        },
+        {
+          "start": 3046,
+          "title": "Will There be Startups?"
+        },
+        {
+          "start": 3245,
+          "title": "Defending Taiwan"
+        },
+        {
+          "start": 3605,
+          "title": "The California Empire"
+        },
+        {
+          "start": 3686,
+          "title": "If the U.S. Falls"
+        },
+        {
+          "start": 3791,
+          "title": "Universal Basic Robot"
+        },
+        {
+          "start": 3961,
+          "title": "Humans as AI Handlers"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "fdFxfOJW0gg",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Periscope - May 2020",
+      "channel": "Naval",
+      "channelUrl": "https://www.youtube.com/@NavalR",
+      "platform": "youtube",
+      "date": "2021-02-26",
+      "uploadDate": "2021-02-26",
+      "dateKind": "upload",
+      "year": 2020,
+      "durationSec": 4419,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The title dates this Periscope to May 2020. The date shown is when the official Naval channel uploaded this copy, February 26, 2021.",
+        "zh": "标题写明这是 2020 年 5 月的 Periscope。显示的日期是官方 Naval 频道上传这一版的日期：2021 年 2 月 26 日。"
+      },
+      "chapters": [
+        {
+          "start": 97,
+          "title": "Mass hypnosis techniques"
+        },
+        {
+          "start": 159,
+          "title": "Wisdom and investing"
+        },
+        {
+          "start": 210,
+          "title": "Future outlook and pandemic"
+        },
+        {
+          "start": 262,
+          "title": "Money and influence"
+        },
+        {
+          "start": 318,
+          "title": "Geopolitics and drones"
+        },
+        {
+          "start": 362,
+          "title": "Personal lifestyle changes"
+        },
+        {
+          "start": 436,
+          "title": "Interacting with the audience"
+        },
+        {
+          "start": 496,
+          "title": "Reading and knowledge"
+        },
+        {
+          "start": 566,
+          "title": "Tribalism and philosophy"
+        },
+        {
+          "start": 647,
+          "title": "Admiration and envy"
+        },
+        {
+          "start": 730,
+          "title": "Truth and nihilism"
+        },
+        {
+          "start": 819,
+          "title": "Living in the now"
+        },
+        {
+          "start": 882,
+          "title": "Grief and mortality"
+        },
+        {
+          "start": 963,
+          "title": "Meditation techniques"
+        },
+        {
+          "start": 1030,
+          "title": "Investing strategies"
+        },
+        {
+          "start": 1105,
+          "title": "Economic outlook"
+        },
+        {
+          "start": 1181,
+          "title": "Hedging and cash"
+        },
+        {
+          "start": 1280,
+          "title": "Communication and fatherhood"
+        },
+        {
+          "start": 1360,
+          "title": "Regret and self-awareness"
+        },
+        {
+          "start": 1448,
+          "title": "Comedy and career advice"
+        },
+        {
+          "start": 1502,
+          "title": "Artificial intelligence"
+        },
+        {
+          "start": 1573,
+          "title": "Osho and spirituality"
+        },
+        {
+          "start": 1637,
+          "title": "Wealth and politics"
+        },
+        {
+          "start": 1720,
+          "title": "Career and online toxicity"
+        },
+        {
+          "start": 1792,
+          "title": "Twitter engagement"
+        },
+        {
+          "start": 1856,
+          "title": "Freedom and obligations"
+        },
+        {
+          "start": 1927,
+          "title": "Mental freedom"
+        },
+        {
+          "start": 2000,
+          "title": "Financial independence"
+        },
+        {
+          "start": 2051,
+          "title": "Loneliness and yoga"
+        },
+        {
+          "start": 2121,
+          "title": "Self-honesty"
+        },
+        {
+          "start": 2197,
+          "title": "The podcast circuit"
+        },
+        {
+          "start": 2283,
+          "title": "Admirable people"
+        },
+        {
+          "start": 2395,
+          "title": "Reincarnation"
+        },
+        {
+          "start": 2441,
+          "title": "Purpose of life"
+        },
+        {
+          "start": 2530,
+          "title": "Understanding"
+        },
+        {
+          "start": 2620,
+          "title": "Suffering"
+        },
+        {
+          "start": 2696,
+          "title": "Zen and consciousness"
+        },
+        {
+          "start": 2795,
+          "title": "Meditation benefits"
+        },
+        {
+          "start": 2867,
+          "title": "Phantasms"
+        },
+        {
+          "start": 2944,
+          "title": "Audience interaction"
+        },
+        {
+          "start": 3026,
+          "title": "Persuasion and authenticity"
+        },
+        {
+          "start": 3128,
+          "title": "Detachment"
+        },
+        {
+          "start": 3206,
+          "title": "Diet and fitness"
+        },
+        {
+          "start": 3280,
+          "title": "Joe Rogan"
+        },
+        {
+          "start": 3335,
+          "title": "Microdosing and nootropics"
+        },
+        {
+          "start": 3432,
+          "title": "Transcendental meditation"
+        },
+        {
+          "start": 3505,
+          "title": "Mind hacks"
+        },
+        {
+          "start": 3583,
+          "title": "Thinking for yourself"
+        },
+        {
+          "start": 3669,
+          "title": "Society and cooperation"
+        },
+        {
+          "start": 3728,
+          "title": "Risks and habits"
+        },
+        {
+          "start": 3816,
+          "title": "Mentors and habits"
+        },
+        {
+          "start": 3890,
+          "title": "Sleep and productivity"
+        },
+        {
+          "start": 3971,
+          "title": "Investing vs entrepreneurship"
+        },
+        {
+          "start": 4037,
+          "title": "Authors and technical issues"
+        },
+        {
+          "start": 4125,
+          "title": "Marriage and searching"
+        },
+        {
+          "start": 4208,
+          "title": "Success and the simulation"
+        },
+        {
+          "start": 4411,
+          "title": "Closing"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "mGY2To_HW98",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "The Angel Philosopher Naval Ravikant on Reading, Making Decisions, Habits, and the Purpose of Life",
+      "channel": "The Knowledge Project Podcast",
+      "channelUrl": "https://www.youtube.com/@tkppodcast",
+      "platform": "youtube",
+      "date": "2017-02-27",
+      "uploadDate": "2019-08-17",
+      "dateKind": "event",
+      "year": 2017,
+      "durationSec": 7339,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The Knowledge Project interview is widely dated to 2017 (episode 18). The date shown is when The Knowledge Project Podcast uploaded this copy, August 17, 2019.",
+        "zh": "The Knowledge Project 这次访谈普遍记为 2017 年（第 18 期）。显示的日期是 The Knowledge Project Podcast 上传这一版的日期：2019 年 8 月 17 日。"
+      },
+      "chapters": [
+        {
+          "start": 762,
+          "title": "Books / Media Consumption"
+        },
+        {
+          "start": 1060,
+          "title": "Habits"
+        },
+        {
+          "start": 1736,
+          "title": "Happiness"
+        },
+        {
+          "start": 2347,
+          "title": "Values"
+        },
+        {
+          "start": 2734,
+          "title": "Biggest Mistakes"
+        },
+        {
+          "start": 3906,
+          "title": "The Education System"
+        },
+        {
+          "start": 4998,
+          "title": "Making Decisions"
+        },
+        {
+          "start": 6249,
+          "title": "What it takes to be a great founder"
+        },
+        {
+          "start": 6831,
+          "title": "Common mistakes"
+        },
+        {
+          "start": 6955,
+          "title": "The purpose of life"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "-7J-Gwc9pVg",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "The Person I Call Most for Startup Advice — Naval Ravikant",
+      "channel": "Tim Ferriss",
+      "channelUrl": "https://www.youtube.com/@timferriss",
+      "platform": "youtube",
+      "date": "2015-10-29",
+      "uploadDate": "2015-10-29",
+      "dateKind": "upload",
+      "year": 2015,
+      "durationSec": 8189,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 415,
+          "title": "On the intensity of Naval Ravikant"
+        },
+        {
+          "start": 1014,
+          "title": "On uncompromising honesty"
+        },
+        {
+          "start": 1209,
+          "title": "How AngelList and Venture Hacks came to be"
+        },
+        {
+          "start": 1524,
+          "title": "What Naval looks for when deciding to invest in a founder"
+        },
+        {
+          "start": 1959,
+          "title": "Common “wives tales” in venture capital"
+        },
+        {
+          "start": 2214,
+          "title": "What books, outside the startup world, have most improved Naval’s ability to invest?"
+        },
+        {
+          "start": 3109,
+          "title": "Greatest investing hits and misses"
+        },
+        {
+          "start": 3499,
+          "title": "When you think of the successful people, who is the first that comes to mind?"
+        },
+        {
+          "start": 3658,
+          "title": "Meditative practices"
+        },
+        {
+          "start": 4026,
+          "title": "How to replace bad habits with good habits"
+        },
+        {
+          "start": 5089,
+          "title": "On setting stakes and awards"
+        },
+        {
+          "start": 5684,
+          "title": "How to treat your life like a movie"
+        },
+        {
+          "start": 5979,
+          "title": "Overused words and phrases"
+        },
+        {
+          "start": 6199,
+          "title": "Early life education and the importance of “loving to read”"
+        },
+        {
+          "start": 6669,
+          "title": "Advice for his younger self"
+        },
+        {
+          "start": 6760,
+          "title": "Describing the first 60 minutes of each day"
+        },
+        {
+          "start": 7459,
+          "title": "If you could have one billboard anywhere, where would it be and what would it say?"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "I53WciFh6ik",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Naval Ravikant on Happiness Hacks and the 5 Chimps Theory | The Tim Ferriss Show (Podcast)",
+      "channel": "Tim Ferriss",
+      "channelUrl": "https://www.youtube.com/@timferriss",
+      "platform": "youtube",
+      "date": "2016-02-20",
+      "uploadDate": "2016-02-20",
+      "dateKind": "upload",
+      "year": 2016,
+      "durationSec": 3907,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 401,
+          "title": "Thoughts on the AI industry"
+        },
+        {
+          "start": 566,
+          "title": "The future of work"
+        },
+        {
+          "start": 891,
+          "title": "An overview of how Naval would change the education system"
+        },
+        {
+          "start": 1325,
+          "title": "How Naval Ravikant manages conflict and anger"
+        },
+        {
+          "start": 1427,
+          "title": "What insight about life seems obvious to you but not to others"
+        },
+        {
+          "start": 1786,
+          "title": "The books on Naval Ravikant’s Kindle"
+        },
+        {
+          "start": 2323,
+          "title": "What do you do on a regular basis to make your life more efficient?"
+        },
+        {
+          "start": 2455,
+          "title": "More book recommendations"
+        },
+        {
+          "start": 2588,
+          "title": "Money making questions and startup success"
+        },
+        {
+          "start": 2794,
+          "title": "Advice for ambitious 18-year-olds who want to be successful in startups and investing"
+        },
+        {
+          "start": 2932,
+          "title": "Advice for a talented software engineer"
+        },
+        {
+          "start": 3062,
+          "title": "Advice for engineers seeking US visas"
+        },
+        {
+          "start": 3105,
+          "title": "How do you protect your own time while not offending people or damaging relationships"
+        },
+        {
+          "start": 3445,
+          "title": "The best lesson learned from investing"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "HiYo14wylQw",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Naval Ravikant on Happiness, Anxiety, and More",
+      "channel": "Tim Ferriss",
+      "channelUrl": "https://www.youtube.com/@timferriss",
+      "platform": "youtube",
+      "date": "2020-10-16",
+      "uploadDate": "2020-10-16",
+      "dateKind": "upload",
+      "year": 2020,
+      "durationSec": 7295,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 370,
+          "title": "Does Naval still agree to do this podcast — in spite of declining to appear as a guest on others — in hopes of capturing Podcast of the Year laurels that were snatched from his grasp by Jamie Foxx the first time around?"
+        },
+        {
+          "start": 482,
+          "title": "Who is the person currently featured in Naval’s Twitter profile, and how has he inspired us (and countless others)?"
+        },
+        {
+          "start": 692,
+          "title": "Why there’s no such thing as science with a capital S, and what Nassim Taleb recently said about what he considers to be the opposite of education, and what it’s easier to macro than micro."
+        },
+        {
+          "start": 1023,
+          "title": "The problems that arise — in humans and in AI — when jargon masquerades as knowledge, and where the most practical life lessons are really learned."
+        },
+        {
+          "start": 1498,
+          "title": "How to get rich (without getting lucky)."
+        },
+        {
+          "start": 2007,
+          "title": "In what ways has Naval’s own journey followed the aforementioned tenets of getting rich without getting lucky, and why are get-rich-quick schemes for losers?"
+        },
+        {
+          "start": 2350,
+          "title": "Where do most of Naval’s personal, pithy tweets take form? Example: “Imagine how effective you would be if you weren’t anxious all the time.”"
+        },
+        {
+          "start": 2697,
+          "title": "How has Naval learned to cope with and take control of his own anxiety?"
+        },
+        {
+          "start": 2938,
+          "title": "What should proper meditation give us the power to do?"
+        },
+        {
+          "start": 3079,
+          "title": "The philosophers Naval reads before he goes to bed."
+        },
+        {
+          "start": 3145,
+          "title": "How Naval tries to process the thoughts that go through his head when he’s meditating."
+        },
+        {
+          "start": 3290,
+          "title": "What Naval’s daily meditation practice typically looks like, and why he considers it “sheer joy” even if he can’t explain in words exactly what “it” is."
+        },
+        {
+          "start": 3475,
+          "title": "Where might someone interested in checking out the philosophy that inspires Naval begin?"
+        },
+        {
+          "start": 3582,
+          "title": "Naval and I agree that the reading of philosophy is especially effective as a way to counter the toxic effects of social media and current events."
+        },
+        {
+          "start": 3717,
+          "title": "“Crypto stablecoins: choose between blowup risk, censorship risk, and fraud risk.” What does this recent, cryptic tweet from Naval mean, and why does Naval believe that cryptocurrency has the potential to be “a whole new casino that’s better than Wall Street” in decentralized finance?"
+        },
+        {
+          "start": 4227,
+          "title": "How might an absolute beginner make an informed entrance into the world of cryptocurrency?"
+        },
+        {
+          "start": 4632,
+          "title": "How might cryptocurrency be utilized in the real world for practical purposes like paying rent, buying food, or hiring a contractor to put a new deck on your house?"
+        },
+        {
+          "start": 4906,
+          "title": "What does Naval see as the future of cryptocurrency as it gets adopted more and more by mainstream investors?"
+        },
+        {
+          "start": 5406,
+          "title": "What does all truly effective self-help boil down to?"
+        },
+        {
+          "start": 5507,
+          "title": "If the modern Devil is cheap dopamine, what was the ancient Devil? Some musings on the compound interest of long-term thinking."
+        },
+        {
+          "start": 5774,
+          "title": "Why it’s important to forge relationships with people who don’t make your interactions seem like a job. Or, as the Navalmanack says, “The first rule of handling conflict is: don’t hang around people who constantly engage in conflict.”"
+        },
+        {
+          "start": 6022,
+          "title": "The reason to win the game is so that you can be free of it. But what is the game, what does it take to be free from it, and is the key in realizing that not wanting something is as good as having it?"
+        },
+        {
+          "start": 6368,
+          "title": "This quote from Richard Feynman reminds me of Naval: “The first principle is that you must not fool yourself, and you are the easiest person to fool.” How does Naval strive to ensure he’s not fooling himself, and what did he learn from a guy named Craig in Thailand about choosing happiness?"
+        },
+        {
+          "start": 6856,
+          "title": "Parting thoughts."
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "DlNDYMNJ5zQ",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Chris Dixon and Naval Ravikant — The Wonders of Web3 And Much More | The Tim Ferriss Show",
+      "channel": "Tim Ferriss",
+      "channelUrl": "https://www.youtube.com/@timferriss",
+      "platform": "youtube",
+      "date": "2021-10-30",
+      "uploadDate": "2021-10-30",
+      "dateKind": "upload",
+      "year": 2021,
+      "durationSec": 9122,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 464,
+          "title": "What smart people do"
+        },
+        {
+          "start": 1022,
+          "title": "Evolution of Bitcoin."
+        },
+        {
+          "start": 1220,
+          "title": "What are Web1, Web2, and Web3?"
+        },
+        {
+          "start": 1621,
+          "title": "The real promise of Web3."
+        },
+        {
+          "start": 2513,
+          "title": "What gives digital assets value?"
+        },
+        {
+          "start": 3007,
+          "title": "How Web3 rewards creatives"
+        },
+        {
+          "start": 4055,
+          "title": "Gall’s Law and the future of gaming."
+        },
+        {
+          "start": 4127,
+          "title": "Web 3 deep dive"
+        },
+        {
+          "start": 4958,
+          "title": "Computer science and hill climbing"
+        },
+        {
+          "start": 5201,
+          "title": "Decentralization still in its early days."
+        },
+        {
+          "start": 5560,
+          "title": "Cryptocurrencies and politics"
+        },
+        {
+          "start": 6428,
+          "title": "Streamlining philanthropy"
+        },
+        {
+          "start": 6904,
+          "title": "Most gifted books."
+        },
+        {
+          "start": 7209,
+          "title": "DAOs"
+        },
+        {
+          "start": 7434,
+          "title": "A disclaimer: not financial advice!"
+        },
+        {
+          "start": 7677,
+          "title": "NFTs deep dive"
+        },
+        {
+          "start": 8361,
+          "title": "Don’t get NFTs? Consider the sneaker."
+        },
+        {
+          "start": 8531,
+          "title": "Friends with Benefits and other DAOs."
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "3FA3UjA0igY",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Nick Szabo — The Quiet Master of Cryptocurrency | Co-Hosted by Naval Ravikant | The Tim Ferriss Show",
+      "channel": "Tim Ferriss",
+      "channelUrl": "https://www.youtube.com/@timferriss",
+      "platform": "youtube",
+      "date": "2017-08-11",
+      "uploadDate": "2017-08-11",
+      "dateKind": "upload",
+      "year": 2017,
+      "durationSec": 9268,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 485,
+          "title": "How Nick and Naval met."
+        },
+        {
+          "start": 647,
+          "title": "What is cryptocurrency?"
+        },
+        {
+          "start": 708,
+          "title": "Nick’s early interest in cryptocurrencies"
+        },
+        {
+          "start": 776,
+          "title": "What is cryptography?"
+        },
+        {
+          "start": 944,
+          "title": "Benefits of cryptocurrency"
+        },
+        {
+          "start": 1033,
+          "title": "Why it's important"
+        },
+        {
+          "start": 1063,
+          "title": "What is a blockchain?"
+        },
+        {
+          "start": 1131,
+          "title": "A brief history of currency."
+        },
+        {
+          "start": 1439,
+          "title": "What makes money valuable?"
+        },
+        {
+          "start": 1613,
+          "title": "Bitcoin is to computers what quantum mechanics is to physics"
+        },
+        {
+          "start": 1845,
+          "title": "What is a smart contract?"
+        },
+        {
+          "start": 1904,
+          "title": "“Wet” versus “dry” code"
+        },
+        {
+          "start": 2016,
+          "title": "The vending machine as a smart contract"
+        },
+        {
+          "start": 2157,
+          "title": "Multisig transactions"
+        },
+        {
+          "start": 2516,
+          "title": "What are Initial Coin Offerings?"
+        },
+        {
+          "start": 2580,
+          "title": "Inevitable market bubbles"
+        },
+        {
+          "start": 2740,
+          "title": "Common cryptocurrency misconceptions"
+        },
+        {
+          "start": 2990,
+          "title": "What makes Bitcoin unique?"
+        },
+        {
+          "start": 3080,
+          "title": "The innovation of BitGold"
+        },
+        {
+          "start": 3222,
+          "title": "What is proof of work?"
+        },
+        {
+          "start": 3604,
+          "title": "Computational inefficiency, social scalability."
+        },
+        {
+          "start": 3902,
+          "title": "Regulating cryptocurrencies out of existence"
+        },
+        {
+          "start": 4235,
+          "title": "How do people accidentally lose their Bitcoins?"
+        },
+        {
+          "start": 4373,
+          "title": "What is Ethereum?"
+        },
+        {
+          "start": 4648,
+          "title": "Cultural disconnects"
+        },
+        {
+          "start": 4745,
+          "title": "Traditional finance"
+        },
+        {
+          "start": 4840,
+          "title": "Learning more about cryptocurrencies"
+        },
+        {
+          "start": 4985,
+          "title": "On the possibility of widespread use of Bitcoin"
+        },
+        {
+          "start": 5334,
+          "title": "On charlatans"
+        },
+        {
+          "start": 5820,
+          "title": "Common cryptocurrency problems"
+        },
+        {
+          "start": 6383,
+          "title": "\"Unenumerated” and the Ninth Amendment"
+        },
+        {
+          "start": 6564,
+          "title": "What is quantum thought?"
+        },
+        {
+          "start": 6652,
+          "title": "Practicing quantum thought"
+        },
+        {
+          "start": 6894,
+          "title": "Pascal’s scams and Nassim Taleb’s Black Swan"
+        },
+        {
+          "start": 7086,
+          "title": "Preparing for The Singularity”"
+        },
+        {
+          "start": 7255,
+          "title": "On what to worry about"
+        },
+        {
+          "start": 7409,
+          "title": "Privacy leaks"
+        },
+        {
+          "start": 7490,
+          "title": "What makes certain cryptocurrencies appreciate?"
+        },
+        {
+          "start": 7951,
+          "title": "Why Singularity and Simulation hypotheses are mutually exclusive"
+        },
+        {
+          "start": 8080,
+          "title": "On focus"
+        },
+        {
+          "start": 8228,
+          "title": "Why future generations will probably handle social media better than we do today."
+        },
+        {
+          "start": 8442,
+          "title": "Favorite books?"
+        },
+        {
+          "start": 8561,
+          "title": "What high school class would Nick teach?"
+        },
+        {
+          "start": 8682,
+          "title": "What does Nick plan on writing about in the near future?"
+        },
+        {
+          "start": 8807,
+          "title": "What would Nick’s billboard say?"
+        },
+        {
+          "start": 8835,
+          "title": "Parting thoughts."
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "FfWbcrObpUY",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "David Deutsch and Naval Ravikant — The Fabric of Reality",
+      "channel": "Tim Ferriss",
+      "channelUrl": "https://www.youtube.com/@timferriss",
+      "platform": "youtube",
+      "date": "2023-03-24",
+      "uploadDate": "2023-03-24",
+      "dateKind": "upload",
+      "year": 2023,
+      "durationSec": 6499,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 483,
+          "title": "The impact The Fabric of Reality and The Beginning of Infinity have had on Naval."
+        },
+        {
+          "start": 607,
+          "title": "The four strands."
+        },
+        {
+          "start": 784,
+          "title": "Dispelling common misconceptions about science."
+        },
+        {
+          "start": 1166,
+          "title": "How does knowledge grow?"
+        },
+        {
+          "start": 1466,
+          "title": "The benefits of understanding the four strands."
+        },
+        {
+          "start": 1967,
+          "title": "How quantum computing arose from trying to test a multiverse theory."
+        },
+        {
+          "start": 2260,
+          "title": "What a good explanation looks like."
+        },
+        {
+          "start": 2563,
+          "title": "How do conjecture and criticism give us a basis for optimism?"
+        },
+        {
+          "start": 2918,
+          "title": "Translating knowledge into action."
+        },
+        {
+          "start": 3080,
+          "title": "Artificial intelligence (AI) vs. artificial general intelligence (AGI)."
+        },
+        {
+          "start": 3414,
+          "title": "AGI is people! But how do we ensure it’ll be good people?"
+        },
+        {
+          "start": 3783,
+          "title": "What’s taking AGI so long to get here?"
+        },
+        {
+          "start": 4139,
+          "title": "Chemical scum that dream of distant quasars."
+        },
+        {
+          "start": 4667,
+          "title": "Are humans central to the universe, or just a sideshow?"
+        },
+        {
+          "start": 4817,
+          "title": "Wealth and resources."
+        },
+        {
+          "start": 5130,
+          "title": "Recommended thinkers."
+        },
+        {
+          "start": 5285,
+          "title": "Taking Children Seriously, ToKCast, Critical Rationalists, and Popper 101."
+        },
+        {
+          "start": 5515,
+          "title": "David’s most interesting problems right now."
+        },
+        {
+          "start": 5964,
+          "title": "Parting thoughts."
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "10Wkb7hD0cU",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Naval Ravikant and Nick Kokonas — The Tim Ferriss Show",
+      "channel": "Tim Ferriss",
+      "channelUrl": "https://www.youtube.com/@timferriss",
+      "platform": "youtube",
+      "date": "2024-05-18",
+      "uploadDate": "2024-05-18",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 11814,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 290,
+          "title": "Notes about this supercombo format."
+        },
+        {
+          "start": 369,
+          "title": "Enter Naval Ravikant."
+        },
+        {
+          "start": 381,
+          "title": "On uncompromising honesty."
+        },
+        {
+          "start": 501,
+          "title": "What Naval looks for when deciding to invest in a founder."
+        },
+        {
+          "start": 679,
+          "title": "Recommended reading from outside the startup world."
+        },
+        {
+          "start": 1134,
+          "title": "Who Naval considers successful."
+        },
+        {
+          "start": 1278,
+          "title": "Cultivating non-judgmental awareness."
+        },
+        {
+          "start": 1584,
+          "title": "How to replace bad habits with good habits."
+        },
+        {
+          "start": 1787,
+          "title": "Naval's advice for his younger self."
+        },
+        {
+          "start": 1937,
+          "title": "Naval's billboard."
+        },
+        {
+          "start": 2162,
+          "title": "Enter Nick Kokonas."
+        },
+        {
+          "start": 2181,
+          "title": "Is pressure Nick's default setting, or are perceived risks an illusion?"
+        },
+        {
+          "start": 2231,
+          "title": "How do behavioral economics and Richard Thaler influence Nick's approach?"
+        },
+        {
+          "start": 2514,
+          "title": "Nick's transition from philosophy to finance; was philosophy an asset?"
+        },
+        {
+          "start": 2579,
+          "title": "Why Nick's professor gave him shorter assignments than classmates."
+        },
+        {
+          "start": 2713,
+          "title": "Nick's introduction to trading; dumbing down academics for clerk job."
+        },
+        {
+          "start": 2818,
+          "title": "Why philosophy majors often become traders."
+        },
+        {
+          "start": 2855,
+          "title": "Why Nick is glad he didn't pursue an MBA in 1992."
+        },
+        {
+          "start": 2937,
+          "title": "Why Nick thinks his professor singled him out from his peers."
+        },
+        {
+          "start": 3188,
+          "title": "Recommended books for aspiring entrepreneurs without philosophy background."
+        },
+        {
+          "start": 3467,
+          "title": "Did being a Merc clerk meet Nick's expectations?"
+        },
+        {
+          "start": 3618,
+          "title": "How Nick followed his father's entrepreneurial model in trading."
+        },
+        {
+          "start": 3894,
+          "title": "Why Nick left his mentor after a year to start his own company."
+        },
+        {
+          "start": 3957,
+          "title": "How Nick and employees trained to quicken mental agility for trading."
+        },
+        {
+          "start": 4113,
+          "title": "The moment Nick realized he could thrive in trading."
+        },
+        {
+          "start": 4158,
+          "title": "Recommended resources for becoming a better investor."
+        },
+        {
+          "start": 4298,
+          "title": "Nick seeks out \"high, small hoops\" for investment risks."
+        },
+        {
+          "start": 4456,
+          "title": "Do businesses fail due to difficult model or lack of due diligence?"
+        },
+        {
+          "start": 4631,
+          "title": "When and why Nick decided to enter the restaurant business."
+        },
+        {
+          "start": 4722,
+          "title": "The dinner leading to Nick and Grant Achatz's partnership."
+        },
+        {
+          "start": 5288,
+          "title": "Why Nick chose to open a restaurant out of many risky options."
+        },
+        {
+          "start": 5449,
+          "title": "How Nick spots talent early that others notice late."
+        },
+        {
+          "start": 5663,
+          "title": "Questioning restaurant conventions like candles and white tablecloths."
+        },
+        {
+          "start": 5845,
+          "title": "A now-famous chef was Alinea's first customer."
+        },
+        {
+          "start": 5899,
+          "title": "Nick and Grant wouldn't let designers override their ideas."
+        },
+        {
+          "start": 5943,
+          "title": "How Nick contributed effectively as a restaurant industry newcomer."
+        },
+        {
+          "start": 6246,
+          "title": "Grant's cancer diagnosis; writing a book and revolutionizing reservations."
+        },
+        {
+          "start": 6344,
+          "title": "Traditional restaurant reservation systems and Nick's improvements."
+        },
+        {
+          "start": 7053,
+          "title": "Bickering at press dinner; avoiding Next becoming \"Disneyland of cuisine.\""
+        },
+        {
+          "start": 7350,
+          "title": "Reservation software problems; variable pricing based on day of week."
+        },
+        {
+          "start": 7564,
+          "title": "The moment Nick realized \"This is the best thing I've ever built.\""
+        },
+        {
+          "start": 7677,
+          "title": "Why the reservation system's rewards were worth the asymmetric risks."
+        },
+        {
+          "start": 7832,
+          "title": "Using Marimekko charts to visualize restaurant and sponsorship data."
+        },
+        {
+          "start": 8233,
+          "title": "The next industry Nick wants to disrupt: truffles."
+        },
+        {
+          "start": 8351,
+          "title": "Illuminating black boxes."
+        },
+        {
+          "start": 8800,
+          "title": "Self-selection of job roles; how Nick's hiring process has changed."
+        },
+        {
+          "start": 9137,
+          "title": "Systems Nick uses to cope with a lot of email."
+        },
+        {
+          "start": 9479,
+          "title": "Importance of engaging on social media, even if unable to respond to all."
+        },
+        {
+          "start": 9591,
+          "title": "What \"puzzle\" filters and mini-hurdles in correspondence accomplish."
+        },
+        {
+          "start": 9652,
+          "title": "Comparing similarities between the music and publishing industries."
+        },
+        {
+          "start": 10211,
+          "title": "The agency problem as another black box."
+        },
+        {
+          "start": 10514,
+          "title": "The Hembergers, The Alinea Project, and the upcoming independent Aviary Book."
+        },
+        {
+          "start": 10918,
+          "title": "A brief discussion about cocktails."
+        },
+        {
+          "start": 11158,
+          "title": "Books Nick has gifted most and how he personalizes gifts."
+        },
+        {
+          "start": 11306,
+          "title": "Nick's billboard."
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "2bZSzObqAjE",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Naval Ravikant and Aaron Stupple — How to Raise a Sovereign Child",
+      "channel": "Tim Ferriss",
+      "channelUrl": "https://www.youtube.com/@timferriss",
+      "platform": "youtube",
+      "date": "2025-01-18",
+      "uploadDate": "2025-01-18",
+      "dateKind": "upload",
+      "year": 2025,
+      "durationSec": 10980,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 96,
+          "title": "Who is Aaron, and what makes him qualified to dispense parenting advice?"
+        },
+        {
+          "start": 436,
+          "title": "Taking Children Seriously (TCS) and The Sovereign Child philosophies."
+        },
+        {
+          "start": 694,
+          "title": "The David Deutsch influence on these tenets."
+        },
+        {
+          "start": 1015,
+          "title": "Supporting evidence and long-term case studies."
+        },
+        {
+          "start": 1289,
+          "title": "Ways Naval and Aaron have incorporated these philosophies into their own parenting."
+        },
+        {
+          "start": 1552,
+          "title": "How rules work while parenting for freedom-maximizing."
+        },
+        {
+          "start": 1885,
+          "title": "Why building knowledge beats coercion."
+        },
+        {
+          "start": 2258,
+          "title": "Non-negotiables."
+        },
+        {
+          "start": 2433,
+          "title": "Is this method of parenting only accessible to the educated elite?"
+        },
+        {
+          "start": 2700,
+          "title": "Handling sibling conflict."
+        },
+        {
+          "start": 2944,
+          "title": "How do freedom-maximized kids adapt to an adulthood of endless societal rules?"
+        },
+        {
+          "start": 3212,
+          "title": "When kids present counter-accountability."
+        },
+        {
+          "start": 3321,
+          "title": "One tool does not fix all."
+        },
+        {
+          "start": 3503,
+          "title": "Putting mistakes to good use."
+        },
+        {
+          "start": 3781,
+          "title": "Homeschooling, unschooling, and socialization challenges."
+        },
+        {
+          "start": 4272,
+          "title": "Building resilience."
+        },
+        {
+          "start": 4551,
+          "title": "Coping with food and drink cravings."
+        },
+        {
+          "start": 4876,
+          "title": "Avoiding the terminology of confirmation bias."
+        },
+        {
+          "start": 5227,
+          "title": "Sports."
+        },
+        {
+          "start": 5445,
+          "title": "Organically cultivating interests."
+        },
+        {
+          "start": 5630,
+          "title": "The pros and cons of traditional schooling."
+        },
+        {
+          "start": 6185,
+          "title": "Parental disagreements and avoiding hypocrisy."
+        },
+        {
+          "start": 6789,
+          "title": "Four categories of harm that come from rules."
+        },
+        {
+          "start": 6993,
+          "title": "The benefits of optional constraints."
+        },
+        {
+          "start": 7286,
+          "title": "Body Electric."
+        },
+        {
+          "start": 7374,
+          "title": "Things you should know before visiting the emergency room."
+        },
+        {
+          "start": 7759,
+          "title": "A hierarchy of knowledge and lessons learned from this conversation."
+        },
+        {
+          "start": 8016,
+          "title": "Tactics for addressing sibling (and spousal) conflict."
+        },
+        {
+          "start": 8165,
+          "title": "Tactics to foster learning."
+        },
+        {
+          "start": 8350,
+          "title": "The best baby (and adult) sitter."
+        },
+        {
+          "start": 8544,
+          "title": "Parenting into the teen years."
+        },
+        {
+          "start": 8857,
+          "title": "Tactics for encouraging good eating habits."
+        },
+        {
+          "start": 9128,
+          "title": "Tactics for freedom-maximizing."
+        },
+        {
+          "start": 9552,
+          "title": "Tactics for minimizing screen and social media obsession."
+        },
+        {
+          "start": 10306,
+          "title": "Too cool for rules."
+        },
+        {
+          "start": 10591,
+          "title": "All information is subject to challenge."
+        },
+        {
+          "start": 10762,
+          "title": "Happiness and creativity cannot be forced."
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "KyfUysrNaco",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "44 Harsh Truths About The Game Of Life - Naval Ravikant (4K)",
+      "channel": "Chris Williamson",
+      "channelUrl": "https://www.youtube.com/@ChrisWillx",
+      "platform": "youtube",
+      "date": "2025-03-31",
+      "uploadDate": "2025-03-31",
+      "dateKind": "upload",
+      "year": 2025,
+      "durationSec": 11779,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 463,
+          "title": "Ways To Shortcut Our Desires"
+        },
+        {
+          "start": 647,
+          "title": "Is Changing Our Opinions Hypocritical?"
+        },
+        {
+          "start": 875,
+          "title": "How To Become Less Distracted By Status Games"
+        },
+        {
+          "start": 1262,
+          "title": "Ways To Raise Your Self-Esteem"
+        },
+        {
+          "start": 1786,
+          "title": "Why Pride Is The Most Expensive Trait"
+        },
+        {
+          "start": 1939,
+          "title": "Identifying Our Happiness"
+        },
+        {
+          "start": 2662,
+          "title": "The Key To Being Your Authentic Self"
+        },
+        {
+          "start": 2948,
+          "title": "Objectively Viewing Our Own Mind"
+        },
+        {
+          "start": 3640,
+          "title": "How Can We Avoid Cynicism And Pessimism Within Ourselves?"
+        },
+        {
+          "start": 4040,
+          "title": "What Is Happiness?"
+        },
+        {
+          "start": 4884,
+          "title": "Learning How To Deal With Anxiety"
+        },
+        {
+          "start": 5287,
+          "title": "Optimising Our Quality Of Life"
+        },
+        {
+          "start": 5556,
+          "title": "Why We Can't Change Other People"
+        },
+        {
+          "start": 6322,
+          "title": "Why We Shouldn't Take Ourselves Too Seriously"
+        },
+        {
+          "start": 6758,
+          "title": "How Being Observant Of Yourself Allows Change"
+        },
+        {
+          "start": 7223,
+          "title": "Why Did Naval Come On This Podcast?"
+        },
+        {
+          "start": 7771,
+          "title": "The Best And Worst Places To Spend Wealth"
+        },
+        {
+          "start": 8283,
+          "title": "Philosophical Beliefs"
+        },
+        {
+          "start": 8635,
+          "title": "Recent Insights Into Naval's Opinions"
+        },
+        {
+          "start": 9050,
+          "title": "Are People Choosing To Have Less Kids?"
+        },
+        {
+          "start": 9460,
+          "title": "Trusting Our Instincts Throughout Parenthood"
+        },
+        {
+          "start": 10226,
+          "title": "What Does The Future Of The Culture Wars Look Like?"
+        },
+        {
+          "start": 10741,
+          "title": "What Is Currently Ignored By The Media But Will Be Studied By Historians?"
+        },
+        {
+          "start": 11509,
+          "title": "Is There An Advantage To Starting Out As A Loser?"
+        },
+        {
+          "start": 11720,
+          "title": "Naval's Foreseeable Plans"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "nfWYN4DsVJo",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Fireside Chat with Avlok & Naval | AngelList Confidential 2023",
+      "channel": "AngelList",
+      "channelUrl": "https://www.youtube.com/@angellist",
+      "platform": "youtube",
+      "date": "2023-12-01",
+      "uploadDate": "2023-12-01",
+      "dateKind": "upload",
+      "year": 2023,
+      "durationSec": 2696,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 40,
+          "title": "Are you investing differently today"
+        },
+        {
+          "start": 185,
+          "title": "Entry point valuations"
+        },
+        {
+          "start": 343,
+          "title": "Secondaries"
+        },
+        {
+          "start": 448,
+          "title": "Regulation"
+        },
+        {
+          "start": 755,
+          "title": "Advice for Founders"
+        },
+        {
+          "start": 1013,
+          "title": "Tesla Gigafactory"
+        },
+        {
+          "start": 1611,
+          "title": "Moving to San Francisco"
+        },
+        {
+          "start": 1765,
+          "title": "Thoughts on Venture Studios"
+        },
+        {
+          "start": 2068,
+          "title": "Bullish sectors"
+        },
+        {
+          "start": 2293,
+          "title": "Key indicators"
+        },
+        {
+          "start": 2543,
+          "title": "Personal qualities"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "0JDFd_BoN1k",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Fireside Chat with Naval Ravikant and Neal Stephenson | Blockstack Summit 2019",
+      "channel": "Stacks",
+      "channelUrl": "https://www.youtube.com/@Stacks-btc",
+      "platform": "youtube",
+      "date": "2019-12-09",
+      "uploadDate": "2019-12-09",
+      "dateKind": "upload",
+      "year": 2019,
+      "durationSec": 3604,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 165,
+          "title": "Fall"
+        },
+        {
+          "start": 306,
+          "title": "The Miasma"
+        },
+        {
+          "start": 368,
+          "title": "Autonomous Proxy Programs"
+        },
+        {
+          "start": 492,
+          "title": "Conspiracy Theories"
+        },
+        {
+          "start": 527,
+          "title": "Creating a Trusted Internet"
+        },
+        {
+          "start": 583,
+          "title": "Different Versions of Reality"
+        },
+        {
+          "start": 701,
+          "title": "Unfiltered Internet"
+        },
+        {
+          "start": 789,
+          "title": "Intersubjectivity"
+        },
+        {
+          "start": 867,
+          "title": "Sim Theory"
+        },
+        {
+          "start": 1103,
+          "title": "The Beginning of Infinity"
+        },
+        {
+          "start": 1323,
+          "title": "Paradise Lost"
+        },
+        {
+          "start": 1508,
+          "title": "Minecraft Analogy"
+        },
+        {
+          "start": 1856,
+          "title": "Backdoors"
+        },
+        {
+          "start": 2307,
+          "title": "Morning Routine"
+        },
+        {
+          "start": 2470,
+          "title": "Writing by Hand"
+        },
+        {
+          "start": 2635,
+          "title": "Navals Notes"
+        },
+        {
+          "start": 2761,
+          "title": "Twitter Questions"
+        },
+        {
+          "start": 2890,
+          "title": "The Diamond Age"
+        },
+        {
+          "start": 2982,
+          "title": "Audience QA"
+        },
+        {
+          "start": 3112,
+          "title": "Mythology"
+        },
+        {
+          "start": 3211,
+          "title": "Culture of Fact"
+        },
+        {
+          "start": 3493,
+          "title": "Conclusion"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "Da0aXfshlxM",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "#BLOCKCON - Day 2 (Oct 11) - Fireside Chat: Nassim Nicholas Taleb & Naval Ravikant",
+      "channel": "#BLOCKCON",
+      "channelUrl": "https://www.youtube.com/@BLOCKCON",
+      "platform": "youtube",
+      "date": "2018-10-14",
+      "uploadDate": "2018-10-14",
+      "dateKind": "upload",
+      "year": 2018,
+      "durationSec": 5041,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 28,
+          "title": "Taleb's trading background"
+        },
+        {
+          "start": 105,
+          "title": "Theory versus practice"
+        },
+        {
+          "start": 254,
+          "title": "The ludic fallacy"
+        },
+        {
+          "start": 353,
+          "title": "The expert problem"
+        },
+        {
+          "start": 487,
+          "title": "Judgment by peers vs reality"
+        },
+        {
+          "start": 601,
+          "title": "Accountability in tech"
+        },
+        {
+          "start": 710,
+          "title": "Forecasting and failures"
+        },
+        {
+          "start": 816,
+          "title": "Pilots and accountability"
+        },
+        {
+          "start": 904,
+          "title": "Hammurabi's code"
+        },
+        {
+          "start": 1005,
+          "title": "Banking bailouts"
+        },
+        {
+          "start": 1205,
+          "title": "Symmetry and the golden rule"
+        },
+        {
+          "start": 1376,
+          "title": "Historical risk sharing"
+        },
+        {
+          "start": 1502,
+          "title": "Leaders bearing risk"
+        },
+        {
+          "start": 1694,
+          "title": "Costly signaling"
+        },
+        {
+          "start": 1807,
+          "title": "Virtue signaling"
+        },
+        {
+          "start": 1957,
+          "title": "Advice for entrepreneurs"
+        },
+        {
+          "start": 2046,
+          "title": "Real failure"
+        },
+        {
+          "start": 2101,
+          "title": "Inequality dynamics"
+        },
+        {
+          "start": 2224,
+          "title": "Opportunity and outcome"
+        },
+        {
+          "start": 2313,
+          "title": "The green lumber fallacy"
+        },
+        {
+          "start": 2456,
+          "title": "Selecting experts"
+        },
+        {
+          "start": 2601,
+          "title": "Courage as virtue"
+        },
+        {
+          "start": 2846,
+          "title": "Symmetry in options"
+        },
+        {
+          "start": 2927,
+          "title": "Trial and error"
+        },
+        {
+          "start": 3083,
+          "title": "Anti-fragility"
+        },
+        {
+          "start": 3215,
+          "title": "The Lindy effect"
+        },
+        {
+          "start": 3361,
+          "title": "Separating money and state"
+        },
+        {
+          "start": 3552,
+          "title": "Currency competition"
+        },
+        {
+          "start": 3626,
+          "title": "The minority rule"
+        },
+        {
+          "start": 3824,
+          "title": "Intransigence"
+        },
+        {
+          "start": 4028,
+          "title": "Minority rule in food"
+        },
+        {
+          "start": 4261,
+          "title": "Consensus vs truth"
+        },
+        {
+          "start": 4441,
+          "title": "Path dependence"
+        },
+        {
+          "start": 4619,
+          "title": "Rational paranoia"
+        },
+        {
+          "start": 4785,
+          "title": "Conclusion"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "SHxnAVbtpEI",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Naval Ravikant on NZ as a Tech Hub",
+      "channel": "Edmund Hillary Fellowship",
+      "channelUrl": "https://www.youtube.com/@EdmundHillaryFellowship",
+      "platform": "youtube",
+      "date": "2019-04-14",
+      "uploadDate": "2019-04-14",
+      "dateKind": "upload",
+      "year": 2019,
+      "durationSec": 3450,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 567,
+          "title": "Being First"
+        },
+        {
+          "start": 692,
+          "title": "Advice for Entrepreneurs"
+        },
+        {
+          "start": 1041,
+          "title": "How to find peace"
+        },
+        {
+          "start": 1462,
+          "title": "Conscious evolution"
+        },
+        {
+          "start": 1741,
+          "title": "Competition"
+        },
+        {
+          "start": 2062,
+          "title": "Capital Markets"
+        },
+        {
+          "start": 2310,
+          "title": "Decentralisation"
+        },
+        {
+          "start": 2974,
+          "title": "Education"
+        },
+        {
+          "start": 3016,
+          "title": "Time consuming"
+        },
+        {
+          "start": 3039,
+          "title": "Technology literacy"
+        },
+        {
+          "start": 3110,
+          "title": "Fear threshold"
+        },
+        {
+          "start": 3171,
+          "title": "Nature in NZ"
+        },
+        {
+          "start": 3230,
+          "title": "Fundraising"
+        },
+        {
+          "start": 3325,
+          "title": "Expansion"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "kvGFldxwjhY",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Fireside Chat with Naval Ravikant - New Frontiers 2019",
+      "channel": "Edmund Hillary Fellowship",
+      "channelUrl": "https://www.youtube.com/@EdmundHillaryFellowship",
+      "platform": "youtube",
+      "date": "2019-04-14",
+      "uploadDate": "2019-04-14",
+      "dateKind": "upload",
+      "year": 2019,
+      "durationSec": 1362,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 110,
+          "title": "Opportunities for New Zealand"
+        },
+        {
+          "start": 410,
+          "title": "Technology Trends"
+        },
+        {
+          "start": 670,
+          "title": "Blockchain"
+        },
+        {
+          "start": 980,
+          "title": "Crypto"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "RrzGs_PCoLs",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Naval Ravikant and Cory Levy at Internapalooza",
+      "channel": "Z Fellows",
+      "channelUrl": "https://www.youtube.com/@ZFellows_",
+      "platform": "youtube",
+      "date": "2025-08-29",
+      "uploadDate": "2025-08-29",
+      "dateKind": "upload",
+      "year": 2025,
+      "durationSec": 1944,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 63,
+          "title": "Core principles for career"
+        },
+        {
+          "start": 235,
+          "title": "Naval's career evolution"
+        },
+        {
+          "start": 430,
+          "title": "The value of professional peers"
+        },
+        {
+          "start": 509,
+          "title": "Navigating the Bay Area"
+        },
+        {
+          "start": 703,
+          "title": "Building a new startup"
+        },
+        {
+          "start": 843,
+          "title": "Naval's leadership style"
+        },
+        {
+          "start": 934,
+          "title": "Decision-making as CEO"
+        },
+        {
+          "start": 1126,
+          "title": "Burnout and progression"
+        },
+        {
+          "start": 1203,
+          "title": "Deep tech and hardware"
+        },
+        {
+          "start": 1356,
+          "title": "Developing good taste"
+        },
+        {
+          "start": 1558,
+          "title": "The impact of AI leverage"
+        },
+        {
+          "start": 1701,
+          "title": "Education for the future"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "wTRcs5ZsSJE",
+      "person": "naval-ravikant",
+      "people": [
+        "naval-ravikant"
+      ],
+      "title": "Conversation with Naval Ravikant",
+      "channel": "Real Coffee with Scott Adams",
+      "channelUrl": "https://www.youtube.com/@RealCoffeewithScottAdams",
+      "platform": "youtube",
+      "date": "2024-11-08",
+      "uploadDate": "2024-11-08",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 4740,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 163,
+          "title": "Political landscapes"
+        },
+        {
+          "start": 353,
+          "title": "Shift in perspective"
+        },
+        {
+          "start": 445,
+          "title": "Changing the rules"
+        },
+        {
+          "start": 575,
+          "title": "Presidential history"
+        },
+        {
+          "start": 655,
+          "title": "Systems thinkers"
+        },
+        {
+          "start": 844,
+          "title": "Democrat vs Republican"
+        },
+        {
+          "start": 981,
+          "title": "Elon Musk's goals"
+        },
+        {
+          "start": 1154,
+          "title": "Future technologies"
+        },
+        {
+          "start": 1301,
+          "title": "Drone warfare"
+        },
+        {
+          "start": 1413,
+          "title": "Global powers"
+        },
+        {
+          "start": 1551,
+          "title": "Adopting AI"
+        },
+        {
+          "start": 1704,
+          "title": "AI consciousness"
+        },
+        {
+          "start": 1850,
+          "title": "Digital immortality"
+        },
+        {
+          "start": 1947,
+          "title": "Simulation theory"
+        },
+        {
+          "start": 2122,
+          "title": "Future of family"
+        },
+        {
+          "start": 2237,
+          "title": "Finding meaning"
+        },
+        {
+          "start": 2424,
+          "title": "Personal missions"
+        },
+        {
+          "start": 2527,
+          "title": "Masculine energy"
+        },
+        {
+          "start": 2643,
+          "title": "Power and guns"
+        },
+        {
+          "start": 2835,
+          "title": "X acquisition"
+        },
+        {
+          "start": 2960,
+          "title": "Free speech"
+        },
+        {
+          "start": 3052,
+          "title": "UFOs and skepticism"
+        },
+        {
+          "start": 3122,
+          "title": "Epistemology"
+        },
+        {
+          "start": 3290,
+          "title": "More on simulation"
+        },
+        {
+          "start": 3481,
+          "title": "Consciousness definition"
+        },
+        {
+          "start": 3705,
+          "title": "Uncanny predictions"
+        },
+        {
+          "start": 3880,
+          "title": "Faith and logic"
+        },
+        {
+          "start": 4011,
+          "title": "Miracle of existence"
+        },
+        {
+          "start": 4124,
+          "title": "Self and awareness"
+        },
+        {
+          "start": 4208,
+          "title": "Voice in the head"
+        },
+        {
+          "start": 4327,
+          "title": "Turing test"
+        },
+        {
+          "start": 4540,
+          "title": "Closing thoughts"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "H5Oom5Rjp_Y",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "Watch Legendary Investor Charlie Munger's Final Interview With CNBC",
+      "channel": "CNBC",
+      "channelUrl": "https://www.youtube.com/@CNBC",
+      "platform": "youtube",
+      "date": "2023-11-14",
+      "uploadDate": "2023-12-06",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 6145,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Taped with Becky Quick on November 14, 2023, two weeks before Munger died on November 28, 2023. CNBC aired it on November 30, 2023. YouTube lists the upload as December 6, 2023.",
+        "zh": "贝克西·奎克于 2023 年 11 月 14 日采访，也就是芒格 2023 年 11 月 28 日去世前两周。CNBC 于 2023 年 11 月 30 日播出。YouTube 显示的上传日期是 2023 年 12 月 6 日。"
+      },
+      "chapters": [
+        {
+          "start": 66,
+          "title": "The power of mental models"
+        },
+        {
+          "start": 363,
+          "title": "Mentorship and Benjamin Franklin"
+        },
+        {
+          "start": 575,
+          "title": "War and career pivots"
+        },
+        {
+          "start": 732,
+          "title": "Progress of civilization"
+        },
+        {
+          "start": 1025,
+          "title": "Lessons from business failures"
+        },
+        {
+          "start": 1267,
+          "title": "Growing up during the depression"
+        },
+        {
+          "start": 1602,
+          "title": "Formative personal experiences"
+        },
+        {
+          "start": 1826,
+          "title": "Value investing philosophy"
+        },
+        {
+          "start": 2130,
+          "title": "The success of Berkshire Hathaway"
+        },
+        {
+          "start": 2366,
+          "title": "The John Wooden effect"
+        },
+        {
+          "start": 2601,
+          "title": "Favorite investment stories"
+        },
+        {
+          "start": 2872,
+          "title": "Worst trades and risk management"
+        },
+        {
+          "start": 3033,
+          "title": "Outlook for future generations"
+        },
+        {
+          "start": 3233,
+          "title": "Government and bureaucracy"
+        },
+        {
+          "start": 3331,
+          "title": "Robinson Crusoe and civilization"
+        },
+        {
+          "start": 3515,
+          "title": "Financial advice from ancestors"
+        },
+        {
+          "start": 3780,
+          "title": "Geopolitics and national debt"
+        },
+        {
+          "start": 3986,
+          "title": "Capitalism and incentives"
+        },
+        {
+          "start": 4215,
+          "title": "Public policy and fraud"
+        },
+        {
+          "start": 4441,
+          "title": "Perspectives on Elon Musk"
+        },
+        {
+          "start": 4552,
+          "title": "Reading, humor, and longevity"
+        },
+        {
+          "start": 4673,
+          "title": "Leadership and medicine"
+        },
+        {
+          "start": 4825,
+          "title": "Fraud and rule of law"
+        },
+        {
+          "start": 5030,
+          "title": "Life advice and competencies"
+        },
+        {
+          "start": 5233,
+          "title": "Wealth, happiness, and habits"
+        },
+        {
+          "start": 5462,
+          "title": "The secret to a long life"
+        },
+        {
+          "start": 5716,
+          "title": "Final thoughts on legacy and struggle"
+        },
+        {
+          "start": 5861,
+          "title": "Living a principled life"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "9VVPO3KWj3A",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "Charlie Munger On BYD, Tesla, Alibaba and Bitcoin — Daily Journal’s Shareholders Meeting — 2/15/2023",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2023-02-15",
+      "uploadDate": "2023-02-15",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 9277,
+      "topics": [],
+      "format": "earnings",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 270,
+          "title": "Meeting opening"
+        },
+        {
+          "start": 374,
+          "title": "Formal business voting"
+        },
+        {
+          "start": 634,
+          "title": "Future business outlook"
+        },
+        {
+          "start": 1037,
+          "title": "Investment strategy"
+        },
+        {
+          "start": 1490,
+          "title": "Corporate governance"
+        },
+        {
+          "start": 1739,
+          "title": "AI impact"
+        },
+        {
+          "start": 1928,
+          "title": "Cognitive biases"
+        },
+        {
+          "start": 2195,
+          "title": "International investing"
+        },
+        {
+          "start": 2442,
+          "title": "Use of leverage"
+        },
+        {
+          "start": 2671,
+          "title": "China and Taiwan"
+        },
+        {
+          "start": 3008,
+          "title": "Semiconductor industry"
+        },
+        {
+          "start": 3233,
+          "title": "Views on cryptocurrency"
+        },
+        {
+          "start": 3510,
+          "title": "Retail industry outlook"
+        },
+        {
+          "start": 3653,
+          "title": "Stock buybacks"
+        },
+        {
+          "start": 3937,
+          "title": "Future of Berkshire"
+        },
+        {
+          "start": 4073,
+          "title": "Life and aging"
+        },
+        {
+          "start": 4202,
+          "title": "Mental acuity"
+        },
+        {
+          "start": 4434,
+          "title": "Economic outlook"
+        },
+        {
+          "start": 4658,
+          "title": "Fed policy"
+        },
+        {
+          "start": 4723,
+          "title": "Index funds power"
+        },
+        {
+          "start": 4843,
+          "title": "Compensation systems"
+        },
+        {
+          "start": 5101,
+          "title": "Twitter and Elon Musk"
+        },
+        {
+          "start": 5204,
+          "title": "Corporate legal issues"
+        },
+        {
+          "start": 5354,
+          "title": "Private equity"
+        },
+        {
+          "start": 5514,
+          "title": "Movie business"
+        },
+        {
+          "start": 5740,
+          "title": "World population"
+        },
+        {
+          "start": 5876,
+          "title": "Business management"
+        },
+        {
+          "start": 6057,
+          "title": "Advice on education"
+        },
+        {
+          "start": 6193,
+          "title": "Delayed gratification"
+        },
+        {
+          "start": 6303,
+          "title": "Warren Buffett"
+        },
+        {
+          "start": 6502,
+          "title": "Insurance and risk"
+        },
+        {
+          "start": 6624,
+          "title": "Greg Abel"
+        },
+        {
+          "start": 6932,
+          "title": "Learning from mistakes"
+        },
+        {
+          "start": 7072,
+          "title": "Healthcare industry"
+        },
+        {
+          "start": 7183,
+          "title": "Retirement planning"
+        },
+        {
+          "start": 7434,
+          "title": "Benjamin Franklin"
+        },
+        {
+          "start": 7578,
+          "title": "Wealth and age"
+        },
+        {
+          "start": 7820,
+          "title": "Future of technology"
+        },
+        {
+          "start": 7941,
+          "title": "Investment legacy"
+        },
+        {
+          "start": 8073,
+          "title": "Final thoughts"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "8RxLj9OVqLo",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "Charlie Munger speaks at the Daily Journal annual meeting",
+      "channel": "Yahoo Finance",
+      "channelUrl": "https://www.youtube.com/@YahooFinance",
+      "platform": "youtube",
+      "date": "2022-02-16",
+      "uploadDate": "2022-02-16",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 6765,
+      "topics": [],
+      "format": "earnings",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 68,
+          "title": "Succession questions"
+        },
+        {
+          "start": 197,
+          "title": "Investment transparency"
+        },
+        {
+          "start": 244,
+          "title": "Software business decline"
+        },
+        {
+          "start": 349,
+          "title": "Court software market"
+        },
+        {
+          "start": 476,
+          "title": "Investing in China"
+        },
+        {
+          "start": 597,
+          "title": "Concentrated bets"
+        },
+        {
+          "start": 718,
+          "title": "China political risks"
+        },
+        {
+          "start": 857,
+          "title": "Human rights and China"
+        },
+        {
+          "start": 920,
+          "title": "Ukraine and geopolitics"
+        },
+        {
+          "start": 1011,
+          "title": "Alibaba and peers"
+        },
+        {
+          "start": 1118,
+          "title": "Crypto and digital currency"
+        },
+        {
+          "start": 1234,
+          "title": "Wretched excess in markets"
+        },
+        {
+          "start": 1458,
+          "title": "Value investing philosophy"
+        },
+        {
+          "start": 1563,
+          "title": "Interest rates and stasis"
+        },
+        {
+          "start": 1877,
+          "title": "Inflation comparisons"
+        },
+        {
+          "start": 2063,
+          "title": "Portfolio diversification"
+        },
+        {
+          "start": 2164,
+          "title": "Activision and gaming"
+        },
+        {
+          "start": 2300,
+          "title": "Antitrust enforcement"
+        },
+        {
+          "start": 2414,
+          "title": "Energy and environment"
+        },
+        {
+          "start": 2686,
+          "title": "COVID-19 thoughts"
+        },
+        {
+          "start": 2771,
+          "title": "Big vs small business"
+        },
+        {
+          "start": 2970,
+          "title": "Tech durability"
+        },
+        {
+          "start": 3098,
+          "title": "Remote work trends"
+        },
+        {
+          "start": 3364,
+          "title": "Compensation and capitalism"
+        },
+        {
+          "start": 3596,
+          "title": "Media and newspapers"
+        },
+        {
+          "start": 4038,
+          "title": "Political dysfunction"
+        },
+        {
+          "start": 4242,
+          "title": "Education and student debt"
+        },
+        {
+          "start": 4406,
+          "title": "Architecture design"
+        },
+        {
+          "start": 4594,
+          "title": "Costco valuation"
+        },
+        {
+          "start": 4753,
+          "title": "Corporate efficiency"
+        },
+        {
+          "start": 5027,
+          "title": "Government debt"
+        },
+        {
+          "start": 5324,
+          "title": "Cash holdings"
+        },
+        {
+          "start": 5520,
+          "title": "Advice for investors"
+        },
+        {
+          "start": 5717,
+          "title": "Civilization and envy"
+        },
+        {
+          "start": 6128,
+          "title": "Life lessons and happiness"
+        },
+        {
+          "start": 6346,
+          "title": "World Book Encyclopedia"
+        },
+        {
+          "start": 6516,
+          "title": "Admired individuals"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "Pp4CvjNw-9Y",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "Charlie Munger, Vice Chairman of Berkshire Hathaway, speaks at the Daily Journal Annual Meeting",
+      "channel": "Yahoo Finance",
+      "channelUrl": "https://www.youtube.com/@YahooFinance",
+      "platform": "youtube",
+      "date": "2021-02-24",
+      "uploadDate": "2021-02-24",
+      "dateKind": "event",
+      "year": 2021,
+      "durationSec": 7145,
+      "topics": [],
+      "format": "earnings",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 60,
+          "title": "Formal agenda and voting"
+        },
+        {
+          "start": 244,
+          "title": "Market speculative frenzy"
+        },
+        {
+          "start": 361,
+          "title": "Gamestop and short selling"
+        },
+        {
+          "start": 499,
+          "title": "Daily Journal software future"
+        },
+        {
+          "start": 601,
+          "title": "Ancillary software revenue"
+        },
+        {
+          "start": 706,
+          "title": "Remembering Rick Guerin"
+        },
+        {
+          "start": 838,
+          "title": "Capital allocation strategy"
+        },
+        {
+          "start": 954,
+          "title": "Software business progress"
+        },
+        {
+          "start": 1133,
+          "title": "SPACs and market mania"
+        },
+        {
+          "start": 1237,
+          "title": "Wretched excess update"
+        },
+        {
+          "start": 1326,
+          "title": "Treasury bonds and interest"
+        },
+        {
+          "start": 1421,
+          "title": "Value investing relevance"
+        },
+        {
+          "start": 1512,
+          "title": "Berkshire and Wells Fargo"
+        },
+        {
+          "start": 1628,
+          "title": "Banking and Bitcoin"
+        },
+        {
+          "start": 1817,
+          "title": "Digital payments and BTC"
+        },
+        {
+          "start": 1945,
+          "title": "BYD and holding stocks"
+        },
+        {
+          "start": 2081,
+          "title": "EV manufacturer valuations"
+        },
+        {
+          "start": 2178,
+          "title": "Costco versus Amazon"
+        },
+        {
+          "start": 2294,
+          "title": "Corporate deterioration"
+        },
+        {
+          "start": 2363,
+          "title": "Mental checklist and learning"
+        },
+        {
+          "start": 2479,
+          "title": "Sizing up leaders"
+        },
+        {
+          "start": 2605,
+          "title": "Trading fees and bubbles"
+        },
+        {
+          "start": 2708,
+          "title": "China and free speech"
+        },
+        {
+          "start": 2876,
+          "title": "China investment risks"
+        },
+        {
+          "start": 2997,
+          "title": "Fed policy and inequality"
+        },
+        {
+          "start": 3136,
+          "title": "Modern Monetary Theory"
+        },
+        {
+          "start": 3262,
+          "title": "Fed support and inequality"
+        },
+        {
+          "start": 3397,
+          "title": "Wealth tax and politics"
+        },
+        {
+          "start": 3478,
+          "title": "Exodus from California"
+        },
+        {
+          "start": 3565,
+          "title": "Future of real estate"
+        },
+        {
+          "start": 3644,
+          "title": "Business education and history"
+        },
+        {
+          "start": 3807,
+          "title": "Continuous learning"
+        },
+        {
+          "start": 3908,
+          "title": "Psychology in business"
+        },
+        {
+          "start": 4036,
+          "title": "Lessons from mistakes"
+        },
+        {
+          "start": 4111,
+          "title": "Technical innovation and competence"
+        },
+        {
+          "start": 4234,
+          "title": "Finding disconfirming evidence"
+        },
+        {
+          "start": 4335,
+          "title": "Principles of banking"
+        },
+        {
+          "start": 4535,
+          "title": "Lee Kuan Yew and Singapore"
+        },
+        {
+          "start": 4655,
+          "title": "Investing in nascent industries"
+        },
+        {
+          "start": 4749,
+          "title": "Future moats and capitalism"
+        },
+        {
+          "start": 4848,
+          "title": "Investing and chess"
+        },
+        {
+          "start": 5019,
+          "title": "Hydrogen transportation"
+        },
+        {
+          "start": 5146,
+          "title": "Daily Journal windfall"
+        },
+        {
+          "start": 5233,
+          "title": "Management responsibility"
+        },
+        {
+          "start": 5360,
+          "title": "Daily Journal restructuring"
+        },
+        {
+          "start": 5530,
+          "title": "Value investing slump"
+        },
+        {
+          "start": 5664,
+          "title": "Endowment management"
+        },
+        {
+          "start": 5777,
+          "title": "Philanthropy and business"
+        },
+        {
+          "start": 5846,
+          "title": "Future of oil and gas"
+        },
+        {
+          "start": 5937,
+          "title": "Global warming"
+        },
+        {
+          "start": 6013,
+          "title": "Life lessons and regrets"
+        },
+        {
+          "start": 6127,
+          "title": "Choosing a spouse"
+        },
+        {
+          "start": 6250,
+          "title": "Physics and investing"
+        },
+        {
+          "start": 6344,
+          "title": "Importance of culture"
+        },
+        {
+          "start": 6454,
+          "title": "Daily Journal mistakes"
+        },
+        {
+          "start": 6552,
+          "title": "Future reflections"
+        },
+        {
+          "start": 6622,
+          "title": "Spouse selection personality tests"
+        },
+        {
+          "start": 6708,
+          "title": "Secrets to a long life"
+        },
+        {
+          "start": 6806,
+          "title": "Pandemic business lessons"
+        },
+        {
+          "start": 6924,
+          "title": "Parting thoughts and customer care"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "HS8neXkNnhw",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "Legendary investor Charlie Munger speaks at Daily Journal annual meeting – 2/12/2020",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2020-02-12",
+      "uploadDate": "2020-02-12",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 7607,
+      "topics": [],
+      "format": "earnings",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 684,
+          "title": "Formal business voting"
+        },
+        {
+          "start": 940,
+          "title": "State of the business"
+        },
+        {
+          "start": 1532,
+          "title": "Journal Technologies overview"
+        },
+        {
+          "start": 2231,
+          "title": "Shareholder Q&A session"
+        },
+        {
+          "start": 3036,
+          "title": "Investment strategy"
+        },
+        {
+          "start": 3865,
+          "title": "Global economic outlook"
+        },
+        {
+          "start": 4439,
+          "title": "Business management insights"
+        },
+        {
+          "start": 5058,
+          "title": "Investment and life advice"
+        },
+        {
+          "start": 5625,
+          "title": "Philosophical closing thoughts"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "X1Oi3esiry8",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "LIVE: Charlie Munger Speaks at Daily Journal Annual Meeting -- Feb. 14, 2019",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2019-02-14",
+      "uploadDate": "2019-02-14",
+      "dateKind": "event",
+      "year": 2019,
+      "durationSec": 7197,
+      "topics": [],
+      "format": "earnings",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 159,
+          "title": "Director elections and bylaws"
+        },
+        {
+          "start": 295,
+          "title": "Business operation review"
+        },
+        {
+          "start": 476,
+          "title": "Software business prospects"
+        },
+        {
+          "start": 622,
+          "title": "Investment philosophy"
+        },
+        {
+          "start": 850,
+          "title": "The case for index investing"
+        },
+        {
+          "start": 1130,
+          "title": "Concentrated investing"
+        },
+        {
+          "start": 1400,
+          "title": "Avoiding transaction costs"
+        },
+        {
+          "start": 1742,
+          "title": "Value investing in China"
+        },
+        {
+          "start": 2025,
+          "title": "Ethics in business"
+        },
+        {
+          "start": 2201,
+          "title": "The Daily Journal's success"
+        },
+        {
+          "start": 2367,
+          "title": "Lessons from grandfather"
+        },
+        {
+          "start": 2632,
+          "title": "Mistakes of omission"
+        },
+        {
+          "start": 2821,
+          "title": "Q&A session part 1"
+        },
+        {
+          "start": 3018,
+          "title": "Banking and contracting"
+        },
+        {
+          "start": 3134,
+          "title": "Hiring and self-awareness"
+        },
+        {
+          "start": 3267,
+          "title": "Investment in China"
+        },
+        {
+          "start": 3400,
+          "title": "Healthcare and stoicism"
+        },
+        {
+          "start": 3516,
+          "title": "Politics and wisdom"
+        },
+        {
+          "start": 3669,
+          "title": "Reading recommendations"
+        },
+        {
+          "start": 3842,
+          "title": "Long-term compounding"
+        },
+        {
+          "start": 4022,
+          "title": "Quality in investing"
+        },
+        {
+          "start": 4129,
+          "title": "Corporate bureaucracy"
+        },
+        {
+          "start": 4365,
+          "title": "Partnerships and BYD"
+        },
+        {
+          "start": 4503,
+          "title": "Reducing expectations"
+        },
+        {
+          "start": 4732,
+          "title": "Berkshire portfolio strategy"
+        },
+        {
+          "start": 4843,
+          "title": "Apple investment"
+        },
+        {
+          "start": 5003,
+          "title": "Discipline and simplicity"
+        },
+        {
+          "start": 5155,
+          "title": "Credit rating agencies"
+        },
+        {
+          "start": 5328,
+          "title": "National debt"
+        },
+        {
+          "start": 5536,
+          "title": "Stock buybacks"
+        },
+        {
+          "start": 5661,
+          "title": "Life advice"
+        },
+        {
+          "start": 5757,
+          "title": "Proudest accomplishment"
+        },
+        {
+          "start": 5862,
+          "title": "Management strategy"
+        },
+        {
+          "start": 6009,
+          "title": "Market timing"
+        },
+        {
+          "start": 6127,
+          "title": "Herb Kelleher and banking"
+        },
+        {
+          "start": 6233,
+          "title": "Chinese ADRs"
+        },
+        {
+          "start": 6345,
+          "title": "Difficult negotiations"
+        },
+        {
+          "start": 6458,
+          "title": "Final thoughts"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "peUrLZ24GfM",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "Berkshire Hathaway VP Charlie Munger on investing",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2019-02-15",
+      "uploadDate": "2019-02-15",
+      "dateKind": "event",
+      "year": 2019,
+      "durationSec": 1905,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "A one-on-one interview with Becky Quick after the February 14, 2019 Daily Journal annual meeting, not the full meeting (that meeting is X1Oi3esiry8).",
+        "zh": "这是 2019 年 2 月 14 日 Daily Journal 年会之后，Becky Quick 的一对一访谈，不是完整年会（完整年会是 X1Oi3esiry8）。"
+      },
+      "chapters": [
+        {
+          "start": 70,
+          "title": "Are people going to get worse results"
+        },
+        {
+          "start": 131,
+          "title": "generational lows"
+        },
+        {
+          "start": 184,
+          "title": "lack of volatility"
+        },
+        {
+          "start": 412,
+          "title": "third party"
+        },
+        {
+          "start": 503,
+          "title": "political fortunes"
+        },
+        {
+          "start": 589,
+          "title": "China"
+        },
+        {
+          "start": 685,
+          "title": "Free trade"
+        },
+        {
+          "start": 766,
+          "title": "Nuclear war"
+        },
+        {
+          "start": 799,
+          "title": "Russia"
+        },
+        {
+          "start": 891,
+          "title": "Amazon HQ2"
+        },
+        {
+          "start": 991,
+          "title": "New tax laws"
+        },
+        {
+          "start": 1129,
+          "title": "Amazon"
+        },
+        {
+          "start": 1219,
+          "title": "Bad behavior"
+        },
+        {
+          "start": 1434,
+          "title": "Surprises"
+        },
+        {
+          "start": 1699,
+          "title": "The secret to life"
+        },
+        {
+          "start": 1797,
+          "title": "Conclusion"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "WaDU1J91hY8",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "A Conversation with Distinguished Alumnus Charles T. Munger (CERT ’44, CAVU)",
+      "channel": "caltech",
+      "channelUrl": "https://www.youtube.com/@caltech",
+      "platform": "youtube",
+      "date": "2020-12-14",
+      "uploadDate": "2020-12-17",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 3522,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Caltech’s program dates the conversation to December 14, 2020. YouTube lists the upload as December 17, 2020.",
+        "zh": "加州理工的活动说明写明这场对谈在 2020 年 12 月 14 日。YouTube 显示的上传日期是 2020 年 12 月 17 日。"
+      },
+      "chapters": [
+        {
+          "start": 48,
+          "title": "Presentation"
+        },
+        {
+          "start": 271,
+          "title": "Thomas Aunt Morgan"
+        },
+        {
+          "start": 327,
+          "title": "Law School"
+        },
+        {
+          "start": 514,
+          "title": "Technological change"
+        },
+        {
+          "start": 633,
+          "title": "First investment"
+        },
+        {
+          "start": 728,
+          "title": "Market leaders"
+        },
+        {
+          "start": 824,
+          "title": "Dealing with change"
+        },
+        {
+          "start": 1019,
+          "title": "Avoiding mental biases"
+        },
+        {
+          "start": 1122,
+          "title": "Innovation in finance"
+        },
+        {
+          "start": 1228,
+          "title": "American economy"
+        },
+        {
+          "start": 1403,
+          "title": "Retail"
+        },
+        {
+          "start": 1580,
+          "title": "Audience Questions"
+        },
+        {
+          "start": 1735,
+          "title": "How did the study of meteorology influence your thinking"
+        },
+        {
+          "start": 1925,
+          "title": "What is one critique of Caltech of its alumni"
+        },
+        {
+          "start": 1981,
+          "title": "How much of Caltechs approach is accepting information from different sources"
+        },
+        {
+          "start": 2127,
+          "title": "Do you expect lower returns in the equity markets in the next 10 years"
+        },
+        {
+          "start": 2173,
+          "title": "What do you think of the domination of QE and large fiscal deficit"
+        },
+        {
+          "start": 2275,
+          "title": "Have the rules changed to some extent"
+        },
+        {
+          "start": 2351,
+          "title": "Is the Nasdaq in a bubble"
+        },
+        {
+          "start": 2441,
+          "title": "Investing in China"
+        },
+        {
+          "start": 2581,
+          "title": "How to be a great investor"
+        },
+        {
+          "start": 2777,
+          "title": "Finding your own path"
+        },
+        {
+          "start": 2917,
+          "title": "Charles Mungers best advice"
+        },
+        {
+          "start": 2983,
+          "title": "Charles Mungers proudest moment"
+        },
+        {
+          "start": 3136,
+          "title": "Charles Mungers most memorable Caltech experience"
+        },
+        {
+          "start": 3239,
+          "title": "Charles Mungers proudest act of philanthropy"
+        },
+        {
+          "start": 3315,
+          "title": "Charles Mungers most curious about"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "S9HgIGzOENA",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "A Conversation with Charlie Munger and Michigan Ross - 2017",
+      "channel": "Ross School of Business",
+      "channelUrl": "https://www.youtube.com/@MichiganRoss",
+      "platform": "youtube",
+      "date": "2017-12-20",
+      "uploadDate": "2017-12-20",
+      "dateKind": "upload",
+      "year": 2017,
+      "durationSec": 3339,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 177,
+          "title": "To jump directly to the conversation with Charlie, click here"
+        },
+        {
+          "start": 2320,
+          "title": "To jump directly to Charlie's discussion of bitcoin and cryptocurrency, click here"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "Pph3Bg8Pihg",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "A Conversation with Charlie Munger",
+      "channel": "Ross School of Business",
+      "channelUrl": "https://www.youtube.com/@MichiganRoss",
+      "platform": "youtube",
+      "date": "2011-03-22",
+      "uploadDate": "2011-03-22",
+      "dateKind": "upload",
+      "year": 2010,
+      "durationSec": 7199,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Contemporary notes and the Munger Archive date this Ross School conversation to 2010, with Becky Quick moderating. The date shown is when Michigan Ross uploaded this copy, March 22, 2011.",
+        "zh": "当时的记录和芒格档案把这场罗斯商学院对谈记在 2010 年，由 Becky Quick 主持。显示的日期是密歇根罗斯商学院上传这一版的日期：2011 年 3 月 22 日。"
+      },
+      "chapters": [
+        {
+          "start": 282,
+          "title": "Munger's background"
+        },
+        {
+          "start": 515,
+          "title": "Economic outlook and advice"
+        },
+        {
+          "start": 1133,
+          "title": "Wall Street and accounting"
+        },
+        {
+          "start": 1550,
+          "title": "Politics and regulations"
+        },
+        {
+          "start": 1816,
+          "title": "Energy solutions"
+        },
+        {
+          "start": 2269,
+          "title": "University of Michigan culture"
+        },
+        {
+          "start": 2771,
+          "title": "Audience Q&A: Part 1"
+        },
+        {
+          "start": 3468,
+          "title": "Audience Q&A: Part 2"
+        },
+        {
+          "start": 3825,
+          "title": "Audience Q&A: Part 3"
+        },
+        {
+          "start": 4208,
+          "title": "Audience Q&A: Part 4"
+        },
+        {
+          "start": 4602,
+          "title": "Audience Q&A: Part 5"
+        },
+        {
+          "start": 5123,
+          "title": "Audience Q&A: Part 6"
+        },
+        {
+          "start": 5403,
+          "title": "Audience Q&A: Part 7"
+        },
+        {
+          "start": 5886,
+          "title": "Concluding thoughts"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "RtvTOJISXKg",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "The Current Economic Crisis",
+      "channel": "Stanford",
+      "channelUrl": "https://www.youtube.com/@stanford",
+      "platform": "youtube",
+      "date": "2010-02-02",
+      "uploadDate": "2010-02-02",
+      "dateKind": "upload",
+      "year": 2009,
+      "durationSec": 1523,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "This is Munger’s 2009 Stanford conversation with Joseph Grundfest on the economic crisis. The date shown is when Stanford uploaded this copy, February 2, 2010.",
+        "zh": "这是芒格 2009 年在斯坦福与 Joseph Grundfest 谈经济危机的对谈。显示的日期是斯坦福上传这一版的日期：2010 年 2 月 2 日。"
+      },
+      "chapters": [
+        {
+          "start": 339,
+          "title": "How bad does this get"
+        },
+        {
+          "start": 718,
+          "title": "The dangers of derivatives"
+        },
+        {
+          "start": 874,
+          "title": "The Federal Reserve"
+        },
+        {
+          "start": 1019,
+          "title": "Extreme Aggression"
+        },
+        {
+          "start": 1068,
+          "title": "Two Problems"
+        },
+        {
+          "start": 1191,
+          "title": "The Good"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "F6s2HAzMeL0",
+      "person": "charlie-munger",
+      "people": [
+        "charlie-munger"
+      ],
+      "title": "Charles Munger Interview: The Power of Partnership with Warren Buffett",
+      "channel": "Life Stories",
+      "channelUrl": "https://www.youtube.com/@lifestoriesdotorg",
+      "platform": "youtube",
+      "date": "2021-07-20",
+      "uploadDate": "2021-07-20",
+      "dateKind": "upload",
+      "year": 2016,
+      "durationSec": 2116,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Published on the official Life Stories channel (lifestories.org). The Munger Archive dates the conversation to 2016. YouTube lists the upload as July 20, 2021. Life Stories also lists a longer related interview on its own site.",
+        "zh": "由官方 Life Stories 频道（lifestories.org）发布。芒格档案把这场谈话记在 2016 年。YouTube 显示的上传日期是 2021 年 7 月 20 日。Life Stories 网站上还列有更长的相关访谈。"
+      },
+      "chapters": [
+        {
+          "start": 70,
+          "title": "What makes Warren's mind unique"
+        },
+        {
+          "start": 100,
+          "title": "Warren's investing philosophy"
+        },
+        {
+          "start": 173,
+          "title": "Working in Omaha"
+        },
+        {
+          "start": 200,
+          "title": "Warren's ability to take criticism"
+        },
+        {
+          "start": 253,
+          "title": "Buying Berkshire Hathaway"
+        },
+        {
+          "start": 323,
+          "title": "On teaching and paying it forward"
+        },
+        {
+          "start": 393,
+          "title": "Warren's father's death"
+        },
+        {
+          "start": 456,
+          "title": "Picking Berkshire Hathaway"
+        },
+        {
+          "start": 515,
+          "title": "The blueprint of Berkshire Hathaway"
+        },
+        {
+          "start": 645,
+          "title": "Value investing"
+        },
+        {
+          "start": 716,
+          "title": "See's Candy"
+        },
+        {
+          "start": 814,
+          "title": "What makes a great company"
+        },
+        {
+          "start": 868,
+          "title": "On Warren playing bridge"
+        },
+        {
+          "start": 890,
+          "title": "Salomon Brothers"
+        },
+        {
+          "start": 1107,
+          "title": "Berkshire Hathaway is a reflection on Warren"
+        },
+        {
+          "start": 1131,
+          "title": "Berkshire Hathaway's annual conference"
+        },
+        {
+          "start": 1184,
+          "title": "Extended Confucianism"
+        },
+        {
+          "start": 1258,
+          "title": "On growing Berkshire Hathaway"
+        },
+        {
+          "start": 1310,
+          "title": "On getting ahead"
+        },
+        {
+          "start": 1357,
+          "title": "The investment game"
+        },
+        {
+          "start": 1409,
+          "title": "Warren's competitive nature"
+        },
+        {
+          "start": 1452,
+          "title": "On Warren and social injustice"
+        },
+        {
+          "start": 1544,
+          "title": "Ethics"
+        },
+        {
+          "start": 1613,
+          "title": "Investment in Burlington Northern"
+        },
+        {
+          "start": 1704,
+          "title": "On his relationship with Warren"
+        },
+        {
+          "start": 1743,
+          "title": "Warren's character"
+        },
+        {
+          "start": 1818,
+          "title": "Knowing the big ideas"
+        },
+        {
+          "start": 1935,
+          "title": "The Lollapalooza effect"
+        },
+        {
+          "start": 1987,
+          "title": "Berkshire Hathaway's portfolio"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "mGbVNMchrmQ",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett"
+      ],
+      "title": "Watch Greg Abel preside over the full 2026 Berkshire Hathaway annual shareholder meeting",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2026-05-02",
+      "uploadDate": "2026-05-02",
+      "dateKind": "event",
+      "year": 2026,
+      "durationSec": 12469,
+      "topics": [],
+      "format": "earnings",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The 2026 meeting was held on May 2, 2026. Greg Abel presided as CEO. Buffett, remaining chairman, appeared and also gave a separate CNBC interview the same day (video QQOWQcnNmr0). This file is the official full-meeting recording, not the morning/afternoon split or the longer all-day stream.",
+        "zh": "2026 年股东大会在 2026 年 5 月 2 日举行，由首席执行官格雷格·阿贝尔主持。仍担任董事长的巴菲特出席，并在同一天另接受了 CNBC 专访（视频 QQOWQcnNmr0）。这里收录的是官方完整会议录像，不是上下午拆分版，也不是更长的全天直播。"
+      },
+      "chapters": [
+        {
+          "start": 129,
+          "title": "Meeting agenda and format"
+        },
+        {
+          "start": 313,
+          "title": "Board recognition and tributes"
+        },
+        {
+          "start": 460,
+          "title": "CEO transition and reflection"
+        },
+        {
+          "start": 621,
+          "title": "Apple investment success"
+        },
+        {
+          "start": 1138,
+          "title": "Core values and integrity"
+        },
+        {
+          "start": 1405,
+          "title": "Exhibit hall performance"
+        },
+        {
+          "start": 1485,
+          "title": "Insurance segment review"
+        },
+        {
+          "start": 1940,
+          "title": "Geico business update"
+        },
+        {
+          "start": 2227,
+          "title": "BNSF railway performance"
+        },
+        {
+          "start": 2496,
+          "title": "Technology and AI strategy"
+        },
+        {
+          "start": 3079,
+          "title": "Energy and wildfire risks"
+        },
+        {
+          "start": 3634,
+          "title": "Manufacturing and services"
+        },
+        {
+          "start": 4449,
+          "title": "Financials and capital usage"
+        },
+        {
+          "start": 4783,
+          "title": "Geico operations video"
+        },
+        {
+          "start": 5140,
+          "title": "Tokyo Marine partnership"
+        },
+        {
+          "start": 5462,
+          "title": "Q&A session part one"
+        },
+        {
+          "start": 6092,
+          "title": "Q&A session part two"
+        },
+        {
+          "start": 7400,
+          "title": "Q&A session part three"
+        },
+        {
+          "start": 7740,
+          "title": "Q&A session part four"
+        },
+        {
+          "start": 8130,
+          "title": "Environmental policy questions"
+        },
+        {
+          "start": 8612,
+          "title": "Concluding session intro"
+        },
+        {
+          "start": 8739,
+          "title": "Operational leadership update"
+        },
+        {
+          "start": 9182,
+          "title": "Q&A session part five"
+        },
+        {
+          "start": 10513,
+          "title": "Q&A session part six"
+        },
+        {
+          "start": 11335,
+          "title": "Final Q&A and conclusion"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "QQOWQcnNmr0",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett"
+      ],
+      "title": "Watch CNBC's full interview with Berkshire Hathaway Chair Warren Buffett",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2026-05-02",
+      "uploadDate": "2026-05-02",
+      "dateKind": "event",
+      "year": 2026,
+      "durationSec": 1528,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 230,
+          "title": "Market speculation vs investing"
+        },
+        {
+          "start": 454,
+          "title": "Market unpredictability"
+        },
+        {
+          "start": 579,
+          "title": "Inflation and economic policy"
+        },
+        {
+          "start": 835,
+          "title": "CEO transitions and management"
+        },
+        {
+          "start": 1014,
+          "title": "Concerns over AI deep fakes"
+        },
+        {
+          "start": 1095,
+          "title": "The American economic miracle"
+        },
+        {
+          "start": 1408,
+          "title": "Closing thoughts and wisdom"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "j1vGFpd49wM",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett"
+      ],
+      "title": "Watch Warren Buffett preside over the full 2025 Berkshire Hathaway annual shareholder meeting",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2025-05-03",
+      "uploadDate": "2025-05-04",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 16429,
+      "topics": [],
+      "format": "earnings",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The 2025 Berkshire meeting was held on May 3, 2025, when Buffett said he would step down as CEO at year-end. YouTube lists the upload as May 4, 2025. This is the single full-meeting file, not the morning/afternoon split.",
+        "zh": "2025 年伯克希尔股东大会在 2025 年 5 月 3 日举行，巴菲特在会上表示将于年底卸任首席执行官。YouTube 显示的上传日期是 2025 年 5 月 4 日。这里收录的是完整一场的版本，不是上下午拆分版。"
+      },
+      "chapters": [
+        {
+          "start": 175,
+          "title": "Introductions and gratitude"
+        },
+        {
+          "start": 462,
+          "title": "Honoring Carrie Sayer"
+        },
+        {
+          "start": 981,
+          "title": "International trade policy"
+        },
+        {
+          "start": 1356,
+          "title": "Investing in Japan"
+        },
+        {
+          "start": 1989,
+          "title": "Cash position and strategy"
+        },
+        {
+          "start": 2426,
+          "title": "Stocks versus real estate"
+        },
+        {
+          "start": 2817,
+          "title": "Impact of AI on insurance"
+        },
+        {
+          "start": 2984,
+          "title": "Subsidiaries and history"
+        },
+        {
+          "start": 3509,
+          "title": "The American tailwind"
+        },
+        {
+          "start": 4260,
+          "title": "Geico operational update"
+        },
+        {
+          "start": 4807,
+          "title": "Leadership succession"
+        },
+        {
+          "start": 5337,
+          "title": "Currency risk management"
+        },
+        {
+          "start": 5954,
+          "title": "Economic advice for nations"
+        },
+        {
+          "start": 6233,
+          "title": "Private equity in insurance"
+        },
+        {
+          "start": 6491,
+          "title": "Lessons for young investors"
+        },
+        {
+          "start": 7021,
+          "title": "Market volatility insights"
+        },
+        {
+          "start": 7715,
+          "title": "The future of auto insurance"
+        },
+        {
+          "start": 8207,
+          "title": "First quarter earnings"
+        },
+        {
+          "start": 8415,
+          "title": "Capital allocation strategy"
+        },
+        {
+          "start": 8952,
+          "title": "Succession plan announcement"
+        },
+        {
+          "start": 10531,
+          "title": "Utility risks and wildfires"
+        },
+        {
+          "start": 13806,
+          "title": "Health care and national debt"
+        },
+        {
+          "start": 14217,
+          "title": "Investment philosophy"
+        },
+        {
+          "start": 14316,
+          "title": "Reflections on management"
+        },
+        {
+          "start": 15840,
+          "title": "Closing remarks"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "INztpkzUaDw",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett"
+      ],
+      "title": "Watch Warren Buffett preside over the full 2024 Berkshire Hathaway annual shareholders meeting",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2024-05-04",
+      "uploadDate": "2024-05-05",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 17519,
+      "topics": [],
+      "format": "earnings",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The 2024 Berkshire meeting was held on May 4, 2024, the first after Charlie Munger’s death. YouTube lists the upload as May 5, 2024. This is the single full-meeting file, not the morning/afternoon split.",
+        "zh": "2024 年伯克希尔股东大会在 2024 年 5 月 4 日举行，是查理·芒格去世后的第一次。YouTube 显示的上传日期是 2024 年 5 月 5 日。这里收录的是完整一场的版本，不是上下午拆分版。"
+      },
+      "chapters": [
+        {
+          "start": 260,
+          "title": "First quarter results"
+        },
+        {
+          "start": 1088,
+          "title": "Apple stock sales"
+        },
+        {
+          "start": 1673,
+          "title": "International investing"
+        },
+        {
+          "start": 2048,
+          "title": "Energy and utility outlook"
+        },
+        {
+          "start": 3093,
+          "title": "AI risks and opportunities"
+        },
+        {
+          "start": 3367,
+          "title": "Geico data strategy"
+        },
+        {
+          "start": 3689,
+          "title": "Succession and trust"
+        },
+        {
+          "start": 3944,
+          "title": "Insurance and climate risk"
+        },
+        {
+          "start": 4339,
+          "title": "Canadian economic outlook"
+        },
+        {
+          "start": 4635,
+          "title": "Future of insurance"
+        },
+        {
+          "start": 4964,
+          "title": "Tribute to Charlie Munger"
+        },
+        {
+          "start": 5419,
+          "title": "Cybersecurity insurance"
+        },
+        {
+          "start": 5788,
+          "title": "Renewable energy transition"
+        },
+        {
+          "start": 6248,
+          "title": "Florida insurance market"
+        },
+        {
+          "start": 6378,
+          "title": "Life and investing advice"
+        },
+        {
+          "start": 6657,
+          "title": "Berkshire management structure"
+        },
+        {
+          "start": 7150,
+          "title": "Investing in India"
+        },
+        {
+          "start": 7458,
+          "title": "Capital allocation strategy"
+        },
+        {
+          "start": 8284,
+          "title": "Cash position rationale"
+        },
+        {
+          "start": 8649,
+          "title": "Real estate business settlement"
+        },
+        {
+          "start": 9207,
+          "title": "Autonomous driving impact"
+        },
+        {
+          "start": 9562,
+          "title": "Electric vehicle outlook"
+        },
+        {
+          "start": 10286,
+          "title": "Philanthropy and tribute"
+        },
+        {
+          "start": 10506,
+          "title": "Philanthropy and shareholder culture"
+        },
+        {
+          "start": 11110,
+          "title": "Future investment management"
+        },
+        {
+          "start": 12360,
+          "title": "IT distribution business"
+        },
+        {
+          "start": 13532,
+          "title": "Railroad industry analysis"
+        },
+        {
+          "start": 14033,
+          "title": "Investment philosophy and life"
+        },
+        {
+          "start": 15419,
+          "title": "AI impact on business"
+        },
+        {
+          "start": 16419,
+          "title": "Debt and final thoughts"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "Dv97-S9ZL-8",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett",
+        "charlie-munger"
+      ],
+      "title": "Watch Warren Buffett and Charlie Munger preside over full 2023 Berkshire Hathaway annual meeting",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2023-05-06",
+      "uploadDate": "2023-05-07",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 18996,
+      "topics": [],
+      "format": "earnings",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The 2023 Berkshire meeting was held on May 6, 2023, the last one Buffett and Munger presided over together. YouTube lists the upload as May 7, 2023. Morning and afternoon session videos also exist on the same CNBC Television channel; this is the single full-meeting file.",
+        "zh": "2023 年伯克希尔股东大会在 2023 年 5 月 6 日举行，是巴菲特和芒格一起主持的最后一次。YouTube 显示的上传日期是 2023 年 5 月 7 日。同一 CNBC Television 频道也有上午场和下午场；这里收录的是完整一场的版本。"
+      },
+      "chapters": [
+        {
+          "start": 269,
+          "title": "First quarter earnings review"
+        },
+        {
+          "start": 1197,
+          "title": "Banking and investment outlook"
+        },
+        {
+          "start": 1751,
+          "title": "Subsidiary performance updates"
+        },
+        {
+          "start": 2155,
+          "title": "AI, robotics and commercial real estate"
+        },
+        {
+          "start": 2380,
+          "title": "Value investing in the modern era"
+        },
+        {
+          "start": 2974,
+          "title": "Insurance and liabilities management"
+        },
+        {
+          "start": 3384,
+          "title": "Succession and corporate responsibility"
+        },
+        {
+          "start": 4163,
+          "title": "Energy transformation and future leadership"
+        },
+        {
+          "start": 4667,
+          "title": "Geopolitical outlook and economic strength"
+        },
+        {
+          "start": 5719,
+          "title": "Stories and lessons from business"
+        },
+        {
+          "start": 6306,
+          "title": "Reinsurance market and investments"
+        },
+        {
+          "start": 6615,
+          "title": "Business model advantages and Japan"
+        },
+        {
+          "start": 8163,
+          "title": "Investment specifics: Apple and Paramount"
+        },
+        {
+          "start": 9131,
+          "title": "Accounting principles and future outlook"
+        },
+        {
+          "start": 9884,
+          "title": "Afternoon session: banking and economics"
+        },
+        {
+          "start": 10707,
+          "title": "Big banks vs regional banks"
+        },
+        {
+          "start": 11344,
+          "title": "Fiscal policy, debt, and inflation"
+        },
+        {
+          "start": 12568,
+          "title": "Subsidiaries: See's Candy and NetJets"
+        },
+        {
+          "start": 13388,
+          "title": "Energy transition and oil investments"
+        },
+        {
+          "start": 14749,
+          "title": "Elon Musk, capital allocation, and accounting"
+        },
+        {
+          "start": 15553,
+          "title": "Mentorship, family, and concluding remarks"
+        },
+        {
+          "start": 16503,
+          "title": "Final Q&A and wrap up"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "2RbGDN9HWO4",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett"
+      ],
+      "title": "Iconic investor Warren Buffett lays out the history of the US economy",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2020-05-02",
+      "uploadDate": "2020-05-04",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 3360,
+      "topics": [],
+      "format": "earnings",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official CNBC excerpt of Buffett’s remarks on U.S. economic history during the May 2, 2020 Berkshire annual meeting — not the full meeting. A complete official YouTube recording of the 2020 meeting was not found on CNBC Television or Yahoo Finance; the authorized full meeting is in the CNBC Warren Buffett Archive and was originally webcast by Yahoo Finance.",
+        "zh": "这是 CNBC 官方节选，出自 2020 年 5 月 2 日伯克希尔股东大会上巴菲特关于美国经济史的讲话，不是完整会议。CNBC Television 和 Yahoo Finance 的 YouTube 频道上没有找到 2020 年完整官方录像；完整授权版本在 CNBC 的沃伦·巴菲特档案中，当年由 Yahoo Finance 网络直播。"
+      },
+      "chapters": [
+        {
+          "start": 1617,
+          "title": "The 1929 Crash Which Led to the Great Depression"
+        },
+        {
+          "start": 1795,
+          "title": "The Great Depression"
+        },
+        {
+          "start": 2181,
+          "title": "The Fdic"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "JvEas_zZ4fM",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett"
+      ],
+      "title": "Watch CNBC's full interview with Berkshire Hathaway CEO Warren Buffett",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2020-02-24",
+      "uploadDate": "2020-02-24",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 7257,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 158,
+          "title": "Investing in businesses"
+        },
+        {
+          "start": 352,
+          "title": "Compound interest and bonds"
+        },
+        {
+          "start": 506,
+          "title": "Stocks versus bonds"
+        },
+        {
+          "start": 646,
+          "title": "Berkshire's buying strategy"
+        },
+        {
+          "start": 782,
+          "title": "Economic outlook and virus"
+        },
+        {
+          "start": 947,
+          "title": "Impact on specific sectors"
+        },
+        {
+          "start": 1139,
+          "title": "Airline and bank investments"
+        },
+        {
+          "start": 1371,
+          "title": "Impact of low interest rates"
+        },
+        {
+          "start": 1581,
+          "title": "Risks to insurance and debt"
+        },
+        {
+          "start": 1749,
+          "title": "Treasury debt management"
+        },
+        {
+          "start": 1864,
+          "title": "Market selloff strategy"
+        },
+        {
+          "start": 1943,
+          "title": "Berkshire's structure"
+        },
+        {
+          "start": 2291,
+          "title": "Subsidiary performance"
+        },
+        {
+          "start": 2459,
+          "title": "Pandemic risks and impact"
+        },
+        {
+          "start": 2806,
+          "title": "Bill Gates and pandemics"
+        },
+        {
+          "start": 2955,
+          "title": "Corporate breakup value"
+        },
+        {
+          "start": 3117,
+          "title": "Director responsibilities"
+        },
+        {
+          "start": 3296,
+          "title": "Banking sector overview"
+        },
+        {
+          "start": 3496,
+          "title": "Wells Fargo scandal lessons"
+        },
+        {
+          "start": 3665,
+          "title": "Succession and Todd Combs"
+        },
+        {
+          "start": 3878,
+          "title": "Investment manager records"
+        },
+        {
+          "start": 4025,
+          "title": "Berkshire performance vs S&P"
+        },
+        {
+          "start": 4272,
+          "title": "Cash position and Apple"
+        },
+        {
+          "start": 4467,
+          "title": "Politics and capitalism"
+        },
+        {
+          "start": 4661,
+          "title": "Capitalism and inequality"
+        },
+        {
+          "start": 4841,
+          "title": "Stock buybacks"
+        },
+        {
+          "start": 4941,
+          "title": "Apple's business model"
+        },
+        {
+          "start": 5158,
+          "title": "Smartphone adoption"
+        },
+        {
+          "start": 5323,
+          "title": "Charlie Munger partnership"
+        },
+        {
+          "start": 5531,
+          "title": "Interest rate concerns"
+        },
+        {
+          "start": 5707,
+          "title": "Valuation of businesses"
+        },
+        {
+          "start": 5831,
+          "title": "March Madness"
+        },
+        {
+          "start": 5897,
+          "title": "Board diversity and independence"
+        },
+        {
+          "start": 6103,
+          "title": "ESG investing"
+        },
+        {
+          "start": 6241,
+          "title": "Cryptocurrency views"
+        },
+        {
+          "start": 6467,
+          "title": "Baseball and scandal"
+        },
+        {
+          "start": 6554,
+          "title": "ETFs and holdings"
+        },
+        {
+          "start": 6703,
+          "title": "Newspaper industry"
+        },
+        {
+          "start": 6825,
+          "title": "Berkshire headquarters"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "2hdDE7XYr30",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett",
+        "charlie-munger"
+      ],
+      "title": "Watch CNBC's full interview with Warren Buffett, Charlie Munger and Bill Gates",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2019-05-06",
+      "uploadDate": "2019-05-06",
+      "dateKind": "event",
+      "year": 2019,
+      "durationSec": 7566,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 65,
+          "title": "Mardi Gras shareholder spirit"
+        },
+        {
+          "start": 123,
+          "title": "Trade tariff dangers"
+        },
+        {
+          "start": 391,
+          "title": "Global impact of tariffs"
+        },
+        {
+          "start": 518,
+          "title": "Market reactions and risks"
+        },
+        {
+          "start": 643,
+          "title": "Impact on Berkshire businesses"
+        },
+        {
+          "start": 779,
+          "title": "Investment philosophy in uncertainty"
+        },
+        {
+          "start": 843,
+          "title": "Kraft Heinz restatement"
+        },
+        {
+          "start": 1069,
+          "title": "Kraft Heinz investment review"
+        },
+        {
+          "start": 1208,
+          "title": "Occidental Anadarko deal"
+        },
+        {
+          "start": 1595,
+          "title": "Long-term bet on oil"
+        },
+        {
+          "start": 1856,
+          "title": "Apple investment insight"
+        },
+        {
+          "start": 2039,
+          "title": "Apple's market position"
+        },
+        {
+          "start": 2218,
+          "title": "Share repurchase strategy"
+        },
+        {
+          "start": 2627,
+          "title": "Capital allocation priorities"
+        },
+        {
+          "start": 2832,
+          "title": "Cook on Berkshire's stake"
+        },
+        {
+          "start": 3103,
+          "title": "Corporate governance"
+        },
+        {
+          "start": 3315,
+          "title": "US-China relations"
+        },
+        {
+          "start": 3487,
+          "title": "Negotiation and leadership"
+        },
+        {
+          "start": 3816,
+          "title": "Trade and neighbors"
+        },
+        {
+          "start": 3931,
+          "title": "Buffett and Munger partnership"
+        },
+        {
+          "start": 4178,
+          "title": "Market valuations and cash"
+        },
+        {
+          "start": 4377,
+          "title": "IPO fervor"
+        },
+        {
+          "start": 4611,
+          "title": "Wells Fargo challenges"
+        },
+        {
+          "start": 4864,
+          "title": "Trade war fears"
+        },
+        {
+          "start": 5051,
+          "title": "Impact of tariffs"
+        },
+        {
+          "start": 5262,
+          "title": "Trade settlement prospects"
+        },
+        {
+          "start": 5487,
+          "title": "Berkshire in China"
+        },
+        {
+          "start": 5602,
+          "title": "US economic outlook"
+        },
+        {
+          "start": 5728,
+          "title": "Defending capitalism"
+        },
+        {
+          "start": 5926,
+          "title": "Socialism vs capitalism"
+        },
+        {
+          "start": 6223,
+          "title": "Equality and education"
+        },
+        {
+          "start": 6348,
+          "title": "Global health progress"
+        },
+        {
+          "start": 6500,
+          "title": "Malnutrition research"
+        },
+        {
+          "start": 6611,
+          "title": "US healthcare costs"
+        },
+        {
+          "start": 6774,
+          "title": "Market outlook"
+        },
+        {
+          "start": 6925,
+          "title": "Monetary policy concerns"
+        },
+        {
+          "start": 7115,
+          "title": "Reading recommendations"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "Pqc56crs56s",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett"
+      ],
+      "title": "CNBC's Becky Quick interviews Warren Buffett (2/25/19)",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2019-02-25",
+      "uploadDate": "2019-02-25",
+      "dateKind": "event",
+      "year": 2019,
+      "durationSec": 7201,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 208,
+          "title": "Grouping assets"
+        },
+        {
+          "start": 594,
+          "title": "Greg and Janes compensation"
+        },
+        {
+          "start": 660,
+          "title": "Greg and Jane at annual meeting"
+        },
+        {
+          "start": 836,
+          "title": "Ted and Todds performance"
+        },
+        {
+          "start": 992,
+          "title": "Geico"
+        },
+        {
+          "start": 1039,
+          "title": "Kraft Heinz"
+        },
+        {
+          "start": 1395,
+          "title": "Millennials changing habits"
+        },
+        {
+          "start": 1444,
+          "title": "Kraft Heinz under investing"
+        },
+        {
+          "start": 1569,
+          "title": "Buying more Kraft Heinz"
+        },
+        {
+          "start": 1770,
+          "title": "Creighton vs Xavier"
+        },
+        {
+          "start": 1962,
+          "title": "Buy Signals"
+        },
+        {
+          "start": 2142,
+          "title": "Private Equity"
+        },
+        {
+          "start": 2176,
+          "title": "Why didnt a large acquisition happen"
+        },
+        {
+          "start": 2503,
+          "title": "Trade talks with China"
+        },
+        {
+          "start": 2570,
+          "title": "Are you relieved"
+        },
+        {
+          "start": 2642,
+          "title": "Are you getting a fair shake"
+        },
+        {
+          "start": 2679,
+          "title": "GE selling biopharma"
+        },
+        {
+          "start": 2745,
+          "title": "Viewer questions"
+        },
+        {
+          "start": 2976,
+          "title": "Unfunded pension liabilities"
+        },
+        {
+          "start": 3112,
+          "title": "Illinois and New Jersey"
+        },
+        {
+          "start": 3125,
+          "title": "Amazon"
+        },
+        {
+          "start": 3222,
+          "title": "New taxes"
+        },
+        {
+          "start": 3233,
+          "title": "New taxation plans"
+        },
+        {
+          "start": 3356,
+          "title": "Rich people leaving the US"
+        },
+        {
+          "start": 3436,
+          "title": "Giving money to charity"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "Wm8WEDX_PRQ",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett"
+      ],
+      "title": "Watch Warren Buffett's Gatehouse interview (3/29/19)",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCtelevision",
+      "platform": "youtube",
+      "date": "2019-03-29",
+      "uploadDate": "2019-03-28",
+      "dateKind": "event",
+      "year": 2019,
+      "durationSec": 2593,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Recorded at The Gatehouse Hands Up for Success luncheon. The title dates the interview to March 29, 2019; a near-duplicate livestream of the same event also exists as Q5UAyHhlFCs and was not added separately.",
+        "zh": "在 The Gatehouse Hands Up for Success 午餐会上录制。标题写明访谈在 2019 年 3 月 29 日；同一活动还有一条接近重复的直播 Q5UAyHhlFCs，没有另行收录。"
+      },
+      "chapters": [
+        {
+          "start": 213,
+          "title": "Economic outlook"
+        },
+        {
+          "start": 362,
+          "title": "Interest rates and investing"
+        },
+        {
+          "start": 564,
+          "title": "Airline industry investments"
+        },
+        {
+          "start": 747,
+          "title": "General Motors and innovation"
+        },
+        {
+          "start": 907,
+          "title": "Capitalism and social impact"
+        },
+        {
+          "start": 1090,
+          "title": "Valuing new investments"
+        },
+        {
+          "start": 1292,
+          "title": "Apple and entertainment media"
+        },
+        {
+          "start": 1652,
+          "title": "Financials and payment systems"
+        },
+        {
+          "start": 1739,
+          "title": "Wells Fargo management"
+        },
+        {
+          "start": 1853,
+          "title": "Real estate brokerage fees"
+        },
+        {
+          "start": 2016,
+          "title": "Philanthropy and values"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "2a9Lx9J8uSs",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett"
+      ],
+      "title": "Warren Buffett, Chairman, Berkshire Hathaway Investment Group | Terry Leadership Speaker Series",
+      "channel": "Terry College of Business at the University of Georgia",
+      "channelUrl": "https://www.youtube.com/@TerryCollege",
+      "platform": "youtube",
+      "date": "2001-07-18",
+      "uploadDate": "2011-04-04",
+      "dateKind": "event",
+      "year": 2001,
+      "durationSec": 4630,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The Terry College description dates this lecture and Q&A to July 18, 2001. The date shown is when the official Terry College channel uploaded this copy, April 4, 2011.",
+        "zh": "特里商学院的简介写明这场讲座和问答在 2001 年 7 月 18 日。显示的日期是特里商学院官方频道上传这一版的日期：2011 年 4 月 4 日。"
+      },
+      "chapters": [
+        {
+          "start": 257,
+          "title": "Career Advice and Choosing Work You Admire"
+        },
+        {
+          "start": 446,
+          "title": "Integrity, Character, and Building the Right Habits"
+        },
+        {
+          "start": 747,
+          "title": "Circle of Competence and Understanding Businesses"
+        },
+        {
+          "start": 1199,
+          "title": "Intrinsic Value and How Buffett Thinks About Investing"
+        },
+        {
+          "start": 1562,
+          "title": "Mistakes, Missed Opportunities, and Learning Over Time"
+        },
+        {
+          "start": 2180,
+          "title": "Long-Term Ownership, Discipline, and Market Behavior"
+        },
+        {
+          "start": 2482,
+          "title": "Philanthropy, Responsibility, and Giving Back"
+        },
+        {
+          "start": 2897,
+          "title": "Markets, Bubbles, and Investor Psychology"
+        },
+        {
+          "start": 3798,
+          "title": "Small Business, Entrepreneurship, and Competitive Advantage"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "Cvef-efSBB8",
+      "person": "warren-buffett",
+      "people": [
+        "warren-buffett",
+        "charlie-munger"
+      ],
+      "title": "Warren Buffett and Charlie Munger on picking winning stocks, businesses and more: Yahoo Finance",
+      "channel": "Yahoo Finance",
+      "channelUrl": "https://www.youtube.com/@YahooFinance",
+      "platform": "youtube",
+      "date": "2022-05-01",
+      "uploadDate": "2022-05-01",
+      "dateKind": "upload",
+      "year": 2020,
+      "durationSec": 9003,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "This official Yahoo Finance upload is a compilation of three interviews: Buffett on April 30, 2020; Buffett on May 22, 2019; and Munger on May 9, 2019. The date shown is the May 1, 2022 upload.",
+        "zh": "这是 Yahoo Finance 官方上传的三场访谈合集：巴菲特 2020 年 4 月 30 日、巴菲特 2019 年 5 月 22 日，以及芒格 2019 年 5 月 9 日。显示的日期是 2022 年 5 月 1 日的上传日期。"
+      },
+      "chapters": [
+        {
+          "start": 2940,
+          "title": "May 22, 2019 Legendary investor Warren Buffett, Chairman and CEO of Berkshire Hathaway, sat down with Yahoo Finance's Editor-in-Chief Andy Serwer, as part of an exclusive one-hour one-on-one interview from Omaha, NE."
+        },
+        {
+          "start": 8400,
+          "title": "May 9, 2019 Berkshire Hathaway Vice Chairman Charlie Munger sits down with Yahoo Finance Editor-in-Chief Andy Serwer, as part of an exclusive one-on-one interview from Omaha, NE, following the Berkshire Hathaway Annual Shareholders Meeting."
+        }
+      ],
+      "verifiedOn": "2026-11-30"
     }
   ]
 }
