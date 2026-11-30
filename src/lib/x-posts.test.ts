@@ -329,9 +329,9 @@ describe("on-demand year files", () => {
 
     const visible = (slug: string) =>
       catalogue.videos.filter((video) => video.person === slug || video.people?.includes(slug)).length;
-    assert.equal(visible("naval-ravikant"), 45);
-    assert.equal(visible("charlie-munger"), 15);
-    assert.equal(visible("warren-buffett"), 12);
+    assert.equal(visible("naval-ravikant"), 65);
+    assert.equal(visible("charlie-munger"), 16);
+    assert.equal(visible("warren-buffett"), 20);
     assert.equal(
       catalogue.videos.some((video) => video.companies?.includes("berkshire-hathaway")),
       false,
