@@ -131,25 +131,25 @@ export function XPostsPanel({ scope, displayName }: { scope: BrowseScope; displa
               href={postsQuery(pathname, search, { year: row.year === years[0]?.year ? null : row.year })}
               active={row.year === year}
               label={String(row.year)}
-              count={row.count}
+              count={formatCount(row.count, lang)}
             />
           ))}
         </div>
       </div>
 
       <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label={t.xFilterLabel}>
-        <FilterLink href={postsQuery(pathname, search, { only: "all" })} active={filter === "all"} label={t.xAll} count={summary?.count ?? 0} />
+        <FilterLink href={postsQuery(pathname, search, { only: "all" })} active={filter === "all"} label={t.xAll} count={formatCount(summary?.count ?? 0, lang)} />
         <FilterLink
           href={postsQuery(pathname, search, { only: "original" })}
           active={filter === "original"}
           label={t.xOriginal}
-          count={summary?.original ?? 0}
+          count={formatCount(summary?.original ?? 0, lang)}
         />
         <FilterLink
           href={postsQuery(pathname, search, { only: "replies" })}
           active={filter === "replies"}
           label={t.xReplies}
-          count={summary?.replies ?? 0}
+          count={formatCount(summary?.replies ?? 0, lang)}
         />
       </div>
 
@@ -181,7 +181,7 @@ export function XPostsPanel({ scope, displayName }: { scope: BrowseScope; displa
           {filtered.length > shown.length ? (
             <div className="mt-6 flex justify-center">
               <Button variant="outline" className="rounded-full px-5" onClick={() => setVisible((count) => count + POSTS_PAGE_SIZE)}>
-                {t.showMore} ({filtered.length - shown.length})
+                {t.showMore} ({formatCount(filtered.length - shown.length, lang)})
               </Button>
             </div>
           ) : null}
@@ -206,7 +206,7 @@ function postsQuery(
   return qs ? `${pathname}?${qs}` : pathname;
 }
 
-function YearLink({ href, active, label, count }: { href: string; active: boolean; label: string; count: number }) {
+function YearLink({ href, active, label, count }: { href: string; active: boolean; label: string; count: string }) {
   return (
     <Link
       href={href}
@@ -222,7 +222,7 @@ function YearLink({ href, active, label, count }: { href: string; active: boolea
   );
 }
 
-function FilterLink({ href, active, label, count }: { href: string; active: boolean; label: string; count: number }) {
+function FilterLink({ href, active, label, count }: { href: string; active: boolean; label: string; count: string }) {
   return (
     <Link
       href={href}

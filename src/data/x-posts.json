@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T03:44:47.969262+00:00",
+  "fetchedAt": "2026-11-30T06:10:35.387372+00:00",
   "source": "Public snapshot of official X accounts. Not a complete historical archive and not a live feed. Retweets excluded. Replies and quote posts included. Text longer than 280 characters is the full post text.",
   "accounts": [
     {
@@ -12,26 +12,26 @@
       "followers": 239571084,
       "tweetCount": 113173,
       "url": "https://x.com/elonmusk",
-      "fetched": 2964,
+      "fetched": 21857,
       "hasNextPage": true,
       "years": [
         {
           "year": 2026,
-          "count": 1075,
-          "original": 410,
-          "replies": 665
+          "count": 12788,
+          "original": 5023,
+          "replies": 7765
         },
         {
           "year": 2025,
-          "count": 525,
-          "original": 224,
-          "replies": 301
+          "count": 5506,
+          "original": 2111,
+          "replies": 3395
         },
         {
           "year": 2024,
-          "count": 423,
-          "original": 117,
-          "replies": 306
+          "count": 2622,
+          "original": 576,
+          "replies": 2046
         },
         {
           "year": 2023,

@@ -87,7 +87,7 @@ const copy = {
       "A public snapshot of {fetched} posts. The account has about {total} posts, so this is not a complete archive and not a live feed.",
     xSnapshotGrowing:
       "A growing public snapshot: {fetched} posts saved, of about {total} on the account. This is not a complete archive and not a live feed.",
-    xSnapshotSlice: "Years listed here are a first slice. They do not include every post from that year.",
+    xSnapshotSlice: "Some years in this list are only a slice, not every post from that year.",
     xSnapshotNear:
       "A public snapshot of {fetched} of the {total} posts listed on the account. The account was created on {created}. Retweets were left out, and the export has no further page. This is still not a live feed.",
     xFetchedNote:
@@ -280,7 +280,7 @@ const copy = {
     xNoPostsShort: "官方账号，尚无帖子",
     xSnapshotLead: "一份公开快照，共 {fetched} 条。该账号约有 {total} 条帖子，所以这不是完整档案，也不是实时动态。",
     xSnapshotGrowing: "一份仍在增加的公开快照：已保存 {fetched} 条，账号上约有 {total} 条。这不是完整档案，也不是实时动态。",
-    xSnapshotSlice: "这里列出的年份只是第一层切片，并不包含该年的每一条帖子。",
+    xSnapshotSlice: "其中有些年份只是切片，并不包含该年的每一条帖子。",
     xSnapshotNear:
       "账号显示共 {total} 条，这份快照收录了其中 {fetched} 条。账号创建于 {created}。转帖未收录，导出里也没有下一页。这仍然不是实时动态。",
     xFetchedNote: "快照时间：{date}。不含转帖，包含回复和引用。预览图由 X 托管，打不开时仍可前往原帖。打开帖子会离开本站。",
