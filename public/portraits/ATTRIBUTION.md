@@ -27,6 +27,13 @@ These files are small square crops stored in this repository for the letter-rail
 - License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0
 - The file here is a tighter crop of the face from that photograph.
 
+## Zhang Yiming — `zhang-yiming.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:The_CEO_Magazine_Cover.jpg
+- Credit: CEO Magazine — The CEO Magazine, https://theceomagazine.cn
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+- The file here is a tighter crop of the face from that magazine cover. Cover text, the masthead, and the rest of the layout were left out. This crop is shared under the same license.
+
 ## Lisa Su — `lisa-su.jpg`
 
 - Source: https://commons.wikimedia.org/wiki/File:AMD_CEO_Lisa_Su_20130415_cropped.jpg

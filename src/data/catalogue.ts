@@ -257,7 +257,7 @@ export function catalogueStats(list: Video[]) {
     count: list.length,
     hours: Math.round(seconds / 3600),
     chapters: list.filter((video) => video.chapters.length > 0).length,
-    yearStart: Math.min(...years),
-    yearEnd: Math.max(...years),
+    yearStart: years.length > 0 ? Math.min(...years) : null,
+    yearEnd: years.length > 0 ? Math.max(...years) : null,
   };
 }
