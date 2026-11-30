@@ -9,6 +9,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-[1120px] flex-col gap-1 px-5 py-5 text-sm text-muted-foreground sm:px-8">
         <p>{t.footer}</p>
         <p>{t.footerExtra}</p>
+        <p>{t.footerPosts}</p>
       </div>
     </footer>
   );
