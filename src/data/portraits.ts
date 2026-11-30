@@ -7,5 +7,6 @@ export const portraits: Record<string, string> = {
   "joe-rogan": `${base}/portraits/joe-rogan.jpg`,
   "steve-jobs": `${base}/portraits/steve-jobs.jpg`,
   "lisa-su": `${base}/portraits/lisa-su.jpg`,
+  "zhang-yiming": `${base}/portraits/zhang-yiming.jpg`,
 };
 

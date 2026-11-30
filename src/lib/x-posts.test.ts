@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync, statSync } from "node:fs";
 import { describe, it } from "node:test";
-import { accountForCompany, accountForPerson, postsFor, xAccounts, xFetchedAt, xSource } from "../data/x-posts.ts";
+import { accountForCompany, accountForPerson, savedCount, xAccounts, xFetchedAt, xSource, type XPost } from "../data/x-posts.ts";
+import { loadYearPosts, parseYear, POSTS_PAGE_SIZE, shardUrl, sortPosts } from "./x-archive.ts";
 import {
   accountState,
   appendPostsView,
@@ -13,8 +14,27 @@ import {
   snapshotDay,
 } from "./x-posts.ts";
 
+const indexUrl = new URL("../data/x-posts.json", import.meta.url);
+const publicRoot = new URL("../../public/x-posts/", import.meta.url);
+
+function readJson(url: URL) {
+  return JSON.parse(readFileSync(url, "utf8"));
+}
+
+function shardFile(handle: string, year: number): XPost[] {
+  return readJson(new URL(`${handle}/${year}.json`, publicRoot));
+}
+
+function postsForHandle(handle: string): XPost[] {
+  const dir = new URL(`${handle}/`, publicRoot);
+  const years = readdirSync(dir)
+    .filter((name) => name.endsWith(".json"))
+    .map((name) => Number(name.replace(/\.json$/, "")));
+  return sortPosts(years.flatMap((year) => shardFile(handle, year)));
+}
+
 describe("official X snapshot wiring", () => {
-  it("keeps only the confirmed accounts and drops pagination cursors", () => {
+  it("keeps the confirmed accounts and leaves post bodies out of the index", () => {
     assert.deepEqual(
       xAccounts.map((account) => `${account.kind}:${account.slug}`),
       [
@@ -23,6 +43,7 @@ describe("official X snapshot wiring", () => {
         "person:lisa-su",
         "person:jensen-huang",
         "person:steve-jobs",
+        "person:zhang-yiming",
         "company:spacex",
         "company:tesla",
         "company:nvidia",
@@ -30,9 +51,13 @@ describe("official X snapshot wiring", () => {
         "company:apple",
       ],
     );
-    const text = readFileSync(new URL("../data/x-posts.json", import.meta.url), "utf8");
+    const index = readJson(indexUrl);
+    const text = readFileSync(indexUrl, "utf8");
+    assert.equal("posts" in index, false);
     assert.equal(text.includes("nextToken"), false);
-    assert.equal(text.includes("t.co/"), true);
+    assert.equal(text.includes("pagination"), false);
+    assert.equal(text.includes("createdAt"), false);
+    assert.ok(statSync(indexUrl).size < 20_000);
     assert.match(xSource, /snapshot/i);
     assert.equal(snapshotDay(xFetchedAt), "2026-11-30");
   });
@@ -41,10 +66,35 @@ describe("official X snapshot wiring", () => {
     const musk = accountForPerson("elon-musk");
     assert.equal(musk?.handle, "elonmusk");
     assert.equal(musk?.userId, "44196397");
-    assert.equal(musk?.tweetCount, 113103);
-    assert.equal(postsFor(musk).length, 25);
+    assert.equal(musk?.tweetCount, 113173);
+    assert.equal(musk?.fetched, 1266);
+    assert.equal(savedCount(musk), 1266);
+    assert.equal(musk?.hasNextPage, true);
     assert.equal(accountState(musk), "snapshot");
     assert.equal(isNearComplete(musk!), false);
+    assert.ok((musk?.tweetCount ?? 0) > (musk?.fetched ?? 0));
+    assert.deepEqual(
+      musk?.years.map((row) => [row.year, row.count]),
+      [
+        [2026, 125],
+        [2025, 100],
+        [2024, 100],
+        [2023, 198],
+        [2022, 200],
+        [2021, 50],
+        [2020, 50],
+        [2019, 50],
+        [2018, 50],
+        [2017, 50],
+        [2016, 50],
+        [2015, 50],
+        [2014, 50],
+        [2013, 50],
+        [2012, 50],
+        [2011, 42],
+        [2010, 1],
+      ],
+    );
 
     const huang = accountForPerson("jensen-huang");
     assert.equal(huang?.handle, "JensenHuang");
@@ -52,28 +102,40 @@ describe("official X snapshot wiring", () => {
     assert.equal(huang?.tweetCount, 22);
     assert.equal(huang?.accountCreated, "2026-06-26");
     assert.equal(huang?.affiliation, "NVIDIA");
-    assert.equal(postsFor(huang).length, 21);
+    assert.equal(huang?.fetched, 21);
+    assert.equal(savedCount(huang), 21);
     assert.equal(huang?.hasNextPage, false);
     assert.equal(isNearComplete(huang!), true);
+    assert.deepEqual(huang?.years, [{ year: 2026, count: 21, original: 17, replies: 4 }]);
 
     const rogan = accountForPerson("joe-rogan");
     assert.equal(rogan?.handle, "joerogan");
     assert.equal(rogan?.userId, "18208354");
     assert.equal(rogan?.tweetCount, 45737);
-    assert.equal(postsFor(rogan).length, 24);
+    assert.equal(savedCount(rogan), 24);
 
     const su = accountForPerson("lisa-su");
     assert.equal(su?.handle, "LisaSu");
     assert.equal(su?.userId, "836224570013138944");
     assert.equal(su?.tweetCount, 560);
     assert.equal(su?.affiliation, "AMD");
-    assert.equal(postsFor(su).length, 25);
+    assert.equal(savedCount(su), 25);
 
     const jobs = accountForPerson("steve-jobs");
     assert.equal(jobs?.handle, null);
     assert.equal(jobs?.url, null);
-    assert.equal(postsFor(jobs).length, 0);
+    assert.equal(savedCount(jobs), 0);
+    assert.deepEqual(jobs?.years, []);
     assert.equal(accountState(jobs), "no-account");
+
+    const zhang = accountForPerson("zhang-yiming");
+    assert.equal(zhang?.handle, null);
+    assert.equal(zhang?.userId, null);
+    assert.equal(zhang?.url, null);
+    assert.equal(zhang?.tweetCount, null);
+    assert.equal(savedCount(zhang), 0);
+    assert.deepEqual(zhang?.years, []);
+    assert.equal(accountState(zhang), "no-account");
     assert.equal(accountState(accountForPerson("nobody")), "unlisted");
   });
 
@@ -89,7 +151,8 @@ describe("official X snapshot wiring", () => {
       assert.equal(account?.handle, handle);
       assert.equal(account?.verifiedType, "business");
       assert.equal(account?.tweetCount, total);
-      assert.equal(postsFor(account).length, fetched);
+      assert.equal(savedCount(account), fetched);
+      assert.equal(account?.fetched, fetched);
       assert.equal(accountState(account), "snapshot");
     }
 
@@ -99,30 +162,118 @@ describe("official X snapshot wiring", () => {
     assert.equal(apple?.verifiedType, "business");
     assert.equal(apple?.tweetCount, 0);
     assert.equal(apple?.url, "https://x.com/Apple");
-    assert.equal(postsFor(apple).length, 0);
+    assert.equal(savedCount(apple), 0);
+    assert.deepEqual(apple?.years, []);
     assert.equal(accountState(apple), "no-posts");
     assert.equal(isNearComplete(apple!), false);
   });
 
-  it("keeps full post text, original links, and remote previews", () => {
-    const posts = xAccounts.flatMap((account) => postsFor(account));
-    assert.ok(posts.length > 0);
-    assert.ok(posts.some((post) => post.text.length > 280));
-    for (const post of posts) {
-      assert.match(post.url, /^https:\/\/x\.com\/[^/]+\/status\/\d+$/);
-      assert.equal(post.url.endsWith(`/${post.id}`), true);
-      assert.equal(typeof post.isReply, "boolean");
-      assert.equal(typeof post.isQuote, "boolean");
-      assert.equal(typeof post.publicMetrics.like_count, "number");
-      for (const media of post.media) {
-        assert.match(media.previewUrl, /^https:\/\/pbs\.twimg\.com\//);
-        assert.equal(media.previewUrl.startsWith("/"), false);
+  it("keeps the other accounts' saved posts and replaces only Musk and Huang", () => {
+    const rogan = postsForHandle("joerogan");
+    assert.equal(rogan.length, 24);
+    assert.equal(rogan[0]?.id, "2122837993392423245");
+    assert.equal(rogan[0]?.text.startsWith("One of the wildest and most exciting men in MMA"), true);
+
+    const su = postsForHandle("LisaSu");
+    assert.equal(su.length, 25);
+    assert.equal(su[0]?.id, "2126766074297188403");
+
+    assert.equal(postsForHandle("SpaceX")[0]?.id, "2127071288443244762");
+    assert.equal(postsForHandle("Tesla")[0]?.id, "2126043628632203732");
+    assert.equal(postsForHandle("nvidia")[0]?.id, "2126723447929618586");
+    assert.equal(postsForHandle("AMD")[0]?.id, "2126085690572378242");
+    assert.equal(postsForHandle("SpaceX").length, 25);
+    assert.equal(postsForHandle("Tesla").length, 25);
+    assert.equal(postsForHandle("nvidia").length, 24);
+    assert.equal(postsForHandle("AMD").length, 23);
+  });
+});
+
+describe("on-demand year files", () => {
+  it("loads a static year file and does not call X", async () => {
+    const requested: string[] = [];
+    const posts = await loadYearPosts("elonmusk", 2010, async (input) => {
+      const url = String(input);
+      requested.push(url);
+      assert.equal(url.includes("x.com"), false);
+      assert.equal(url.includes("api.twitter.com"), false);
+      const body = readFileSync(new URL("elonmusk/2010.json", publicRoot));
+      return new Response(body, { status: 200, headers: { "content-type": "application/json" } });
+    });
+    assert.deepEqual(requested, ["/x-posts/elonmusk/2010.json"]);
+    assert.equal(posts.length, 1);
+    assert.equal(posts[0]?.createdAt.slice(0, 4), "2010");
+    assert.equal(shardUrl("JensenHuang", 2026, "/public-record"), "/public-record/x-posts/JensenHuang/2026.json");
+    assert.equal(POSTS_PAGE_SIZE < 1266, true);
+
+    const loader = readFileSync(new URL("./x-archive.ts", import.meta.url), "utf8");
+    assert.equal(loader.includes("api.x.com"), false);
+    assert.equal(loader.includes("api.twitter.com"), false);
+  });
+
+  it("matches each year file to the index and keeps Musk incomplete", () => {
+    const musk = accountForPerson("elon-musk")!;
+    let replies = 0;
+    let original = 0;
+    const ids = new Set<string>();
+    for (const row of musk.years) {
+      const posts = shardFile("elonmusk", row.year);
+      assert.equal(posts.length, row.count);
+      assert.equal(posts.filter((post) => post.isReply).length, row.replies);
+      assert.equal(posts.filter((post) => !post.isReply).length, row.original);
+      replies += row.replies;
+      original += row.original;
+      for (let i = 1; i < posts.length; i += 1) {
+        const newer = posts[i - 1];
+        const older = posts[i];
+        assert.ok(newer && older);
+        assert.ok(newer.createdAt >= older.createdAt);
+        assert.equal(newer.createdAt.slice(0, 4), String(row.year));
+      }
+      for (const post of posts) {
+        assert.equal(ids.has(post.id), false);
+        ids.add(post.id);
+        assert.match(post.url, /^https:\/\/x\.com\/elonmusk\/status\/\d+$/);
+        assert.equal(post.url.endsWith(`/${post.id}`), true);
+        for (const media of post.media) {
+          assert.match(media.previewUrl, /^https:\/\/pbs\.twimg\.com\//);
+        }
       }
     }
-    const huang = postsFor(accountForPerson("jensen-huang"));
-    for (let i = 1; i < huang.length; i += 1) {
-      assert.ok(huang[i - 1].createdAt >= huang[i].createdAt);
-    }
+    assert.equal(ids.size, 1266);
+    assert.equal(replies, 802);
+    assert.equal(original, 464);
+    assert.equal(parseYear(null, musk.years), 2026);
+    assert.equal(parseYear("2011", musk.years), 2011);
+    assert.equal(parseYear("1999", musk.years), 2026);
+    assert.equal(musk.newestId, "2127220819453518143");
+    assert.equal(musk.oldestId, "15434727182");
+
+    const huangPosts = shardFile("JensenHuang", 2026);
+    assert.equal(huangPosts.length, 21);
+    assert.equal(huangPosts.some((post) => post.text.length > 280), true);
+    assert.equal(filterPosts(huangPosts, "replies").length, 4);
+    assert.equal(filterPosts(huangPosts, "original").length, 17);
+  });
+
+  it("does not invent an X account or videos for Zhang Yiming, and keeps Jobs the same way", () => {
+    const catalogue = readJson(new URL("../data/catalogue.json", import.meta.url)) as {
+      people: Array<{ slug: string; name: string; nameZh: string; letter: { en: string; zh: string } }>;
+      videos: Array<{ person?: string; people?: string[] }>;
+    };
+    const zhang = catalogue.people.find((person) => person.slug === "zhang-yiming");
+    assert.equal(zhang?.name, "Zhang Yiming");
+    assert.equal(zhang?.nameZh, "张一鸣");
+    assert.equal(zhang?.letter.en, "Z");
+    assert.equal(zhang?.letter.zh, "Z");
+    assert.equal(
+      catalogue.videos.some((video) => video.person === "zhang-yiming" || video.people?.includes("zhang-yiming")),
+      false,
+    );
+    const attribution = readFileSync(new URL("../../public/portraits/ATTRIBUTION.md", import.meta.url), "utf8");
+    assert.match(attribution, /Zhang Yiming/);
+    assert.match(attribution, /CC BY-SA 4\.0/);
+    assert.equal(statSync(new URL("../../public/portraits/zhang-yiming.jpg", import.meta.url)).size > 0, true);
   });
 });
 
@@ -148,8 +299,9 @@ describe("post filters", () => {
       filterPosts(posts, "replies").map((post) => post.id),
       ["b"],
     );
-    assert.equal(filterPosts(postsFor(accountForPerson("elon-musk")), "replies").length, 12);
-    assert.equal(filterPosts(postsFor(accountForPerson("elon-musk")), "original").length, 13);
+    const musk2026 = shardFile("elonmusk", 2026);
+    assert.equal(filterPosts(musk2026, "replies").length, accountForPerson("elon-musk")?.years.find((row) => row.year === 2026)?.replies);
+    assert.equal(musk2026.length > POSTS_PAGE_SIZE, true);
   });
 
   it("linkifies mentions and urls without eating the following sentence", () => {

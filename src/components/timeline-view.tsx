@@ -26,6 +26,9 @@ function TimelineBody() {
     <article className="mx-auto max-w-[1120px] px-5 py-10 sm:px-8 sm:py-14">
       <h1 className="text-5xl font-black tracking-[-0.045em] sm:text-6xl">{t.timelineTitle}</h1>
       <p className="mt-4 max-w-xl text-muted-foreground">{t.timelineLede}</p>
+      {years.length === 0 ? (
+        <p className="mt-10 text-sm leading-6 text-muted-foreground">{t.emptyFile}</p>
+      ) : (
       <div className="mt-10 space-y-10">
         {years.map((year) => {
           const rows = list
@@ -57,6 +60,7 @@ function TimelineBody() {
           );
         })}
       </div>
+      )}
     </article>
   );
 }

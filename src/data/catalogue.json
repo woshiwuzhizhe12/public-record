@@ -120,6 +120,30 @@
         "en": "AMD keynotes and long interviews with Dr. Lisa Su, kept in one unofficial file. Videos play from the channel that published them. Dates and runtimes were checked against YouTube.",
         "zh": "苏姿丰博士的 AMD 主题演讲和长访谈，收在一份非官方档案里。视频在原频道播放。日期和时长已对照 YouTube 核对。"
       }
+    },
+    {
+      "slug": "zhang-yiming",
+      "name": "Zhang Yiming",
+      "nameZh": "张一鸣",
+      "active": true,
+      "letter": {
+        "en": "Z",
+        "zh": "Z"
+      },
+      "headline": {
+        "en": [
+          "Zhang Yiming,",
+          "the open file."
+        ],
+        "zh": [
+          "张一鸣，",
+          "一份公开档案。"
+        ]
+      },
+      "lede": {
+        "en": "ByteDance’s founder. This unofficial file has no verified public appearance yet, and no official X account. The public page is https://weibo.com/zhangyiming.",
+        "zh": "字节跳动创始人。这份非官方档案还没有核对过的公开出场，也没有官方 X 账号。公开页面是 https://weibo.com/zhangyiming 。"
+      }
     }
   ],
   "videos": [

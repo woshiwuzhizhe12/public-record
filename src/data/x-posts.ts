@@ -26,6 +26,13 @@ export type XPost = {
   media: XMedia[];
 };
 
+export type XYearShard = {
+  year: number;
+  count: number;
+  original: number;
+  replies: number;
+};
+
 export type XAccount = {
   kind: "person" | "company";
   slug: string;
@@ -38,6 +45,7 @@ export type XAccount = {
   url: string | null;
   fetched: number;
   hasNextPage: boolean;
+  years: XYearShard[];
   newestId?: string;
   oldestId?: string;
   affiliation?: string;
@@ -49,17 +57,9 @@ type SnapshotFile = {
   fetchedAt: string;
   source: string;
   accounts: XAccount[];
-  posts: Record<string, XPost[]>;
 };
 
 const snapshot = raw as SnapshotFile;
-
-const postsByHandle = new Map<string, XPost[]>(
-  Object.entries(snapshot.posts).map(([handle, posts]) => [
-    handle,
-    posts.slice().sort((a, b) => b.createdAt.localeCompare(a.createdAt) || b.id.localeCompare(a.id)),
-  ]),
-);
 
 const personAccounts = new Map<string, XAccount>();
 const companyAccounts = new Map<string, XAccount>();
@@ -80,7 +80,9 @@ export function accountForCompany(slug: string): XAccount | undefined {
   return companyAccounts.get(slug);
 }
 
-export function postsFor(account: XAccount | undefined): XPost[] {
-  if (!account?.handle) return [];
-  return postsByHandle.get(account.handle) ?? [];
+/** Posts saved in the static snapshot. Year files are loaded separately. */
+export function savedCount(account: XAccount | undefined): number {
+  if (!account) return 0;
+  if (account.years.length > 0) return account.years.reduce((sum, row) => sum + row.count, 0);
+  return account.fetched;
 }

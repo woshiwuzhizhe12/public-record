@@ -1,11 +1,14 @@
-// Turn a raw official-posts export into src/data/x-posts.json.
+// Turn a raw official-posts export into one normalized JSON file.
 // This script only reads and writes local JSON. It does not call x.com.
 //
-//   node scripts/normalize-x-posts.mjs raw.json src/data/x-posts.json
+//   node scripts/normalize-x-posts.mjs raw.json /tmp/normalized.json
+//   node scripts/publish-x-posts.mjs /tmp/normalized.json
 //
-// The raw file is the shape of the attached snapshot: accounts[], posts by
+// The raw file is the shape of a collection export: accounts[], posts by
 // handle, and meta[handle].{fetched,resultCount,newestId,oldestId,nextToken}.
 // Pagination cursors are dropped. Retweets are not added back.
+// publish-x-posts.mjs merges that file into the static year shards. Do not
+// commit the normalized file as src/data/x-posts.json: that index stays small.
 
 import { readFileSync, writeFileSync } from "node:fs";
 

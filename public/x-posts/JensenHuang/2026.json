@@ -1,0 +1,426 @@
+[
+  {
+    "id": "2122726005219737649",
+    "url": "https://x.com/JensenHuang/status/2122726005219737649",
+    "createdAt": "2026-11-17T16:18:12.000Z",
+    "text": "Over the past week, I’ve been overwhelmed by the love and support of friends, industry colleagues, and people I've never met. Thank you to everyone who has shown kindness to my family and me. It means the world to me.\n\nI came to the United States 53 years ago, and becoming an American citizen is one of the greatest gifts and proudest moments of my life. NVIDIA has been my life’s work. Building it into the company it is today alongside my colleagues has been a privilege and an honor. Nowhere but in America could a company like NVIDIA be possible. I love our country, and I love NVIDIA.\n\nI did not live up to the standards expected of everyone at NVIDIA, and I have made serious mistakes in my personal life. I created problems for the Board that I deeply regret. I own my mistakes completely, and I am committed to cooperating with the Board’s independent investigation. \n\nSince my departure, I’ve seen an outpouring of calls from NVIDIA’s employees, investors, business partners, and customers for me to return as CEO. Many continue to reach out to me directly as the company navigates complex technology, market, competitive, and geopolitical dynamics. NVIDIA is a once-in-a-generation company. If the Board of Directors decides that my return is in the best interest of our shareholders, our employees, the company, and America, I would be honored to answer these calls and return as CEO.\n\nThank you again to everyone who has shared their good wishes. I am profoundly humbled by your support. To my family: I love you, and I will spend the rest of my life being worthy of yours.\n\nJensen",
+    "isReply": false,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 82550,
+      "impression_count": 62182614,
+      "like_count": 1186646,
+      "quote_count": 24853,
+      "reply_count": 65231,
+      "retweet_count": 122526
+    },
+    "media": []
+  },
+  {
+    "id": "2114773600574279837",
+    "url": "https://x.com/JensenHuang/status/2114773600574279837",
+    "createdAt": "2026-10-26T17:38:11.000Z",
+    "text": "I was the opening act for a family of ducks.\n\nThank you, Berlin. What a GTC.\n\nEurope is building its AI ecosystem and economy, from AI factories to agents to robots.\n\nDSX POD: Vera Rubin modular factories built, cabled and tested in the factory, then delivered ready to produce intelligence.\n\nAgents: models, harnesses, sandboxes, knowledge and tools. NVIDIA Agent Toolkit brings the pieces together so companies control what their agents know, access and do.  NVIDIA OpenShell enhances safety.\n\nPhysical AI: new customers across AI-RAN, robotaxis and robotics.\n\nPersonal AI: after four years building with Microsoft, RTX Spark brings personal agents to the Windows PC.\n\nThank you to President @EmmanuelMacron, Prime Minister @andyburnham and Chancellor @bundeskanzler for hosting me. Great to celebrate Sferical One with Sweden’s technology leaders. And thank you to President @TokayevKZ for the warm welcome.\n\nAnd to our partners and NVIDIA teams: thank you for making it happen.\n\nThe keynote is here: https://t.co/s9GISZ1Swi",
+    "isReply": false,
+    "isQuote": true,
+    "publicMetrics": {
+      "bookmark_count": 1455,
+      "impression_count": 11710305,
+      "like_count": 15295,
+      "quote_count": 268,
+      "reply_count": 5067,
+      "retweet_count": 979
+    },
+    "media": []
+  },
+  {
+    "id": "2108035064441520342",
+    "url": "https://x.com/JensenHuang/status/2108035064441520342",
+    "createdAt": "2026-10-08T03:21:39.000Z",
+    "text": "Awesome day, @satyanadella! \n\nWindows sparked a platform shift that created a new industry for NVIDIA. Then we invented programmable shading GPUs for DirectX, which led to CUDA. \n\nThen we partnered to bring GPU supercomputers to Azure, which helped OpenAI train GPT. That collaboration inspired us to reinvent Windows for the age of personal agents.\n\n4 years. Thousands of engineering years between us.\n\nSo proud of what we built together.",
+    "isReply": false,
+    "isQuote": true,
+    "publicMetrics": {
+      "bookmark_count": 850,
+      "impression_count": 2851844,
+      "like_count": 9713,
+      "quote_count": 131,
+      "reply_count": 1252,
+      "retweet_count": 805
+    },
+    "media": []
+  },
+  {
+    "id": "2105348324484342238",
+    "url": "https://x.com/JensenHuang/status/2105348324484342238",
+    "createdAt": "2026-09-30T17:25:30.000Z",
+    "text": "Yesterday at the White House, leaders from across our industry came together to sign the White House Accord on Super Intelligence.\n\nThe principle is simple: the companies building this technology have the primary responsibility to develop and deploy it safely, and to be accountable when they fall short.\n\nThe Accord reinforces that responsibility with robust internal controls, independent external evaluation, and board level oversight.\n\nSuper Intelligence offers an extraordinary opportunity to advance discovery, productivity, security, health, and prosperity.\n\nThe future of Super Intelligence will be shaped not only by what it can do, but by the confidence it earns. By building with ambition, rigor, and responsibility, we can help ensure this extraordinary technology expands opportunity and improves lives for generations to come.",
+    "isReply": false,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 2456,
+      "impression_count": 3373271,
+      "like_count": 28111,
+      "quote_count": 770,
+      "reply_count": 3226,
+      "retweet_count": 3379
+    },
+    "media": [
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HTepwRjbgAAM2us.jpg",
+        "alt": null
+      },
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HTey3FEbUAAXxSs.jpg",
+        "alt": null
+      }
+    ]
+  },
+  {
+    "id": "2104501815484264479",
+    "url": "https://x.com/JensenHuang/status/2104501815484264479",
+    "createdAt": "2026-09-28T09:21:47.000Z",
+    "text": "NVIDIA Open Agent Safety Platform Reference Design combines NVIDIA OpenShell and NVIDIA Sentry.\n\nOpenShell is an open-source secure runtime that gives AI agents clear, enforceable boundaries. It traces their actions and enforces policy as they work.\n\nNVIDIA Sentry delivers added layer of security with hardware-based enforcement on NVIDIA BlueField, continuously monitoring agent activity through a trusted telemetry and detection pipeline and enabling millisecond-scale containment and quarantine.",
+    "isReply": true,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 529,
+      "impression_count": 930096,
+      "like_count": 3488,
+      "quote_count": 85,
+      "reply_count": 309,
+      "retweet_count": 348
+    },
+    "media": [
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HTSxL_1acAArAI2.jpg",
+        "alt": null
+      }
+    ]
+  },
+  {
+    "id": "2104499465055023424",
+    "url": "https://x.com/JensenHuang/status/2104499465055023424",
+    "createdAt": "2026-09-28T09:12:26.000Z",
+    "text": "Today, with over 100 industry partners, we introduced the NVIDIA Open Agent Safety Platform, bringing together OpenShell and Sentry.\n\nArtificial intelligence is extraordinary technology that will advance discovery, productivity, security, health, and prosperity for generations to come.\n\nBut its full promise can only be realized when people have confidence that AI is being built to be safe and deployed with wisdom and responsibility.\n\nThis is bigger than a single product. It's the beginning of an open ecosystem to build the trust layer for safe agent systems.\n\nTogether, we are building the foundation of the AI economy.\n\nTrust and innovation are not in conflict. Safety is how trust is earned. We must build not only the most capable AI, but the most trusted AI, so that this extraordinary technology can realize its enormous promise for the world. https://t.co/ugYWQ1MyRi",
+    "isReply": false,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 5074,
+      "impression_count": 11655836,
+      "like_count": 29666,
+      "quote_count": 1404,
+      "reply_count": 1981,
+      "retweet_count": 4277
+    },
+    "media": [
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HTSuRsKaUAE1VGz.jpg",
+        "alt": null
+      }
+    ]
+  },
+  {
+    "id": "2097118747509268885",
+    "url": "https://x.com/JensenHuang/status/2097118747509268885",
+    "createdAt": "2026-09-08T00:24:06.000Z",
+    "text": "NVIDIA compute is fungible, durable and highly rentable. It is a productive, revenue-generating asset. https://t.co/cvmjaNoiK8",
+    "isReply": false,
+    "isQuote": true,
+    "publicMetrics": {
+      "bookmark_count": 1265,
+      "impression_count": 2000146,
+      "like_count": 13538,
+      "quote_count": 311,
+      "reply_count": 791,
+      "retweet_count": 981
+    },
+    "media": []
+  },
+  {
+    "id": "2096700264569090384",
+    "url": "https://x.com/JensenHuang/status/2096700264569090384",
+    "createdAt": "2026-09-06T20:41:12.000Z",
+    "text": "@ChaseLochmiller @OpenAI GPT-6 Astra, trained on ~100K+ NVIDIA Grace Blackwell NVLink72. From ChatGPT to o1 to Astra in 4 years.\n\nAGI has arrived. Congratulations @OpenAI team.\n\n400K GPUs coming online next.",
+    "isReply": true,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 6455,
+      "impression_count": 12324948,
+      "like_count": 41643,
+      "quote_count": 2829,
+      "reply_count": 1845,
+      "retweet_count": 4708
+    },
+    "media": []
+  },
+  {
+    "id": "2095482647355244762",
+    "url": "https://x.com/JensenHuang/status/2095482647355244762",
+    "createdAt": "2026-09-03T12:02:49.000Z",
+    "text": "Exciting day for NVIDIA and @huggingface.\n\nOpen models strengthen safety and cybersecurity, accelerate innovation and diffusion, and enable sovereignty. They allow every developer, startup, university, industry and country to build with, customize and benefit from AI.\n\nThank you @ClementDelangue for coming to me.\n\nNVIDIA is going to be a great home for Hugging Face, its community and the future of open models. 🤗\n\nhttps://t.co/q8Om2Xc5ye",
+    "isReply": false,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 1933,
+      "impression_count": 6410671,
+      "like_count": 27667,
+      "quote_count": 1267,
+      "reply_count": 1745,
+      "retweet_count": 3289
+    },
+    "media": []
+  },
+  {
+    "id": "2094173025881272408",
+    "url": "https://x.com/JensenHuang/status/2094173025881272408",
+    "createdAt": "2026-08-30T21:18:51.000Z",
+    "text": "Gavin, spot on.\n\nAI is bringing manufacturing back to America and reindustrializing the nation after decades of offshoring.\n\nAI is creating demand that drives investment in our aging power grid and sustainable energy, powered by market forces, not subsidies.\n\nAI is creating construction and manufacturing jobs across energy plants, chip fabs and data centers.\n\nAI is creating new companies and industries. $400 billion has been invested in AI startups in the past six months alone.\n\nBuilders must partner with communities to build in their hometowns, earn trust and create local benefits.\n\nWe have an opportunity to create lasting benefits for communities across America and help America lead the next industrial revolution.",
+    "isReply": false,
+    "isQuote": true,
+    "publicMetrics": {
+      "bookmark_count": 3026,
+      "impression_count": 3301297,
+      "like_count": 20078,
+      "quote_count": 363,
+      "reply_count": 869,
+      "retweet_count": 2137
+    },
+    "media": []
+  },
+  {
+    "id": "2089331487342829862",
+    "url": "https://x.com/JensenHuang/status/2089331487342829862",
+    "createdAt": "2026-08-17T12:40:19.000Z",
+    "text": "https://t.co/WPqpdj0p2T",
+    "isReply": false,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 3688,
+      "impression_count": 3830228,
+      "like_count": 11255,
+      "quote_count": 654,
+      "reply_count": 744,
+      "retweet_count": 1358
+    },
+    "media": []
+  },
+  {
+    "id": "2088350155758313875",
+    "url": "https://x.com/JensenHuang/status/2088350155758313875",
+    "createdAt": "2026-08-14T19:40:51.000Z",
+    "text": "NVIDIA interns. This is an incredible time to be in technology. Loved having you for the summer.\nCome back and do your life’s work at @NVIDIA. https://t.co/QmcGZbJfkS",
+    "isReply": false,
+    "isQuote": true,
+    "publicMetrics": {
+      "bookmark_count": 349,
+      "impression_count": 1057135,
+      "like_count": 8724,
+      "quote_count": 75,
+      "reply_count": 434,
+      "retweet_count": 532
+    },
+    "media": []
+  },
+  {
+    "id": "2087755674650603534",
+    "url": "https://x.com/JensenHuang/status/2087755674650603534",
+    "createdAt": "2026-08-13T04:18:36.000Z",
+    "text": "The mighty A100 fleet are mission-capable from 2020 through 2029. NVIDIA computing is more than chips. CUDA gives developers and NVIDIA engineers a common platform to continually upgrade Ampere, Hopper and Blackwell throughout their useful lives.\nCUDA makes NVIDIA computing versatile. Versatility makes it fungible. Fungibility drives utilization and extends durability, making NVIDIA compute a productive asset: rentable, durable and financeable.",
+    "isReply": false,
+    "isQuote": true,
+    "publicMetrics": {
+      "bookmark_count": 583,
+      "impression_count": 1688308,
+      "like_count": 7780,
+      "quote_count": 196,
+      "reply_count": 419,
+      "retweet_count": 696
+    },
+    "media": []
+  },
+  {
+    "id": "2087184542050496763",
+    "url": "https://x.com/JensenHuang/status/2087184542050496763",
+    "createdAt": "2026-08-11T14:29:07.000Z",
+    "text": "Lightning strikes for continuous and long-run agents!\n\nNemotron 3.5 Lightning is smart, fast, efficient and open. https://t.co/HAvScA5yyY",
+    "isReply": false,
+    "isQuote": true,
+    "publicMetrics": {
+      "bookmark_count": 691,
+      "impression_count": 1695022,
+      "like_count": 9274,
+      "quote_count": 126,
+      "reply_count": 523,
+      "retweet_count": 782
+    },
+    "media": []
+  },
+  {
+    "id": "2086976424326693185",
+    "url": "https://x.com/JensenHuang/status/2086976424326693185",
+    "createdAt": "2026-08-11T00:42:08.000Z",
+    "text": "This is a big moment for computing and @NVIDIA. We’ve made the leap from building chips to creating a new investable asset class: AI factory infrastructure. Every company will be powered by it. Every country will build it.\n\nThanks to Larry Fink of @BlackRock, Jon Gray of @blackstone, Bruce Flatt of @Brookfield, David Solomon of @GoldmanSachs, Jim Zelter of @apolloglobal, and Waldemar Szlezak of @KKR_Co for joining me in this historic partnership to build the infrastructure of the AI industrial revolution.",
+    "isReply": true,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 173,
+      "impression_count": 390292,
+      "like_count": 2304,
+      "quote_count": 48,
+      "reply_count": 149,
+      "retweet_count": 222
+    },
+    "media": [
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HPZt-udbYAAEMHf.jpg",
+        "alt": null
+      }
+    ]
+  },
+  {
+    "id": "2086934705207959965",
+    "url": "https://x.com/JensenHuang/status/2086934705207959965",
+    "createdAt": "2026-08-10T21:56:21.000Z",
+    "text": "https://t.co/pppEbPVtfE",
+    "isReply": false,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 5491,
+      "impression_count": 6512853,
+      "like_count": 14655,
+      "quote_count": 1103,
+      "reply_count": 834,
+      "retweet_count": 1969
+    },
+    "media": []
+  },
+  {
+    "id": "2086844564674105404",
+    "url": "https://x.com/JensenHuang/status/2086844564674105404",
+    "createdAt": "2026-08-10T15:58:10.000Z",
+    "text": "DGX-1 turns 10!\n\nI delivered the first DGX-1 to OpenAI in SF on Aug 9, 2016. \n\nOn it, I wrote: \"To the future of computing and humanity.\" It was a new kind of computer for a new kind of software.\n\nTen years later, I gave Elon a DGX Spark while visiting SpaceX. \"From a single spark, a world of intelligence.\"\nSpark is 1 PFLOP of NVFP4 at 200W — 5x DGX-1, in a tiny desktop computer.\n\nJust imagine the next 10 years.",
+    "isReply": true,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 165,
+      "impression_count": 191673,
+      "like_count": 2052,
+      "quote_count": 63,
+      "reply_count": 175,
+      "retweet_count": 202
+    },
+    "media": [
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HPX1poEaIAAKeg_.jpg",
+        "alt": null
+      },
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HPX1rksbcAEOtk4.jpg",
+        "alt": null
+      }
+    ]
+  },
+  {
+    "id": "2085779369830822040",
+    "url": "https://x.com/JensenHuang/status/2085779369830822040",
+    "createdAt": "2026-08-07T17:25:28.000Z",
+    "text": "AI at the final frontier 🚀 https://t.co/ez5wpJ6U1b",
+    "isReply": false,
+    "isQuote": true,
+    "publicMetrics": {
+      "bookmark_count": 650,
+      "impression_count": 1762243,
+      "like_count": 25398,
+      "quote_count": 167,
+      "reply_count": 872,
+      "retweet_count": 1455
+    },
+    "media": []
+  },
+  {
+    "id": "2084656303046332747",
+    "url": "https://x.com/JensenHuang/status/2084656303046332747",
+    "createdAt": "2026-08-04T15:02:48.000Z",
+    "text": "Today, we’re launching Alpamayo 2 Super, our frontier open reasoning model for autonomous vehicles.\n\nBeyond seeing, Alpamayo understands and reasons through the complex world - thinks before it acts.\n\nIt’s a powerful backbone for robotaxis, trucks, shuttles, delivery vans, tractors and the long tail of mobile robots—billions of autonomous machines someday.\n\nWe’re releasing it for commercial use under OpenMDW-1.1 so teams can inspect it, fine-tune it and deploy it—open models advance safety and security.\n\nThe next wave of AI is robotics—and it starts with autonomous vehicles.\n\nGreat work, Alpamayo team!\n\nhttps://t.co/2PYCCXWjZh",
+    "isReply": false,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 1710,
+      "impression_count": 2201721,
+      "like_count": 15651,
+      "quote_count": 523,
+      "reply_count": 1105,
+      "retweet_count": 1825
+    },
+    "media": [
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HO4vEzibAAAI0Nh.jpg",
+        "alt": null
+      },
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HO4vEzjaIAE1BL7.jpg",
+        "alt": null
+      }
+    ]
+  },
+  {
+    "id": "2081698060330250294",
+    "url": "https://x.com/JensenHuang/status/2081698060330250294",
+    "createdAt": "2026-07-27T11:07:48.000Z",
+    "text": "Attackers have frontier AI. Defenders need a frontier AI ecosystem—the best open and closed models, force-multiplied by a global community.\n\nDuring the Hugging Face incident, closed AI blocked essential forensics. An open-weight frontier model helped contain the intrusion.\n\nThat’s why we created the Open Secure AI Alliance.",
+    "isReply": false,
+    "isQuote": true,
+    "publicMetrics": {
+      "bookmark_count": 3350,
+      "impression_count": 11599866,
+      "like_count": 36320,
+      "quote_count": 909,
+      "reply_count": 2077,
+      "retweet_count": 4129
+    },
+    "media": []
+  },
+  {
+    "id": "2080643682408321103",
+    "url": "https://x.com/JensenHuang/status/2080643682408321103",
+    "createdAt": "2026-07-24T13:18:05.000Z",
+    "text": "For my first post, I’m sharing a letter @NVIDIA signed on why open models matter.\n\nAI will transform every industry, power every company, and be built by every country.\n\nOpen models strengthen safety and cybersecurity, accelerate innovation and diffusion, and enable sovereignty.\n\nThe world needs both frontier closed models and frontier open models.\n\nhttps://t.co/AUKzoQ5Ikb",
+    "isReply": false,
+    "isQuote": false,
+    "publicMetrics": {
+      "bookmark_count": 45349,
+      "impression_count": 69509075,
+      "like_count": 193656,
+      "quote_count": 12102,
+      "reply_count": 16547,
+      "retweet_count": 34412
+    },
+    "media": [
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HN_qDVsa4AAI6XJ.jpg",
+        "alt": null
+      },
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HN_qDV1a8AARQwg.jpg",
+        "alt": null
+      },
+      {
+        "type": "photo",
+        "previewUrl": "https://pbs.twimg.com/media/HN_qDV1awAAPTlH.jpg",
+        "alt": null
+      }
+    ]
+  }
+]

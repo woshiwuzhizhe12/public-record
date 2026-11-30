@@ -14,7 +14,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { Thumb, VideoCard } from "@/components/video-card";
 import { catalogueStats, scopeFromLocation, scopeVideoHref, videosFor, videosForCompany, type Video } from "@/data/catalogue";
-import { accountForCompany, accountForPerson, postsFor } from "@/data/x-posts";
+import { accountForCompany, accountForPerson, savedCount } from "@/data/x-posts";
 import { XPostsPanel } from "@/components/x-posts-view";
 import {
   countForTag,
@@ -143,7 +143,7 @@ export function ArchiveView() {
   const showPosts = search.get("view") === "posts";
   const account = scope.kind === "company" ? accountForCompany(scope.company.slug) : accountForPerson(scope.person.slug);
   const postState = accountState(account);
-  const postCount = postsFor(account).length;
+  const postCount = savedCount(account);
 
   function hrefWith(mutate: (params: URLSearchParams) => void) {
     const params = new URLSearchParams(search.toString());
@@ -205,9 +205,11 @@ export function ArchiveView() {
             <Stat n={stats.count} label={lang === "zh" ? "条视频" : stats.count === 1 ? "video" : "videos"} />
             <Stat n={stats.hours} label={lang === "zh" ? "小时" : stats.hours === 1 ? "hour" : "hours"} />
             <Stat n={stats.chapters} label={t.chaptersStat} />
-            <span className="font-semibold text-foreground">
-              {stats.yearStart}–{stats.yearEnd}
-            </span>
+            {stats.yearStart != null && stats.yearEnd != null ? (
+              <span className="font-semibold text-foreground">
+                {stats.yearStart}–{stats.yearEnd}
+              </span>
+            ) : null}
           </p>
         )}
 
@@ -231,6 +233,12 @@ export function ArchiveView() {
 
       {showPosts ? (
         <XPostsPanel scope={scope} displayName={displayName} />
+      ) : catalogue.length === 0 ? (
+        <div className="mx-auto max-w-[1120px] px-5 py-8 sm:px-8">
+          <div className="rounded-xl border border-dashed border-border px-6 py-16 text-center">
+            <p className="mx-auto max-w-lg text-sm leading-6 text-pretty text-muted-foreground">{t.emptyFile}</p>
+          </div>
+        </div>
       ) : (
       <>
       <div className="sticky top-0 z-30 mt-8 border-b border-border bg-background/95 backdrop-blur-md">

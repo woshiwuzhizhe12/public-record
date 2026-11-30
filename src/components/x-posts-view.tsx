@@ -1,11 +1,13 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import type { BrowseScope } from "@/data/catalogue";
-import { accountForCompany, accountForPerson, postsFor, xFetchedAt, type XPost } from "@/data/x-posts";
+import { accountForCompany, accountForPerson, savedCount, xFetchedAt, type XPost } from "@/data/x-posts";
 import { formatDate } from "@/lib/format";
 import { useI18n } from "@/lib/i18n";
+import { loadYearPosts, parseYear, POSTS_PAGE_SIZE, yearShard } from "@/lib/x-archive";
 import {
   accountState,
   fillTemplate,
@@ -18,6 +20,7 @@ import {
   snapshotDay,
   type PostKindFilter,
 } from "@/lib/x-posts";
+import { Button } from "@/components/ui/button";
 import { cn } from "cn";
 
 export function XPostsPanel({ scope, displayName }: { scope: BrowseScope; displayName: string }) {
@@ -27,6 +30,40 @@ export function XPostsPanel({ scope, displayName }: { scope: BrowseScope; displa
   const account = scope.kind === "company" ? accountForCompany(scope.company.slug) : accountForPerson(scope.person.slug);
   const state = accountState(account);
   const taken = formatDate(snapshotDay(xFetchedAt), lang);
+  const year = parseYear(search.get("year"), account?.years);
+  const filter = parsePostFilter(search.get("only"));
+  const [posts, setPosts] = useState<XPost[]>([]);
+  const [status, setStatus] = useState<"idle" | "loading" | "ready" | "error">("idle");
+  const [visible, setVisible] = useState(POSTS_PAGE_SIZE);
+  const [attempt, setAttempt] = useState(0);
+
+  useEffect(() => {
+    setVisible(POSTS_PAGE_SIZE);
+  }, [filter, year, account?.handle]);
+
+  useEffect(() => {
+    if (state !== "snapshot" || !account?.handle || year == null) {
+      setPosts([]);
+      setStatus("idle");
+      return;
+    }
+    const handle = account.handle;
+    let cancel = false;
+    setPosts([]);
+    setStatus("loading");
+    loadYearPosts(handle, year)
+      .then((loaded) => {
+        if (cancel) return;
+        setPosts(loaded);
+        setStatus("ready");
+      })
+      .catch(() => {
+        if (!cancel) setStatus("error");
+      });
+    return () => {
+      cancel = true;
+    };
+  }, [state, account?.handle, year, attempt]);
 
   if (state === "no-account" || state === "unlisted") {
     return (
@@ -52,23 +89,25 @@ export function XPostsPanel({ scope, displayName }: { scope: BrowseScope; displa
     );
   }
 
-  if (!account?.handle || !account.url) return null;
+  if (!account?.handle || !account.url || year == null) return null;
 
-  const posts = postsFor(account);
-  const filter = parsePostFilter(search.get("only"));
-  const shown = filterPosts(posts, filter);
+  const years = account.years.slice().sort((a, b) => b.year - a.year);
+  const summary = yearShard(account.years, year);
+  const saved = savedCount(account);
   const near = isNearComplete(account);
-  const total = formatCount(account.tweetCount ?? posts.length, lang);
+  const total = formatCount(account.tweetCount ?? saved, lang);
+  const fetchedLabel = formatCount(saved, lang);
   const lead = near
     ? fillTemplate(t.xSnapshotNear, {
-        fetched: formatCount(posts.length, lang),
+        fetched: fetchedLabel,
         total,
         created: account.accountCreated ? formatDate(account.accountCreated, lang) : taken,
       })
-    : fillTemplate(t.xSnapshotLead, {
-        fetched: formatCount(posts.length, lang),
-        total,
-      });
+    : account.hasNextPage
+      ? fillTemplate(t.xSnapshotGrowing, { fetched: fetchedLabel, total })
+      : fillTemplate(t.xSnapshotLead, { fetched: fetchedLabel, total });
+  const filtered = filterPosts(posts, filter);
+  const shown = filtered.slice(0, visible);
 
   return (
     <div className="mx-auto max-w-[1120px] px-5 py-8 sm:px-8">
@@ -80,49 +119,107 @@ export function XPostsPanel({ scope, displayName }: { scope: BrowseScope; displa
         {account.affiliation ? <span className="text-muted-foreground"> · {account.affiliation}</span> : null}
       </p>
       <p className="mt-3 max-w-2xl text-sm leading-6 text-muted-foreground">{lead}</p>
+      {account.hasNextPage ? <p className="mt-2 max-w-2xl text-sm leading-6 text-muted-foreground">{t.xSnapshotSlice}</p> : null}
       <p className="mt-2 max-w-2xl text-sm leading-6 text-muted-foreground">{fillTemplate(t.xFetchedNote, { date: taken })}</p>
 
-      <div className="mt-5 flex flex-wrap gap-2" role="group" aria-label={t.xFilterLabel}>
-        <FilterLink href={onlyHref(pathname, search, "all")} active={filter === "all"} label={t.xAll} count={posts.length} />
+      <div className="mt-5">
+        <p className="text-[11px] font-medium tracking-[0.16em] text-muted-foreground uppercase">{t.xYearLabel}</p>
+        <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label={t.xYearLabel}>
+          {years.map((row) => (
+            <YearLink
+              key={row.year}
+              href={postsQuery(pathname, search, { year: row.year === years[0]?.year ? null : row.year })}
+              active={row.year === year}
+              label={String(row.year)}
+              count={row.count}
+            />
+          ))}
+        </div>
+      </div>
+
+      <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label={t.xFilterLabel}>
+        <FilterLink href={postsQuery(pathname, search, { only: "all" })} active={filter === "all"} label={t.xAll} count={summary?.count ?? 0} />
         <FilterLink
-          href={onlyHref(pathname, search, "original")}
+          href={postsQuery(pathname, search, { only: "original" })}
           active={filter === "original"}
           label={t.xOriginal}
-          count={posts.filter((post) => !post.isReply).length}
+          count={summary?.original ?? 0}
         />
         <FilterLink
-          href={onlyHref(pathname, search, "replies")}
+          href={postsQuery(pathname, search, { only: "replies" })}
           active={filter === "replies"}
           label={t.xReplies}
-          count={posts.filter((post) => post.isReply).length}
+          count={summary?.replies ?? 0}
         />
       </div>
 
-      {shown.length === 0 ? (
+      {status === "error" ? (
         <div className="mt-6 rounded-xl border border-dashed border-border px-6 py-12 text-center">
-          <p className="text-muted-foreground">{t.xEmptyFilter}</p>
-          <Link href={onlyHref(pathname, search, "all")} className="mt-4 inline-flex text-sm font-semibold underline underline-offset-4">
+          <p className="text-muted-foreground">{t.xLoadError}</p>
+          <Button variant="outline" className="mt-4 rounded-full" onClick={() => setAttempt((value) => value + 1)}>
+            {t.xRetry}
+          </Button>
+        </div>
+      ) : status !== "ready" ? (
+        <p className="mt-6 text-sm text-muted-foreground" aria-live="polite">
+          {t.xLoading}
+        </p>
+      ) : shown.length === 0 ? (
+        <div className="mt-6 rounded-xl border border-dashed border-border px-6 py-12 text-center">
+          <p className="text-muted-foreground">{fillTemplate(t.xEmptyYear, { year })}</p>
+          <Link href={postsQuery(pathname, search, { only: "all" })} className="mt-4 inline-flex text-sm font-semibold underline underline-offset-4">
             {t.xShowAll}
           </Link>
         </div>
       ) : (
-        <ul className="mt-2 divide-y divide-border border-b border-border">
-          {shown.map((post) => (
-            <PostRow key={post.id} post={post} lang={lang} />
-          ))}
-        </ul>
+        <>
+          <ul className="mt-2 divide-y divide-border border-b border-border">
+            {shown.map((post) => (
+              <PostRow key={post.id} post={post} lang={lang} />
+            ))}
+          </ul>
+          {filtered.length > shown.length ? (
+            <div className="mt-6 flex justify-center">
+              <Button variant="outline" className="rounded-full px-5" onClick={() => setVisible((count) => count + POSTS_PAGE_SIZE)}>
+                {t.showMore} ({filtered.length - shown.length})
+              </Button>
+            </div>
+          ) : null}
+        </>
       )}
     </div>
   );
 }
 
-function onlyHref(pathname: string, search: { toString(): string }, filter: PostKindFilter) {
+function postsQuery(
+  pathname: string,
+  search: { toString(): string },
+  patch: { only?: PostKindFilter; year?: number | null },
+) {
   const params = new URLSearchParams(search.toString());
   params.set("view", "posts");
-  if (filter === "all") params.delete("only");
-  else params.set("only", filter);
+  if (patch.only === "all") params.delete("only");
+  else if (patch.only) params.set("only", patch.only);
+  if (patch.year === null) params.delete("year");
+  else if (typeof patch.year === "number") params.set("year", String(patch.year));
   const qs = params.toString();
   return qs ? `${pathname}?${qs}` : pathname;
+}
+
+function YearLink({ href, active, label, count }: { href: string; active: boolean; label: string; count: number }) {
+  return (
+    <Link
+      href={href}
+      aria-current={active ? "page" : undefined}
+      className={cn(
+        "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1 text-sm tabular-nums",
+        active ? "border-foreground bg-foreground text-background" : "border-border bg-background text-foreground hover:bg-muted",
+      )}
+    >
+      {label}
+      <span className={cn(active ? "text-background/70" : "text-muted-foreground")}>{count}</span>
+    </Link>
+  );
 }
 
 function FilterLink({ href, active, label, count }: { href: string; active: boolean; label: string; count: number }) {
