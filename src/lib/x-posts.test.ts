@@ -415,6 +415,56 @@ describe("on-demand year files", () => {
     const index = readJson(indexUrl) as { accounts: Array<{ slug: string }> };
     assert.equal(index.accounts.some((account) => account.slug === "lex-fridman"), false);
   });
+
+  it("adds Justin Sun’s official catalogue without an X snapshot", () => {
+    const catalogue = readJson(new URL("../data/catalogue.json", import.meta.url)) as {
+      people: Array<{ slug: string; name: string; nameZh: string; active: boolean; letter: { en: string; zh: string } }>;
+      videos: Array<{
+        id: string;
+        person?: string;
+        people?: string[];
+        title?: string;
+        titleZh?: string;
+        sourceKind?: string;
+        platform?: string;
+        chapters?: unknown[];
+        durationSec?: number;
+        date?: string;
+      }>;
+    };
+    const sun = catalogue.people.find((person) => person.slug === "justin-sun");
+    assert.equal(sun?.name, "Justin Sun");
+    assert.equal(sun?.nameZh, "孙宇晨");
+    assert.equal(sun?.active, true);
+    assert.deepEqual(sun?.letter, { en: "J", zh: "S" });
+    assert.equal(catalogue.people.filter((person) => person.slug === "justin-sun").length, 1);
+
+    const ids = catalogue.videos.map((video) => video.id);
+    assert.equal(ids.length, new Set(ids).size);
+    const visible = catalogue.videos.filter((video) => video.person === "justin-sun" || video.people?.includes("justin-sun"));
+    assert.equal(visible.length, 57);
+    assert.equal(visible.every((video) => video.person === "justin-sun"), true);
+    assert.equal(visible.every((video) => video.sourceKind === "original"), true);
+    assert.equal(visible.every((video) => video.platform === "youtube"), true);
+    assert.equal(visible.every((video) => Array.isArray(video.chapters) && video.chapters.length === 0), true);
+    assert.equal(visible.every((video) => video.titleZh === undefined), true);
+    assert.equal(visible.some((video) => video.id === "t9yOf0f4IMY" && video.date === "2026-10-16" && video.durationSec === 839), true);
+    assert.equal(visible.some((video) => video.id === "EJo7bCXgzao" && video.date === "2018-05-31" && video.durationSec === 4508), true);
+    for (const omitted of ["3G_PzJTMck0", "fxiJqwo2xGw", "S_0JgxxsK_g", "0bJ60OuPb-o"]) {
+      assert.equal(ids.includes(omitted), false);
+    }
+
+    const attribution = readFileSync(new URL("../../public/portraits/ATTRIBUTION.md", import.meta.url), "utf8");
+    assert.match(attribution, /Justin Sun/);
+    assert.match(attribution, /Jessica Genoud/);
+    assert.match(attribution, /CC BY-SA 2\.0/);
+    assert.match(attribution, /52142282732/);
+    assert.equal(statSync(new URL("../../public/portraits/justin-sun.jpg", import.meta.url)).size > 0, true);
+    assert.equal(existsSync(new URL("../../public/x-posts/justinsuntron", import.meta.url)), false);
+    const index = readJson(indexUrl) as { accounts: Array<{ slug: string; handle?: string | null; userId?: string | null; followers?: number; tweetCount?: number }> };
+    assert.equal(index.accounts.some((account) => account.slug === "justin-sun"), false);
+    assert.equal(index.accounts.some((account) => account.handle === "justinsuntron"), false);
+  });
 });
 
 describe("post filters", () => {
