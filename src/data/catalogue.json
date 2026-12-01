@@ -264,6 +264,30 @@
         "en": "Official long interviews, conference talks, keynotes, and press events, kept in one unofficial file. Videos play from Justin Sun’s official YouTube channels, the official TRON DAO channel, or the conference or interviewer that published them. His official solo podcast series is hosted on Vimeo and is not in this catalogue. Clips, shorts, compilations, vlogs, and unofficial re-uploads are left out. Dates and runtimes were checked against official channel listings, official media pages, or official event records; some YouTube upload days still need a check.",
         "zh": "官方长访谈、会议演讲、主题演讲和新闻活动，收在一份非官方档案里。视频在孙宇晨的官方 YouTube 频道、官方 TRON DAO 频道，或发表它们的会议和访谈者频道播放。他的官方个人播客系列放在 Vimeo 上，本目录没有收录。片段、短视频、合集、个人随拍和非官方转载不收录。日期和时长已对照官方频道列表、官方媒体页或官方活动记录核对；部分 YouTube 上传日仍需再查。"
       }
+    },
+    {
+      "slug": "peter-thiel",
+      "name": "Peter Thiel",
+      "nameZh": "彼得·蒂尔",
+      "active": true,
+      "letter": {
+        "en": "P",
+        "zh": "P"
+      },
+      "headline": {
+        "en": [
+          "Peter Thiel,",
+          "the open file."
+        ],
+        "zh": [
+          "彼得·蒂尔，",
+          "一份公开档案。"
+        ]
+      },
+      "lede": {
+        "en": "Official long interviews, conference talks, keynotes, and press events, kept in one unofficial file. Videos play from the official channel of the conference, university, interviewer, or firm that published them. Peter Thiel has no official personal YouTube or Bilibili channel in this research. Clips, shorts, compilations, and unofficial re-uploads are left out. Dates and runtimes were checked against official host pages, official podcast feeds, official YouTube channel listings, or official RSS; many YouTube upload days still need a check. A first pass could not yet confirm official dates for every official-channel long-form talk, so some confirmed official uploads are documented as still to be added.",
+        "zh": "官方长访谈、会议演讲、主题演讲和新闻活动，收在一份非官方档案里。视频在发表它们的会议、大学、访谈者或机构的官方频道播放。本次研究未发现彼得·蒂尔的个人官方 YouTube 或哔哩哔哩频道。片段、短视频、合集和非官方转载不收录。日期和时长已对照官方主办方页面、官方播客源、官方 YouTube 频道列表或官方 RSS 核对；不少 YouTube 上传日仍需再查。第一轮还未能为每一条官方频道上的长视频确认官方日期，因此部分已确认的官方上传被记录为待补收录。"
+      }
     }
   ],
   "videos": [
@@ -14669,7 +14693,8 @@
       "id": "klRb0_BAX9g",
       "person": "joe-rogan",
       "people": [
-        "joe-rogan"
+        "joe-rogan",
+        "peter-thiel"
       ],
       "title": "Joe Rogan Experience #2190 - Peter Thiel",
       "channel": "PowerfulJRE",
@@ -72813,6 +72838,1756 @@
       "dateNote": {
         "en": "TRON’s official milestone list (tron.network/about) dates MainNet launch to 31 May 2018. This official TRON DAO stream is titled with that date (11:00, UTC+8). The YouTube upload day still needs a check.",
         "zh": "波场官方里程碑（tron.network/about）将主网启动记为 2018 年 5 月 31 日。这条官方直播标题写明了该日期（北京时间 11:00）。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "H9Bdv3t5VtQ",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel: The Real Danger of AI Isn't What You Think",
+      "channel": "The Builders with Walter Isaacson",
+      "channelUrl": "https://www.youtube.com/@TheBuilders_Kscope",
+      "platform": "youtube",
+      "date": "2026-10-22",
+      "uploadDate": "2026-10-22",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 3468,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official The Builders / Kaleidoscope episode with Walter Isaacson, released 2026-10-22 on official podcast directories (Apple Podcasts lists the episode). Official YouTube channel is The Builders with Walter Isaacson (@TheBuilders_Kscope). The YouTube upload day still needs a check; some listings also say the conversation was taped 2026-09-16, which was not independently confirmed from a Kaleidoscope show-notes page in this pass.",
+        "zh": "官方《The Builders》/ Kaleidoscope 节目，沃尔特·艾萨克森主持，官方播客目录（含 Apple Podcasts）的发布日为 2026-10-22。官方 YouTube 频道是 The Builders with Walter Isaacson（@TheBuilders_Kscope）。YouTube 上传日仍需核对；有目录称访谈录于 2026-09-16，本次未能从 Kaleidoscope 节目页独立确认。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "xUJna-Jg4FA",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "axel springer award 2026",
+      "channel": "Axel Springer SE",
+      "channelUrl": "https://www.youtube.com/@axelspringer",
+      "platform": "youtube",
+      "date": "2026-09-25",
+      "uploadDate": "2026-09-25",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 5970,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Axel Springer SE YouTube RSS (channel ID UC8Cj65Ps5nwDQ2sYf6EBwEA) published this official award-ceremony upload on 2026-09-25T06:44:54Z. The related official MDMEETS interview (B7yl7fEHeKM) was published the previous day; they are distinct official videos, not a cross-post.",
+        "zh": "官方 Axel Springer SE YouTube RSS（频道 ID UC8Cj65Ps5nwDQ2sYf6EBwEA）将本条官方颁奖典礼上传的发布日记为 2026-09-25T06:44:54Z。相关的官方 MDMEETS 访谈（B7yl7fEHeKM）于前一日发布；二者是不同的官方视频，不是互相转载。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "B7yl7fEHeKM",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+      "channel": "MDMEETS - Essential Talks with Mathias Döpfner",
+      "channelUrl": "https://www.youtube.com/@mdmeets",
+      "platform": "youtube",
+      "date": "2026-09-24",
+      "uploadDate": "2026-09-24",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 3930,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official MDMEETS YouTube RSS (channel ID UCVS0aRVx-CqSxjwCGZqJUjA) published this official Mathias Döpfner interview on 2026-09-24T18:00:33Z.",
+        "zh": "官方 MDMEETS YouTube RSS（频道 ID UCVS0aRVx-CqSxjwCGZqJUjA）将本条马蒂亚斯·德普夫纳访谈的发布日记为 2026-09-24T18:00:33Z。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "fPdTLMWos8c",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Where Is the Antichrist? (ft. Peter Thiel)",
+      "channel": "First Things",
+      "channelUrl": "https://www.youtube.com/@firstthings",
+      "platform": "youtube",
+      "date": "2025-11-06",
+      "uploadDate": "2025-11-06",
+      "dateKind": "upload",
+      "year": 2025,
+      "durationSec": 3753,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official First Things episode page (https://firstthings.com/where-is-the-antichrist-ft-peter-thiel/) has datePublished 2025-11-06T10:00:00+00:00 and a byline date of November 6, 2025 (R. R. Reno, The Editor’s Desk). Official First Things YouTube. The YouTube upload day still needs a check.",
+        "zh": "First Things 官方节目页（https://firstthings.com/where-is-the-antichrist-ft-peter-thiel/）的 datePublished 为 2025-11-06T10:00:00+00:00，署名日期为 2025 年 11 月 6 日（R. R. Reno，《The Editor’s Desk》）。官方 First Things YouTube。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "vV7YgnPUxcU",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "A.I., Mars and Immortality: Are We Dreaming Big Enough? | Interesting Times with Ross Douthat",
+      "channel": "Interesting Times",
+      "channelUrl": "https://www.youtube.com/@InterestingTimesNYT",
+      "platform": "youtube",
+      "date": "2025-06-26",
+      "uploadDate": "2025-06-26",
+      "dateKind": "upload",
+      "year": 2025,
+      "durationSec": 3724,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official New York Times Interesting Times episode / opinion video “A.I., Mars and Immortality: Are We Dreaming Big Enough?” with Ross Douthat is dated 2025-06-26 on the official NYT page https://www.nytimes.com/2025/06/26/opinion/peter-thiel-antichrist-ross-douthat.html. Official YouTube channel is Interesting Times (@InterestingTimesNYT). A later NYT podcast write-up is dated 2025-07-11. The YouTube upload day still needs a check.",
+        "zh": "《纽约时报》官方 Interesting Times 节目/评论视频《A.I., Mars and Immortality: Are We Dreaming Big Enough?》（罗斯·道萨特主持）的官方日期是 2025-06-26，见 https://www.nytimes.com/2025/06/26/opinion/peter-thiel-antichrist-ross-douthat.html。官方 YouTube 频道是 Interesting Times（@InterestingTimesNYT）。该报稍后一篇播客稿日期为 2025-07-11。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "918qslcfwfY",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Why We Stopped Progressing | Peter Thiel | EP 541",
+      "channel": "Jordan B Peterson",
+      "channelUrl": "https://www.youtube.com/@JordanBPeterson",
+      "platform": "youtube",
+      "date": "2025-04-24",
+      "uploadDate": "2025-04-24",
+      "dateKind": "upload",
+      "year": 2025,
+      "durationSec": 4831,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Jordan B. Peterson Podcast episode 541, “Why We Stopped Progressing | Peter Thiel,” released 2025-04-24 on official podcast directories (Apple Podcasts, Spotify, iHeart). Official Jordan B Peterson YouTube. Some directories also list a filming date of 2025-03-31, which was not independently confirmed from a jordanbpeterson.com show-notes page in this pass. The YouTube upload day still needs a check.",
+        "zh": "官方《Jordan B. Peterson Podcast》第 541 集 “Why We Stopped Progressing | Peter Thiel”，官方播客目录（Apple Podcasts、Spotify、iHeart）的发布日为 2025-04-24。官方 Jordan B Peterson YouTube。部分目录还列出拍摄日 2025-03-31，本次未能从 jordanbpeterson.com 节目页独立确认。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "v2q3yPwEo5w",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Tariffs, DOGE & Fixing America: Peter Thiel's Skeptic Solutions",
+      "channel": "Joe Lonsdale",
+      "channelUrl": "https://www.youtube.com/@Joe_Lonsdale",
+      "platform": "youtube",
+      "date": "2025-04-17",
+      "uploadDate": "2025-04-17",
+      "dateKind": "upload",
+      "year": 2025,
+      "durationSec": 2904,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official American Optimist episode page (https://blog.joelonsdale.com/p/ep-112-peter-thiel-on-doge-tariffs) has datePublished 2025-04-17T14:00:14+00:00 for Ep. 112. Official Joe Lonsdale YouTube listing duration 48:24. The YouTube upload day still needs a check.",
+        "zh": "Joe Lonsdale 官方 American Optimist 节目页（https://blog.joelonsdale.com/p/ep-112-peter-thiel-on-doge-tariffs）给出 datePublished 2025-04-17T14:00:14+00:00（第 112 期）。官方 YouTube 列表时长 48:24。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "CKLSwhxjZUc",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "What the Trump Administration Must Do Instead of Revenge | Peter Thiel",
+      "channel": "The Rubin Report",
+      "channelUrl": "https://www.youtube.com/@RubinReport",
+      "platform": "youtube",
+      "date": "2025-03-02",
+      "uploadDate": "2025-03-02",
+      "dateKind": "upload",
+      "year": 2025,
+      "durationSec": 4722,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official The Rubin Report podcast RSS (https://feeds.libsyn.com/576235/rss) pubDate Sun, 02 Mar 2025 14:20:00 +0000, title-matched to this episode. Official Rubin Report YouTube listing duration 1:18:42. The YouTube upload day still needs a check.",
+        "zh": "The Rubin Report 官方播客 RSS（https://feeds.libsyn.com/576235/rss）pubDate 为 2025-03-02 14:20:00 +0000，标题与本集对应。官方 YouTube 列表时长 1:18:42。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "AlkkAKzkXQM",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel",
+      "channel": "Tetragrammaton with Rick Rubin",
+      "channelUrl": "https://www.youtube.com/@tetragrammaton_now",
+      "platform": "youtube",
+      "date": "2024-12-18",
+      "uploadDate": "2024-12-18",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 7358,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Tetragrammaton episode page (https://www.tetragrammaton.com/podcast/peter-thiel) has datePublished 2024-12-18T00:00:00.000Z; the official site podcasts index lists Peter Thiel as 12.18.24. Official YouTube listing duration 2:02:38. Some directories list a later YouTube appearance around 2024-12-20; the YouTube upload day still needs a check.",
+        "zh": "Tetragrammaton 官方节目页（https://www.tetragrammaton.com/podcast/peter-thiel）给出 datePublished 2024-12-18T00:00:00.000Z，官方播客目录标注 12.18.24。官方 YouTube 列表时长 2:02:38。有目录显示 YouTube 出现时间约 2024-12-20，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "luTHVKFi3dc",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "'Left-Wing Zombie Establishment' Billionaire Peter Thiel on Trump, Elon Musk, Technology And God",
+      "channel": "Piers Morgan Uncensored",
+      "channelUrl": "https://www.youtube.com/@PiersMorganUncensored",
+      "platform": "youtube",
+      "date": "2024-12-12",
+      "uploadDate": "2024-12-12",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 5277,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Piers Morgan Uncensored podcast RSS (https://feeds.megaphone.fm/RSV2152356740) pubDate Thu, 12 Dec 2024 20:30:46 -0000 for the episode “Peter Thiel on Trump, Musk, Technology and God” (official Acast episode URL https://shows.acast.com/uncensored/episodes/peter-thiel-on-trump-musk-technology-and-god). Official YouTube listing duration 1:27:57 (the audio RSS duration is longer and was not used for this video row). The YouTube upload day still needs a check.",
+        "zh": "Piers Morgan Uncensored 官方播客 RSS（https://feeds.megaphone.fm/RSV2152356740）中 “Peter Thiel on Trump, Musk, Technology and God” 的 pubDate 为 2024-12-12 20:30:46 -0000（官方 Acast 节目页 https://shows.acast.com/uncensored/episodes/peter-thiel-on-trump-musk-technology-and-god）。官方 YouTube 列表时长 1:27:57（音频 RSS 时长更长，本行采用视频列表时长）。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "wwJV_NuN43Y",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on the Triumph of the Counter-Elites",
+      "channel": "The Free Press",
+      "channelUrl": "https://www.youtube.com/@thefreepress",
+      "platform": "youtube",
+      "date": "2024-11-14",
+      "uploadDate": "2024-11-14",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 7864,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Free Press Honestly episode page (https://www.thefp.com/p/peter-thiel-honestly-trump-jd-vance) has datePublished 2024-11-14T19:40:12+00:00 and displays 11.14.24. Official The Free Press YouTube listing duration 2:11:04. The YouTube upload day still needs a check.",
+        "zh": "The Free Press 官方 Honestly 节目页（https://www.thefp.com/p/peter-thiel-honestly-trump-jd-vance）给出 datePublished 2024-11-14T19:40:12+00:00，页面标注 11.14.24。官方 YouTube 列表时长 2:11:04。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "qqHueZNEzig",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Apocalypse Now? Peter Thiel on Ancient Prophecies and Modern Tech",
+      "channel": "Hoover Institution",
+      "channelUrl": "https://www.youtube.com/@HooverInstitution",
+      "platform": "youtube",
+      "date": "2024-10-08",
+      "uploadDate": "2024-11-18",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 2824,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Hoover Institution Uncommon Knowledge page (https://www.hoover.org/plus/research/apocalypse-now-peter-thiel-ancient-prophecies-and-modern-tech) says this conversation was recorded on October 8th, 2024, and lists the episode date as November 18, 2024. Official Hoover YouTube. The YouTube upload day still needs a check (it may match the November 18 publication).",
+        "zh": "胡佛研究所官方 Uncommon Knowledge 节目页（https://www.hoover.org/plus/research/apocalypse-now-peter-thiel-ancient-prophecies-and-modern-tech）写明本次谈话录于 2024 年 10 月 8 日，节目日期为 2024 年 11 月 18 日。官方 Hoover Institution YouTube。上传日仍需核对（可能与 11 月 18 日发布日相同）。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "wTNI_lCvWZQ",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Part II: Apocalypse Now? Peter Thiel on Ancient Prophecies and Modern Tech",
+      "channel": "Hoover Institution",
+      "channelUrl": "https://www.youtube.com/@HooverInstitution",
+      "platform": "youtube",
+      "date": "2024-10-08",
+      "uploadDate": "2024-12-06",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 2439,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Hoover Institution Uncommon Knowledge page for Part II (https://www.hoover.org/plus/research/part-ii-apocalypse-now-peter-thiel-ancient-prophecies-and-modern-tech) says this continuation was recorded on October 8th, 2024, and lists the episode date as December 6, 2024. Official Hoover YouTube. The YouTube upload day still needs a check.",
+        "zh": "胡佛研究所官方 Uncommon Knowledge 下篇节目页（https://www.hoover.org/plus/research/part-ii-apocalypse-now-peter-thiel-ancient-prophecies-and-modern-tech）写明本次续谈录于 2024 年 10 月 8 日，节目日期为 2024 年 12 月 6 日。官方 Hoover Institution YouTube。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "42iVcEg5SOM",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "\"The Real Risk is Totalitarian World Government\" - Peter Thiel",
+      "channel": "Triggernometry",
+      "channelUrl": "https://www.youtube.com/@triggerpod",
+      "platform": "youtube",
+      "date": "2024-07-26",
+      "uploadDate": "2024-07-26",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 3992,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official TRIGGERnometry episode page (https://www.triggerpod.co.uk/p/the-real-risk-is-totalitarian-world-42f) has datePublished 2024-07-26T23:00:00+00:00 (the page also marks the post as Paid). Public Apple Podcasts / some directories list 28 July 2024, which appears to be a later public-feed date; this row uses the official host page day. Official YouTube listing duration 1:06:32. The YouTube upload day still needs a check.",
+        "zh": "TRIGGERnometry 官方节目页（https://www.triggerpod.co.uk/p/the-real-risk-is-totalitarian-world-42f）给出 datePublished 2024-07-26T23:00:00+00:00（页面亦标注 Paid）。Apple Podcasts 等公开目录为 2024-07-28，似为更晚的公开源发布日；本行采用官方站点日期。官方 YouTube 列表时长 1:06:32。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "bNewfkhhwMo",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel | Cambridge Union",
+      "channel": "Cambridge Union",
+      "channelUrl": "https://www.youtube.com/@cambridgeunionsoc1815",
+      "platform": "youtube",
+      "date": "2024-05-08",
+      "uploadDate": "2024-05-08",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 4742,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Cambridge Union YouTube upload of the full address. The event date is 2024-05-08, confirmed by same-day and next-day title-matched coverage: The Daily Telegraph (“Pro-Palestine protesters disrupt…”, 8 May 2024), Cambridge student paper Varsity (article dated Thursday 9 May 2024, citing a 8 May 2024 protest), and a Getty Images caption “Peter Thiel speaks at The Cambridge Union on May 08, 2024.” The YouTube upload day still needs a check.",
+        "zh": "剑桥联盟官方 YouTube 完整演讲。活动日期为 2024-05-08，有当日或次日题名对应报道：The Daily Telegraph（2024 年 5 月 8 日）、剑桥学生报 Varsity（2024 年 5 月 9 日的文章，并引述 5 月 8 日的抗议）以及 Getty Images 说明 “Peter Thiel speaks at The Cambridge Union on May 08, 2024.” YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "FBcGIxSdgZ0",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on Liberalism's Slow Funeral, Part 2 | UNSAFE w/ Ann Coulter (Apr 2024)",
+      "channel": "Ann Coulter",
+      "channelUrl": "https://www.youtube.com/@AnnCoulterUnsafe",
+      "platform": "youtube",
+      "date": "2024-04-25",
+      "uploadDate": "2024-04-25",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 2197,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official UNSAFE with Ann Coulter Substack post “Peter Thiel Part II” (https://anncoulter.substack.com/p/peter-thiel-part-ii) is dated Apr 25, 2024 (Paid). Official Ann Coulter YouTube listing duration 36:37. The YouTube upload day still needs a check.",
+        "zh": "Ann Coulter 官方 UNSAFE Substack 文章 “Peter Thiel Part II”（https://anncoulter.substack.com/p/peter-thiel-part-ii）日期为 2024-04-25（付费）。官方 YouTube 列表时长 36:37。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "vfbndRTlsg4",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on Political Theology | Conversations with Tyler",
+      "channel": "Mercatus Center",
+      "channelUrl": "https://www.youtube.com/@MercatusCenter",
+      "platform": "youtube",
+      "date": "2024-04-17",
+      "uploadDate": "2024-04-17",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 5240,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Conversations with Tyler episode page (https://conversationswithtyler.com/episodes/peter-thiel-political-theology/) displays April 17, 2024 (Ep. 210). Official CWT RSS (cowenconvos.libsyn.com) pubDate is Wed, 17 Apr 2024 11:58:09 +0000, duration 01:14:36. Official Mercatus Center YouTube. The YouTube upload day still needs a check.",
+        "zh": "官方 Conversations with Tyler 节目页（https://conversationswithtyler.com/episodes/peter-thiel-political-theology/）标明 2024 年 4 月 17 日（第 210 集）。官方 RSS（cowenconvos.libsyn.com）的 pubDate 为 Wed, 17 Apr 2024 11:58:09 +0000，时长 01:14:36。官方 Mercatus Center YouTube。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "fa5aBf7qX8Y",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on Bringing Down Gawker, Part 1 | UNSAFE w/ Ann Coulter (Apr 2024)",
+      "channel": "Ann Coulter",
+      "channelUrl": "https://www.youtube.com/@AnnCoulterUnsafe",
+      "platform": "youtube",
+      "date": "2024-04-13",
+      "uploadDate": "2024-04-13",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 2594,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official UNSAFE with Ann Coulter Substack post “Peter Thiel” (https://anncoulter.substack.com/p/peter-thiel) is dated Apr 13, 2024 (part 1; the post notes that part two for subscribers runs the following week). Official Ann Coulter YouTube listing duration 43:14. The YouTube upload day still needs a check.",
+        "zh": "Ann Coulter 官方 UNSAFE Substack 文章 “Peter Thiel”（https://anncoulter.substack.com/p/peter-thiel）日期为 2024-04-13（第一部；文中说明订户第二部于次周发布）。官方 YouTube 列表时长 43:14。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "euzxpbBOju8",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel - Keynote Address | The Conservative and Republican Student Conference",
+      "channel": "The Harvard Salient",
+      "channelUrl": "https://www.youtube.com/@TheHarvardSalient",
+      "platform": "youtube",
+      "date": "2024-02-10",
+      "uploadDate": "2024-02-10",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 4309,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Harvard Salient host post “Peter Thiel Speaks at The Conservative and Republican Student Conference” (https://www.harvardsalient.com/p/peter-thiel-speaks-at-the-conservative), dated Feb 19, 2024, states that the Salient co-hosted the conference “last Saturday, February 10th” and names Thiel as the keynote speaker. Official Harvard Salient YouTube listing duration 1:11:49. The YouTube upload day still needs a check.",
+        "zh": "Harvard Salient 官方文章 “Peter Thiel Speaks at The Conservative and Republican Student Conference”（https://www.harvardsalient.com/p/peter-thiel-speaks-at-the-conservative，2024-02-19）写明会议于“上周六 2 月 10 日”举行，蒂尔为主讲嘉宾。官方 YouTube 列表时长 1:11:49。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "lO0KH-TgvbM",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Scruton Lectures 2023 - Peter Thiel on The Diversity Myth",
+      "channel": "Oakeshott Lectures",
+      "channelUrl": "https://www.youtube.com/@oakeshottlectures",
+      "platform": "youtube",
+      "date": "2023-12-14",
+      "uploadDate": "2023-12-14",
+      "dateKind": "upload",
+      "year": 2023,
+      "durationSec": 4723,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Oakeshott Lectures YouTube RSS (channel ID UCU-wSBoNw5C2AK1yOH1vZGA) published this official “Scruton Lectures 2023” upload on 2023-12-14T08:31:03Z. The lecture itself belongs to the 2023 Scruton Lectures; a more precise event day was not confirmed from an official lecture-series page in this pass.",
+        "zh": "官方 Oakeshott Lectures YouTube RSS（频道 ID UCU-wSBoNw5C2AK1yOH1vZGA）将本条官方 “Scruton Lectures 2023” 上传的发布日记为 2023-12-14T08:31:03Z。演讲属于 2023 年 Scruton Lectures；更精确的活动日本次未能从官方讲座系列页确认。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "iF2la6FxVQc",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel: The Stagnation of Science and the AI Revolution",
+      "channel": "Summation with Auren Hoffman",
+      "channelUrl": "https://www.youtube.com/@summationpod",
+      "platform": "youtube",
+      "date": "2023-10-03",
+      "uploadDate": "2023-10-03",
+      "dateKind": "upload",
+      "year": 2023,
+      "durationSec": 3676,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Summation with Auren Hoffman episode page (https://summation.buzzsprout.com/1783651/episodes/13703427-peter-thiel-science-society-stagnation) lists October 03, 2023, Episode 113, “Peter Thiel: Science, Society, Stagnation.” Official YouTube listing title is “Peter Thiel: The Stagnation of Science and the AI Revolution,” duration 1:01:16. The YouTube upload day still needs a check.",
+        "zh": "Summation with Auren Hoffman 官方节目页（https://summation.buzzsprout.com/1783651/episodes/13703427-peter-thiel-science-society-stagnation）标注 2023-10-03，第 113 期，标题 “Peter Thiel: Science, Society, Stagnation”。官方 YouTube 列表标题为 “Peter Thiel: The Stagnation of Science and the AI Revolution”，时长 1:01:16。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "PjHinnC1xCE",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel: \"Diversity Myth\" 30 Years Later",
+      "channel": "Founders Fund",
+      "channelUrl": "https://www.youtube.com/@_foundersfund",
+      "platform": "youtube",
+      "date": "2023-08-18",
+      "uploadDate": "2023-08-18",
+      "dateKind": "upload",
+      "year": 2023,
+      "durationSec": 4121,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Founders Fund YouTube RSS (channel ID UCggtRyBerMfmCy-COkmADDA, @ _foundersfund) published this official interview on 2023-08-18T15:10:41Z.",
+        "zh": "官方 Founders Fund YouTube RSS（频道 ID UCggtRyBerMfmCy-COkmADDA，@_foundersfund）将本条官方访谈的发布日记为 2023-08-18T15:10:41Z。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "IdczWxyftT4",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "The Most Doomed Cities & Why Tech Progress Has Stalled | Peter Thiel | TECH | Rubin Report",
+      "channel": "The Rubin Report",
+      "channelUrl": "https://www.youtube.com/@RubinReport",
+      "platform": "youtube",
+      "date": "2023-03-05",
+      "uploadDate": "2023-03-05",
+      "dateKind": "upload",
+      "year": 2023,
+      "durationSec": 3975,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official The Rubin Report podcast RSS (https://feeds.libsyn.com/576235/rss) pubDate Sun, 05 Mar 2023 14:00:00 +0000, title-matched to this episode. Official YouTube listing duration 1:06:15. The YouTube upload day still needs a check.",
+        "zh": "The Rubin Report 官方播客 RSS（https://feeds.libsyn.com/576235/rss）pubDate 为 2023-03-05 14:00:00 +0000，标题与本集对应。官方 YouTube 列表时长 1:06:15。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "fQ4rc7npiXQ",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on 'Anti-Anti-Anti-Anti Classical Liberalism' | Oxford Union",
+      "channel": "OxfordUnion",
+      "channelUrl": "https://www.youtube.com/@OxfordUnion",
+      "platform": "youtube",
+      "date": "2023-01-16",
+      "uploadDate": "2023-01-16",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 4031,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Oxford Union YouTube upload. Cherwell, the official Oxford student newspaper, reported on 18 January 2023 (datePublished 2023-01-18T17:30:00+00:00) that “The Oxford Union opened its bicentenary year on Monday with an address by Peter Thiel,” which is Monday 16 January 2023, and title-matches this talk (“anti-anti-anti-anti-classical liberalism”). The YouTube upload day still needs a check.",
+        "zh": "官方 Oxford Union YouTube 上传。牛津学生报 Cherwell 于 2023 年 1 月 18 日（datePublished 2023-01-18T17:30:00+00:00）报道 “The Oxford Union opened its bicentenary year on Monday with an address by Peter Thiel”，即 2023 年 1 月 16 日（星期一），并与本演讲题名（anti-anti-anti-anti-classical liberalism）对应。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "XvKi7Omg1_M",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "A Time For Choosing Speaker Series with Peter Thiel",
+      "channel": "Ronald Reagan Presidential Foundation & Institute",
+      "channelUrl": "https://www.youtube.com/@ronaldreagan",
+      "platform": "youtube",
+      "date": "2022-12-13",
+      "uploadDate": "2022-12-13",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 2316,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Ronald Reagan Presidential Foundation & Institute event and video pages (https://www.reaganfoundation.org/events/a-time-for-choosing-speaker-series-with-peter-thiel and the matching videos page) give startDate 2022-12-13T09:00:00-08:00 and YouTube uploadDate 2022-12-13T00:00:00.000Z, and embed official video XvKi7Omg1_M. The NTD livestream 9OPDoKuyPWA is a news restream of the same speech and should not be added as a second row.",
+        "zh": "里根总统基金会官方活动页与视频页（https://www.reaganfoundation.org/events/a-time-for-choosing-speaker-series-with-peter-thiel 及对应 videos 页）给出 startDate 2022-12-13T09:00:00-08:00 和 YouTube uploadDate 2022-12-13T00:00:00.000Z，并嵌入官方视频 XvKi7Omg1_M。NTD 直播 9OPDoKuyPWA 是同一场演讲的新闻转播，不应再作为一条收录。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "GHfVMOAERzU",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "AI: Intelligent, Conscious, or Merely Evil? Peter Thiel | COSM 2022",
+      "channel": "Center for Natural and Artificial Intelligence",
+      "channelUrl": "https://www.youtube.com/@discoverycnai",
+      "platform": "youtube",
+      "date": "2022-11-09",
+      "uploadDate": "2022-11-09",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 3444,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official COSM 2022 archive agenda (https://cosm.tech/cosm2022/) lists the conference at the Bellevue Hyatt on November 9–11, 2022, and schedules Wednesday, Nov 9, 12:10 Keynote Luncheon: Peter Thiel (via video conference) with George Gilder. Official Center for Natural and Artificial Intelligence YouTube listing duration 57:24. The YouTube upload day still needs a check.",
+        "zh": "COSM 2022 官方活动存档议程（https://cosm.tech/cosm2022/）写明会议于 2022 年 11 月 9–11 日在 Bellevue Hyatt 举行，并安排周三 11 月 9 日 12:10 午餐主旨演讲：Peter Thiel（视频连线）与 George Gilder。官方 Center for Natural and Artificial Intelligence YouTube 列表时长 57:24。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "OWXFdEyOKc4",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel, Leader of the Rebel Alliance",
+      "channel": "Hoover Institution",
+      "channelUrl": "https://www.youtube.com/@HooverInstitution",
+      "platform": "youtube",
+      "date": "2022-11-09",
+      "uploadDate": "2022-11-09",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 2883,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Hoover Institution Uncommon Knowledge page (https://www.hoover.org/plus/research/peter-thiel-leader-rebel-alliance) lists the episode date as November 9, 2022. Official Hoover YouTube. A separate recorded-on date was not stated on that page. The YouTube upload day still needs a check.",
+        "zh": "胡佛研究所官方 Uncommon Knowledge 节目页（https://www.hoover.org/plus/research/peter-thiel-leader-rebel-alliance）将节目日期列为 2022 年 11 月 9 日。官方 Hoover Institution YouTube。该页未另写录制日。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "ibR_ULHYirs",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "The End of the Future with Peter Thiel",
+      "channel": "Stanford Classical Liberalism Initiative",
+      "channelUrl": "https://www.youtube.com/@stanfordcli",
+      "platform": "youtube",
+      "date": "2022-11-04",
+      "uploadDate": "2022-11-04",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 2962,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Stanford Classical Liberalism Initiative Academic Freedom Conference agenda (https://cli.stanford.edu/events/conference-symposium/academic-freedom-conference) lists Friday, November 4, 2022, 10:15am–11:00am PDT, Peter Thiel “The End of the Future.” Official Stanford CLI YouTube listing duration 49:22. The YouTube upload day still needs a check.",
+        "zh": "斯坦福 Classical Liberalism Initiative 学术自由会议官方议程（https://cli.stanford.edu/events/conference-symposium/academic-freedom-conference）列明 2022-11-04（周五）10:15–11:00 PDT，Peter Thiel “The End of the Future”。官方 YouTube 列表时长 49:22。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "balGGAd6ZrI",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel | The Tech Curse | NatCon 3 Miami",
+      "channel": "National Conservatism",
+      "channelUrl": "https://www.youtube.com/@NationalConservatism",
+      "platform": "youtube",
+      "date": "2022-09-11",
+      "uploadDate": "2022-09-11",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 2260,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official National Conservatism Conference, Miami 2022 schedule (https://nationalconservatism.org/natcon-3-2022/schedule/) lists 9/11 Sunday, 1:00pm, Keynote Address I: Peter Thiel, “The Tech Curse.” Official National Conservatism YouTube listing duration 37:40. The YouTube upload day still needs a check.",
+        "zh": "National Conservatism 迈阿密 2022 年会议官方日程（https://nationalconservatism.org/natcon-3-2022/schedule/）列明 9 月 11 日周日 13:00，主旨演讲 I：Peter Thiel, “The Tech Curse”。官方 YouTube 列表时长 37:40。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "uniJuZdLB-A",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel, Palmer Luckey, and Alex Epstein discuss Fossil Future",
+      "channel": "ImproveThePlanet",
+      "channelUrl": "https://www.youtube.com/@ImproveThePlanet",
+      "platform": "youtube",
+      "date": "2022-04-16",
+      "uploadDate": "2022-04-16",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 6205,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Alex Epstein post (https://alexepstein.substack.com/p/peter-thiel-palmer-luckey-and-alex), the book’s author and launch host, is titled “Full video and transcript of the Fossil Future launch event on April 16, 2022” and embeds this official ImproveThePlanet video. Official YouTube listing duration 1:43:25. A separate official ImproveThePlanet video KKamM_MrYGc (“Peter Thiel challenges Alex Epstein on Fossil Future,” 1:24:32) was not given a confirmable official day in this pass and was not added. The YouTube upload day still needs a check.",
+        "zh": "《Fossil Future》作者兼发布会主办方 Alex Epstein 的官方文章（https://alexepstein.substack.com/p/peter-thiel-palmer-luckey-and-alex）标题为 “Full video and transcript of the Fossil Future launch event on April 16, 2022”，并嵌入本条 ImproveThePlanet 官方视频。官方 YouTube 列表时长 1:43:25。另一条官方视频 KKamM_MrYGc（“Peter Thiel challenges Alex Epstein on Fossil Future”，1:24:32）本次未能确认官方日期，未收录。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "GVGLR0K3rX8",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Make Ticker Tape Parades Great Again: A Conversation with Peter Thiel",
+      "channel": "Hoover Institution",
+      "channelUrl": "https://www.youtube.com/@HooverInstitution",
+      "platform": "youtube",
+      "date": "2021-12-17",
+      "uploadDate": "2021-12-17",
+      "dateKind": "event",
+      "year": 2021,
+      "durationSec": 3124,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Hoover Institution page for this Uncommon Knowledge conversation (https://www.hoover.org/research/make-ticker-tape-parades-great-again-conversation-peter-thiel-0) is dated Friday, December 17, 2021. Official Hoover YouTube. The YouTube upload day still needs a check.",
+        "zh": "胡佛研究所关于本次 Uncommon Knowledge 谈话的官方页面（https://www.hoover.org/research/make-ticker-tape-parades-great-again-conversation-peter-thiel-0）日期为 2021 年 12 月 17 日（星期五）。官方 Hoover Institution YouTube。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "Bw1ByVhJt7A",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel | Nationalism Breaks the Dogma Machine | National Conservatism Conference II",
+      "channel": "National Conservatism",
+      "channelUrl": "https://www.youtube.com/@NationalConservatism",
+      "platform": "youtube",
+      "date": "2021-10-31",
+      "uploadDate": "2021-10-31",
+      "dateKind": "event",
+      "year": 2021,
+      "durationSec": 1194,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official National Conservatism Conference 2021 (Orlando) schedule (https://nationalconservatism.org/natcon-2-2021/conference-schedule/) lists Sunday, October 31, 4:00 pm, Keynote Address: Peter Thiel. Official National Conservatism YouTube listing duration 19:54. The YouTube upload day still needs a check.",
+        "zh": "National Conservatism 2021 年（奥兰多）会议官方日程（https://nationalconservatism.org/natcon-2-2021/conference-schedule/）列明 10 月 31 日周日 16:00，主旨演讲：Peter Thiel。官方 YouTube 列表时长 19:54。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "oVOHakxXbMw",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "The Nixon Seminar with Peter Thiel - April 6, 2021",
+      "channel": "Richard Nixon Foundation",
+      "channelUrl": "https://www.youtube.com/@NixonFoundation",
+      "platform": "youtube",
+      "date": "2021-04-06",
+      "uploadDate": "2021-04-06",
+      "dateKind": "event",
+      "year": 2021,
+      "durationSec": 5430,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Richard Nixon Foundation YouTube title is “The Nixon Seminar with Peter Thiel - April 6, 2021.” Duration 1:30:30 from the official channel listing. The YouTube upload day still needs a check.",
+        "zh": "理查德·尼克松基金会官方 YouTube 标题为 “The Nixon Seminar with Peter Thiel - April 6, 2021”。官方频道列表时长为 1:30:30。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "IXG2F0a6I28",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "The World According to Thiel",
+      "channel": "Hoover Institution",
+      "channelUrl": "https://www.youtube.com/@HooverInstitution",
+      "platform": "youtube",
+      "date": "2020-01-17",
+      "uploadDate": "2020-02-11",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 2168,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Hoover Institution Uncommon Knowledge page (https://www.hoover.org/plus/research/world-according-thiel) says “Recorded on January 17, 2020” and lists the episode date as February 11, 2020. Official Hoover YouTube. The YouTube upload day still needs a check (it may match the February 11 publication).",
+        "zh": "胡佛研究所官方 Uncommon Knowledge 节目页（https://www.hoover.org/plus/research/world-according-thiel）写明 “Recorded on January 17, 2020”，节目日期为 2020 年 2 月 11 日。官方 Hoover Institution YouTube。上传日仍需核对（可能与 2 月 11 日发布日相同）。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "E-IaSS0bbGU",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "2019 Wriston Lecture: Peter Thiel",
+      "channel": "Manhattan Institute",
+      "channelUrl": "https://www.youtube.com/@ManhattanInst",
+      "platform": "youtube",
+      "date": "2019-11-13",
+      "uploadDate": "2019-11-13",
+      "dateKind": "event",
+      "year": 2019,
+      "durationSec": 2564,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Manhattan Institute event page (https://manhattan.institute/event/2019-wriston-lecture-peter-thiel) lists the 2019 Wriston Lecture, “The End of the Computer Age,” on Wednesday, 13 November 2019, and includes the event transcript. Official Manhattan Institute YouTube listing duration 42:44. The YouTube upload day still needs a check.",
+        "zh": "曼哈顿研究所官方活动页（https://manhattan.institute/event/2019-wriston-lecture-peter-thiel）列明 2019 年 Wriston Lecture（“The End of the Computer Age”）于 2019-11-13（周三）举行，并附活动逐字稿。官方 YouTube 列表时长 42:44。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "iRleB034EC8",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on “The Straussian Moment”",
+      "channel": "Hoover Institution",
+      "channelUrl": "https://www.youtube.com/@HooverInstitution",
+      "platform": "youtube",
+      "date": "2019-09-23",
+      "uploadDate": "2019-09-23",
+      "dateKind": "event",
+      "year": 2019,
+      "durationSec": 2846,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Hoover Institution Uncommon Knowledge page (https://www.hoover.org/plus/research/peter-thiel-straussian-moment) lists the episode date as September 23, 2019. Official Hoover YouTube embeds this video in related listings; the Plus page itself is audio-forward but the official Hoover YouTube upload is the long-form video of that episode. The YouTube upload day still needs a check.",
+        "zh": "胡佛研究所官方 Uncommon Knowledge 节目页（https://www.hoover.org/plus/research/peter-thiel-straussian-moment）将节目日期列为 2019 年 9 月 23 日。官方 Hoover YouTube 上的完整视频即该期的长视频。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "nM9f0W2KD5s",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on \"The Portal\", Episode #001: \"An Era of Stagnation & Universal Institutional Failure.\"",
+      "channel": "Eric Weinstein",
+      "channelUrl": "https://www.youtube.com/@EricWeinsteinPhD",
+      "platform": "youtube",
+      "date": "2019-07-17",
+      "uploadDate": "2019-07-17",
+      "dateKind": "upload",
+      "year": 2019,
+      "durationSec": 10327,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official The Portal episode page (https://theportal.group/peter-thiel-on-the-portal-episode-001-an-era-of-stagnation-universal-institutional-failure/) has itemprop datePublished datetime=\"2019-07-17T20:20:00-07:00\". Official Portal milestones (https://theportal.group/portal-milestones/) also list July 17, 2019, “The Portal #1 with Peter Thiel.” Official Eric Weinstein YouTube listing duration 2:52:07. Some listings give a later YouTube day around 2019-07-19; the YouTube upload day still needs a check.",
+        "zh": "The Portal 官方节目页（https://theportal.group/peter-thiel-on-the-portal-episode-001-an-era-of-stagnation-universal-institutional-failure/）给出 datePublished 2019-07-17T20:20:00-07:00。官方里程碑页（https://theportal.group/portal-milestones/）亦列明 2019-07-17 “The Portal #1 with Peter Thiel”。官方 YouTube 列表时长 2:52:07。有目录显示 YouTube 日期约 2019-07-19，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "7JRyy2MM-rI",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel: The Star Trek Computer Is Not Enough - National Conservatism Conference",
+      "channel": "National Conservatism",
+      "channelUrl": "https://www.youtube.com/@NationalConservatism",
+      "platform": "youtube",
+      "date": "2019-07-14",
+      "uploadDate": "2019-07-14",
+      "dateKind": "event",
+      "year": 2019,
+      "durationSec": 2406,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official National Conservatism founding conference schedule (https://nationalconservatism.org/natcon-dc-2019/conference-schedule/) lists Sunday, July 14, 2019, 6:30 pm, Keynote Address 1: Peter Thiel, “The Star Trek Computer Is Not Enough.” Official National Conservatism YouTube listing duration 40:06. The YouTube upload day still needs a check.",
+        "zh": "National Conservatism 2019 年华盛顿创始会议官方日程（https://nationalconservatism.org/natcon-dc-2019/conference-schedule/）列明 2019-07-14（周日）18:30，主旨演讲 1：Peter Thiel, “The Star Trek Computer Is Not Enough”。官方 YouTube 列表时长 40:06。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "rVBRUyQya8Y",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "A Reagan Forum with Peter Thiel and Ryan Holiday — 09/24/2018",
+      "channel": "Ronald Reagan Presidential Foundation & Institute",
+      "channelUrl": "https://www.youtube.com/@ronaldreagan",
+      "platform": "youtube",
+      "date": "2018-09-24",
+      "uploadDate": "2018-09-24",
+      "dateKind": "event",
+      "year": 2018,
+      "durationSec": 3938,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Ronald Reagan Presidential Foundation & Institute YouTube title is “A Reagan Forum with Peter Thiel and Ryan Holiday — 09/24/2018.” Duration 1:05:38 from the official channel listing. The YouTube upload day still needs a check.",
+        "zh": "里根总统基金会官方 YouTube 标题为 “A Reagan Forum with Peter Thiel and Ryan Holiday — 09/24/2018”。官方频道列表时长为 1:05:38。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "h10kXgTdhNU",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Trump, Gawker, and Leaving Silicon Valley | Peter Thiel | TECH | Rubin Report",
+      "channel": "The Rubin Report",
+      "channelUrl": "https://www.youtube.com/@RubinReport",
+      "platform": "youtube",
+      "date": "2018-09-12",
+      "uploadDate": "2018-09-12",
+      "dateKind": "upload",
+      "year": 2018,
+      "durationSec": 7861,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official The Rubin Report podcast RSS (https://feeds.libsyn.com/576235/rss) pubDate Wed, 12 Sep 2018 18:43:45 +0000 for “Peter Thiel on Trump, Gawker, and Leaving Silicon Valley.” Official YouTube listing duration 2:11:01 (the audio RSS duration is slightly longer and was not used for this video row). The YouTube upload day still needs a check.",
+        "zh": "The Rubin Report 官方播客 RSS（https://feeds.libsyn.com/576235/rss）中 “Peter Thiel on Trump, Gawker, and Leaving Silicon Valley” 的 pubDate 为 2018-09-12 18:43:45 +0000。官方 YouTube 列表时长 2:11:01（音频 RSS 时长略长，本行采用视频列表时长）。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "sxWpvgTH9oI",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "ECNY Events - Peter Thiel",
+      "channel": "The Economic Club of New York",
+      "channelUrl": "https://www.youtube.com/@TheEconomicClubofNewYork",
+      "platform": "youtube",
+      "date": "2018-03-15",
+      "uploadDate": "2018-03-15",
+      "dateKind": "event",
+      "year": 2018,
+      "durationSec": 3528,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Economic Club of New York YouTube upload “ECNY Events - Peter Thiel” (58:48, official channel listing). Official CNBC coverage of the same luncheon is dated 2018-03-15 (https://www.cnbc.com/video/2018/03/15/tech-investor-peter-thiel-speaks-at-the-new-york-economic-club.html, datePublished 2018-03-15T20:33:49+0000). The CNBC YouTube upload tyOblv9qJoQ is a same-event cross-post and should not be added as a second row. The ECNY YouTube upload day still needs a check.",
+        "zh": "纽约经济俱乐部官方 YouTube 上传 “ECNY Events - Peter Thiel”（58:48，官方频道列表）。CNBC 对同一场午餐会的官方报道日期为 2018-03-15（https://www.cnbc.com/video/2018/03/15/tech-investor-peter-thiel-speaks-at-the-new-york-economic-club.html，datePublished 2018-03-15T20:33:49+0000）。CNBC YouTube 上传 tyOblv9qJoQ 是同一场活动的交叉发布，不应再作为一条收录。经济俱乐部 YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "rNxDMYIjCdk",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Cardinal Conversations: Reid Hoffman and Peter Thiel on \"Technology and Politics\"",
+      "channel": "Hoover Institution",
+      "channelUrl": "https://www.youtube.com/@HooverInstitution",
+      "platform": "youtube",
+      "date": "2018-01-31",
+      "uploadDate": "2018-01-31",
+      "dateKind": "event",
+      "year": 2018,
+      "durationSec": 5688,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Hoover Institution event page (https://www.hoover.org/events/cardinal-conversations-reid-hoffman-and-peter-thiel) lists the Cardinal Conversations event on Wednesday, January 31, 2018, 7:00–8:30pm PST, Hauck Auditorium. Hoover’s official news write-up (1 February 2018) embeds this longer official Hoover upload (rNxDMYIjCdk, 1:34:48). A shorter official Hoover cut of the same event (J2klGJRrjqw, 1:31:26) should be treated as a dropped cross-post, not a second row. The YouTube upload day still needs a check.",
+        "zh": "胡佛研究所官方活动页（https://www.hoover.org/events/cardinal-conversations-reid-hoffman-and-peter-thiel）列明 Cardinal Conversations 于 2018 年 1 月 31 日星期三 19:00–20:30 PST 在 Hauck Auditorium 举行。胡佛 2018 年 2 月 1 日的官方报道嵌入的是这条更长的官方上传（rNxDMYIjCdk，1:34:48）。同一场活动的较短官方剪辑（J2klGJRrjqw，1:31:26）应视为交叉发布，不再另收。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "ob-LJqPQEJ4",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel speaks at The National Press Club",
+      "channel": "National Press Club Live",
+      "channelUrl": "https://www.youtube.com/@NationalPressClubLive",
+      "platform": "youtube",
+      "date": "2016-10-31",
+      "uploadDate": "2016-10-31",
+      "dateKind": "event",
+      "year": 2016,
+      "durationSec": 3396,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official National Press Club event page (https://www.press.org/events/peter-thiel) lists Oct 31, 2016 at 11:00am in the Holeman Lounge (livestream beginning 11:00am EDT). The official pre-event newsroom post (https://www.press.org/newsroom/paypal-co-founder-peter-thiel-discuss-election-support-trump-oct-31), dated October 28, 2016, also states the Newsmaker is on Monday, Oct. 31. Official National Press Club Live YouTube listing duration 56:36. The YouTube upload day still needs a check.",
+        "zh": "全国记者俱乐部官方活动页（https://www.press.org/events/peter-thiel）列明 2016-10-31 11:00am，Holeman Lounge（EDT 11:00 开始直播）。2016-10-28 官方预告（https://www.press.org/newsroom/paypal-co-founder-peter-thiel-discuss-election-support-trump-oct-31）亦写明活动在周一 10 月 31 日。官方 YouTube 列表时长 56:36。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "Mmt6frhfvyU",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel FULL REMARKS GOP at Convention (C-SPAN)",
+      "channel": "C-SPAN",
+      "channelUrl": "https://www.youtube.com/@CSPAN",
+      "platform": "youtube",
+      "date": "2016-07-21",
+      "uploadDate": "2016-07-21",
+      "dateKind": "event",
+      "year": 2016,
+      "durationSec": 374,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official C-SPAN YouTube upload of Peter Thiel’s full remarks at the 2016 Republican National Convention (6:14, official channel listing). The convention speech was delivered on 21 July 2016. The PBS NewsHour upload P2cemLrzpr4 is a same-speech cross-post and should not be added as a second row. The YouTube upload day still needs a check.",
+        "zh": "C-SPAN 官方 YouTube 上传的彼得·蒂尔 2016 年共和党全国代表大会完整发言（6:14，官方频道列表）。演讲日期为 2016 年 7 月 21 日。PBS NewsHour 上传的 P2cemLrzpr4 是同一场演讲的交叉发布，不应再作为一条收录。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "Q_3r49XXRw4",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on the Global Economy, the State of Our Technology, and Artificial Intelligence",
+      "channel": "Conversations with Bill Kristol",
+      "channelUrl": "https://www.youtube.com/@ConversationsFCG",
+      "platform": "youtube",
+      "date": "2016-05-22",
+      "uploadDate": "2016-05-22",
+      "dateKind": "upload",
+      "year": 2016,
+      "durationSec": 5004,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Conversations with Bill Kristol episode page (https://conversationswithbillkristol.org/conversation/peter-thiel-ii/) is headed “Peter Thiel May 22, 2016 (Episode 57).” Official YouTube listing duration 1:23:24. The YouTube upload day still needs a check.",
+        "zh": "Conversations with Bill Kristol 官方节目页（https://conversationswithbillkristol.org/conversation/peter-thiel-ii/）标注 “Peter Thiel May 22, 2016 (Episode 57)”。官方 YouTube 列表时长 1:23:24。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "id4ywg5oemc",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Remarks by Commencement Speaker Peter Thiel",
+      "channel": "Hamilton College",
+      "channelUrl": "https://www.youtube.com/@hamiltoncollege",
+      "platform": "youtube",
+      "date": "2016-05-22",
+      "uploadDate": "2016-05-22",
+      "dateKind": "event",
+      "year": 2016,
+      "durationSec": 663,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Hamilton College past-ceremonies page (https://www.hamilton.edu/events/commencement/past-ceremonies) lists Peter Thiel as the 2016 commencement speaker. Fortune published a title-matched transcript the same day, “Transcript: Peter Thiel at the Hamilton College 2016 Commencement” (https://fortune.com/2016/05/22/transcript-peter-thiel-hamilton/), dated May 22, 2016, 1:55 PM ET. Official Hamilton College YouTube listing of the complete commencement remarks, duration 11:03. The YouTube upload day still needs a check.",
+        "zh": "Hamilton College 官方往届毕业典礼页（https://www.hamilton.edu/events/commencement/past-ceremonies）列明 2016 年演讲人为 Peter Thiel。Fortune 于当日发表标题对应的逐字稿 “Transcript: Peter Thiel at the Hamilton College 2016 Commencement”（https://fortune.com/2016/05/22/transcript-peter-thiel-hamilton/，2016-05-22 13:55 ET）。官方 Hamilton College YouTube 完整毕业典礼致辞，时长 11:03。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "4FazR4wpHus",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Part 1 of 4: Peter Thiel and Niall Ferguson –AH / JW3 Speaker Series",
+      "channel": "Alan Howard / JW3 Speaker Series",
+      "channelUrl": "https://www.youtube.com/@Ahf-jw3series",
+      "platform": "youtube",
+      "date": "2015-04-29",
+      "uploadDate": "2015-04-29",
+      "dateKind": "event",
+      "year": 2015,
+      "durationSec": 887,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Alan Howard Foundation / JW3 Speaker Series event page (https://www.ahf-jw3series.com/event/peter-thiel-niall-ferguson/) lists “In Conversation Peter Thiel / Niall Ferguson,” Wed 29 Apr 2015, 19:30, Howard Hall, JW3 London. The Harvard Club of the United Kingdom event notice also gives 7:30 pm, April 29, 2015. Official series YouTube part 1 of 4, duration 14:47. Prefer this official series channel over Niall Ferguson’s official cross-post 76yXYpehdxA. The YouTube upload day still needs a check.",
+        "zh": "Alan Howard Foundation / JW3 Speaker Series 官方活动页（https://www.ahf-jw3series.com/event/peter-thiel-niall-ferguson/）列明 “In Conversation Peter Thiel / Niall Ferguson”，2015-04-29（周三）19:30，伦敦 JW3 Howard Hall。哈佛大学英国俱乐部预告亦为 2015-04-29 19:30。官方系列 YouTube 第 1 部，时长 14:47。优先本官方系列频道，而非 Niall Ferguson 频道交叉发布 76yXYpehdxA。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "z_5J-B-YyQ8",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Part 2 of 4: Peter Thiel and Niall Ferguson –AH / JW3 Speaker Series",
+      "channel": "Alan Howard / JW3 Speaker Series",
+      "channelUrl": "https://www.youtube.com/@Ahf-jw3series",
+      "platform": "youtube",
+      "date": "2015-04-29",
+      "uploadDate": "2015-04-29",
+      "dateKind": "event",
+      "year": 2015,
+      "durationSec": 872,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Same official JW3 / Alan Howard event as part 1: Wed 29 Apr 2015, 19:30 (https://www.ahf-jw3series.com/event/peter-thiel-niall-ferguson/). Official series YouTube part 2 of 4, duration 14:32. Prefer this official series channel over Niall Ferguson’s official cross-post Bq0YfuZI3nA. The YouTube upload day still needs a check.",
+        "zh": "与第 1 部同场官方 JW3 / Alan Howard 活动：2015-04-29 19:30（https://www.ahf-jw3series.com/event/peter-thiel-niall-ferguson/）。官方系列 YouTube 第 2 部，时长 14:32。优先本官方系列频道，而非 Niall Ferguson 频道交叉发布 Bq0YfuZI3nA。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "dV-WVTr4XHE",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Part 3 of 4: Peter Thiel and Niall Ferguson –AH / JW3 Speaker Series",
+      "channel": "Alan Howard / JW3 Speaker Series",
+      "channelUrl": "https://www.youtube.com/@Ahf-jw3series",
+      "platform": "youtube",
+      "date": "2015-04-29",
+      "uploadDate": "2015-04-29",
+      "dateKind": "event",
+      "year": 2015,
+      "durationSec": 840,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Same official JW3 / Alan Howard event as part 1: Wed 29 Apr 2015, 19:30 (https://www.ahf-jw3series.com/event/peter-thiel-niall-ferguson/). Official series YouTube part 3 of 4, duration 14:00. Fan re-upload QpAB373dXxc should not be added. The YouTube upload day still needs a check.",
+        "zh": "与第 1 部同场官方 JW3 / Alan Howard 活动：2015-04-29 19:30（https://www.ahf-jw3series.com/event/peter-thiel-niall-ferguson/）。官方系列 YouTube 第 3 部，时长 14:00。粉丝转载 QpAB373dXxc 不应收录。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "d16ivyQNWTA",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Part 4 of 4 Q&A: Peter Thiel and Niall Ferguson – AH / JW3 Speaker Series",
+      "channel": "Alan Howard / JW3 Speaker Series",
+      "channelUrl": "https://www.youtube.com/@Ahf-jw3series",
+      "platform": "youtube",
+      "date": "2015-04-29",
+      "uploadDate": "2015-04-29",
+      "dateKind": "event",
+      "year": 2015,
+      "durationSec": 957,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Same official JW3 / Alan Howard event as part 1: Wed 29 Apr 2015, 19:30 (https://www.ahf-jw3series.com/event/peter-thiel-niall-ferguson/). Official series YouTube part 4 of 4 (Q&A), duration 15:57. Prefer this official series channel over Niall Ferguson’s official cross-post Nn_TcV1m5zA; fan re-upload IbJV8MuOqUU should not be added. The YouTube upload day still needs a check.",
+        "zh": "与第 1 部同场官方 JW3 / Alan Howard 活动：2015-04-29 19:30（https://www.ahf-jw3series.com/event/peter-thiel-niall-ferguson/）。官方系列 YouTube 第 4 部（问答），时长 15:57。优先本官方系列频道，而非 Niall Ferguson 频道交叉发布 Nn_TcV1m5zA；粉丝转载 IbJV8MuOqUU 不应收录。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "i_yJTCDU4uE",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on Stagnation, Innovation, and What Not To Name Your Company | Conversations with Tyler",
+      "channel": "Mercatus Center",
+      "channelUrl": "https://www.youtube.com/@MercatusCenter",
+      "platform": "youtube",
+      "date": "2015-04-06",
+      "uploadDate": "2015-04-06",
+      "dateKind": "event",
+      "year": 2015,
+      "durationSec": 4841,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Conversations with Tyler episode page (https://conversationswithtyler.com/episodes/peter-thiel/) displays April 6, 2015 for Ep. 1 (Live at Mason). Official CWT RSS pubDate is Wed, 25 Mar 2015 00:00:00 +0000 with duration 01:20:33 (the RSS date may reflect an earlier audio posting; the official episode page date is used here). Official Mercatus Center YouTube. The YouTube upload day still needs a check.",
+        "zh": "官方 Conversations with Tyler 节目页（https://conversationswithtyler.com/episodes/peter-thiel/）将第 1 集（Live at Mason）标为 2015 年 4 月 6 日。官方 RSS 的 pubDate 为 Wed, 25 Mar 2015 00:00:00 +0000，时长 01:20:33（RSS 日期可能对应更早的音频发布；此处采用官方节目页日期）。官方 Mercatus Center YouTube。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "bxTO2KruGh0",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "2015.02.25 Peter Thiel in Seoul",
+      "channel": "Startup Alliance Korea",
+      "channelUrl": "https://www.youtube.com/@StartupAllianceKorea",
+      "platform": "youtube",
+      "date": "2015-02-25",
+      "uploadDate": "2015-02-25",
+      "dateKind": "event",
+      "year": 2015,
+      "durationSec": 3789,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Startup Alliance Korea YouTube title is “2015.02.25 Peter Thiel in Seoul.” Duration 1:03:09 from the official channel listing. The YouTube upload day still needs a check.",
+        "zh": "官方 Startup Alliance Korea YouTube 标题为 “2015.02.25 Peter Thiel in Seoul”。官方频道列表时长为 1:03:09。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "kTZNE-6YJtk",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel | Developing the Developed World: Entrepreneurship, Liberty, and the Future",
+      "channel": "Independent Institute",
+      "channelUrl": "https://www.youtube.com/@independentinstitute",
+      "platform": "youtube",
+      "date": "2015-01-27",
+      "uploadDate": "2015-01-27",
+      "dateKind": "event",
+      "year": 2015,
+      "durationSec": 3185,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Independent Institute event page (https://www.independent.org/news/events/developing-the-developed-world/) and official multimedia page that embeds this video give the event as Tuesday, January 27, 2015, at the Olympic Club, San Francisco, recorded Tue. January 27, 2015 (posted Feb 4, 2015). Official Independent Institute YouTube listing duration 53:05. The fan re-upload L8YZk5WPN7E (different duration) must not be used. The YouTube upload day still needs a check.",
+        "zh": "独立研究所官方活动页（https://www.independent.org/news/events/developing-the-developed-world/）及嵌入本视频的官方多媒体页写明活动于 2015-01-27（周二）在旧金山 Olympic Club 举行，录制日期同日（2015-02-04 发布）。官方 YouTube 列表时长 53:05。粉丝转载 L8YZk5WPN7E（时长不同）不得使用。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "3EJHMoh3Q1k",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on markets, technology, and education",
+      "channel": "Hoover Institution",
+      "channelUrl": "https://www.youtube.com/@HooverInstitution",
+      "platform": "youtube",
+      "date": "2014-10-24",
+      "uploadDate": "2014-10-24",
+      "dateKind": "event",
+      "year": 2014,
+      "durationSec": 2737,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Hoover Institution Uncommon Knowledge page (https://www.hoover.org/plus/research/peter-thiel-markets-technology-and-education) lists the episode date as October 24, 2014. Official Hoover YouTube. A separate recorded-on date was not stated on that page. The YouTube upload day still needs a check.",
+        "zh": "胡佛研究所官方 Uncommon Knowledge 节目页（https://www.hoover.org/plus/research/peter-thiel-markets-technology-and-education）将节目日期列为 2014 年 10 月 24 日。该页未另写录制日。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "JqxzLUE6pP8",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "How To Build The Next Billion Dollar Startup | Forbes",
+      "channel": "Forbes",
+      "channelUrl": "https://www.youtube.com/@Forbes",
+      "platform": "youtube",
+      "date": "2014-10-21",
+      "uploadDate": "2014-10-21",
+      "dateKind": "upload",
+      "year": 2014,
+      "durationSec": 999,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Forbes video page (https://www.forbes.com/video/3851228448001/how-to-build-the-next-billion-dollar-startup/) has uploadDate 2014-10-21 and duration PT16M38S, matching the official Forbes YouTube upload (16:39).",
+        "zh": "Forbes 官方视频页（https://www.forbes.com/video/3851228448001/how-to-build-the-next-billion-dollar-startup/）的 uploadDate 为 2014-10-21，时长 PT16M38S，与官方 Forbes YouTube 上传（16:39）相符。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "3Fx5Q8xGU8k",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Competition is for Losers with Peter Thiel (How to Start a Startup 2014: 5)",
+      "channel": "Y Combinator",
+      "channelUrl": "https://www.youtube.com/@ycombinator",
+      "platform": "youtube",
+      "date": "2014-10-14",
+      "uploadDate": "2014-10-14",
+      "dateKind": "upload",
+      "year": 2014,
+      "durationSec": 3028,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Y Combinator YouTube lecture “Competition is for Losers with Peter Thiel (How to Start a Startup 2014: 5),” duration 50:28 from the official channel listing. Official YC blog “Startup School 2014 Recap and Videos” is dated October 14, 2014 (https://www.ycombinator.com/blog/startup-school-2014-recap-and-videos) and collects the official course videos. The Stanford CS183B classroom date and the exact YouTube upload day still need a check; 2014-10-14 is the official recap/publication date used here, not a verified lecture-day.",
+        "zh": "Y Combinator 官方 YouTube 讲座 “Competition is for Losers with Peter Thiel (How to Start a Startup 2014: 5)”，官方频道列表时长 50:28。YC 官方博客 “Startup School 2014 Recap and Videos” 日期为 2014 年 10 月 14 日（https://www.ycombinator.com/blog/startup-school-2014-recap-and-videos），汇总了官方课程视频。斯坦福 CS183B 课堂日期和准确 YouTube 上传日仍需核对；此处 2014-10-14 是官方回顾/发布日，不是已核实的讲座当日。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "Of6QBKwtV_A",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "A Reagan Forum with Peter Thiel — 10/1/14",
+      "channel": "Ronald Reagan Presidential Foundation & Institute",
+      "channelUrl": "https://www.youtube.com/@ronaldreagan",
+      "platform": "youtube",
+      "date": "2014-10-01",
+      "uploadDate": "2014-10-01",
+      "dateKind": "event",
+      "year": 2014,
+      "durationSec": 3903,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Ronald Reagan Presidential Foundation & Institute YouTube title is “A Reagan Forum with Peter Thiel — 10/1/14.” Duration 1:05:03 from the official channel listing. The YouTube upload day still needs a check.",
+        "zh": "里根总统基金会官方 YouTube 标题为 “A Reagan Forum with Peter Thiel — 10/1/14”。官方频道列表时长为 1:05:03。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "HZQnKtjM1TA",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Authors@Wharton Speaker Series presents Peter Thiel",
+      "channel": "WhartonLeadership",
+      "channelUrl": "https://www.youtube.com/@WhartonLeadership",
+      "platform": "youtube",
+      "date": "2014-10-01",
+      "uploadDate": "2014-10-01",
+      "dateKind": "upload",
+      "year": 2014,
+      "durationSec": 4436,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official WhartonLeadership YouTube RSS (channel ID UCKZNELZpXxVC9kmHD-UQs2Q) published this official Authors@Wharton upload on 2014-10-01T17:13:41Z. The live event day may be earlier; it was not confirmed from a Wharton event page in this pass.",
+        "zh": "官方 WhartonLeadership YouTube RSS（频道 ID UCKZNELZpXxVC9kmHD-UQs2Q）将本条官方 Authors@Wharton 上传的发布日记为 2014-10-01T17:13:41Z。现场活动日可能更早；本次未能从沃顿活动页确认。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "kOgFyyYPoVA",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "An Evening with Peter Thiel - Wired UK Event 25 September 2014",
+      "channel": "Ebury Reads",
+      "channelUrl": "https://www.youtube.com/@EburyReads",
+      "platform": "youtube",
+      "date": "2014-09-25",
+      "uploadDate": "2014-09-25",
+      "dateKind": "event",
+      "year": 2014,
+      "durationSec": 4273,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Ebury Reads YouTube title is “An Evening with Peter Thiel - Wired UK Event 25 September 2014.” Duration 1:11:13 from the official channel listing. The YouTube upload day still needs a check.",
+        "zh": "官方 Ebury Reads YouTube 标题为 “An Evening with Peter Thiel - Wired UK Event 25 September 2014”。官方频道列表时长为 1:11:13。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "F3EBfS9IcB4",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on Innovation and Stagnation",
+      "channel": "Conversations with Bill Kristol",
+      "channelUrl": "https://www.youtube.com/@ConversationsFCG",
+      "platform": "youtube",
+      "date": "2014-09-15",
+      "uploadDate": "2014-09-15",
+      "dateKind": "upload",
+      "year": 2014,
+      "durationSec": 5800,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Conversations with Bill Kristol episode page (https://conversationswithbillkristol.org/conversation/peter-thiel/) is headed “Peter Thiel September 15, 2014 (Episode 9).” Official YouTube listing duration 1:36:40. The YouTube upload day still needs a check.",
+        "zh": "Conversations with Bill Kristol 官方节目页（https://conversationswithbillkristol.org/conversation/peter-thiel/）标注 “Peter Thiel September 15, 2014 (Episode 9)”。官方 YouTube 列表时长 1:36:40。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "ZBnSU-LX1ss",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "1.16.14 Meet the \"Mozart of Chess\": World Chess Champ Magnus Carlsen, in conversation w/ Peter Thiel",
+      "channel": "ChurchillClub",
+      "channelUrl": "https://www.youtube.com/@ChurchillClub",
+      "platform": "youtube",
+      "date": "2014-01-16",
+      "uploadDate": "2014-01-16",
+      "dateKind": "event",
+      "year": 2014,
+      "durationSec": 3924,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official ChurchillClub YouTube title begins “1.16.14 Meet the “Mozart of Chess”: World Chess Champ Magnus Carlsen, in conversation w/ Peter Thiel.” Duration 1:05:24 from the official channel listing. The YouTube upload day still needs a check.",
+        "zh": "官方 ChurchillClub YouTube 标题以 “1.16.14 Meet the “Mozart of Chess”…” 开头，即 2014 年 1 月 16 日。官方频道列表时长为 1:05:24。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "jX07zPupNdc",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel and Andy Kessler on the state of technology and innovation",
+      "channel": "Hoover Institution",
+      "channelUrl": "https://www.youtube.com/@HooverInstitution",
+      "platform": "youtube",
+      "date": "2013-09-13",
+      "uploadDate": "2013-09-19",
+      "dateKind": "event",
+      "year": 2013,
+      "durationSec": 2720,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Hoover Institution Uncommon Knowledge page (https://www.hoover.org/plus/research/peter-thiel-and-andy-kessler-state-technology-and-innovation) says “Recorded on Friday, September 13, 2013” and lists the episode date as September 19, 2013. Official Hoover YouTube. The YouTube upload day still needs a check.",
+        "zh": "胡佛研究所官方 Uncommon Knowledge 节目页（https://www.hoover.org/plus/research/peter-thiel-and-andy-kessler-state-technology-and-innovation）写明 “Recorded on Friday, September 13, 2013”，节目日期为 2013 年 9 月 19 日。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "9rOvEPYNEsc",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Into the night with Garry Kasparov and Peter Thiel",
+      "channel": "KasparovCom",
+      "channelUrl": "https://www.youtube.com/@KasparovCom",
+      "platform": "youtube",
+      "date": "2013-07-03",
+      "uploadDate": "2013-07-03",
+      "dateKind": "upload",
+      "year": 2013,
+      "durationSec": 3141,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official KasparovCom YouTube RSS published this official upload “Into the night with Garry Kasparov and Peter Thiel” on 2013-07-03T17:55:56Z. The recording or broadcast event date was not independently confirmed (it may be earlier than the upload). Duration 52:21 from the official channel listing.",
+        "zh": "官方 KasparovCom YouTube RSS 将本条官方上传 “Into the night with Garry Kasparov and Peter Thiel” 的发布日记为 2013-07-03T17:55:56Z。录制或播出活动日未能独立确认（可能早于上传日）。官方频道列表时长为 52:21。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "64QghwqRh_k",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel -- Back to the Future",
+      "channel": "singularitysummit",
+      "channelUrl": "https://www.youtube.com/@singularitysummit",
+      "platform": "youtube",
+      "date": "2012-03-03",
+      "uploadDate": "2012-03-03",
+      "dateKind": "upload",
+      "year": 2012,
+      "durationSec": 2840,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official singularitysummit YouTube RSS (channel ID UCysYMuaKnngH-NRUg0aoi8w) published this official talk “Peter Thiel -- Back to the Future” on 2012-03-03T05:57:48Z. The Singularity Summit event day may be earlier (often dated 2011); a confirmable official event day was not found in this pass, so the official upload day is used.",
+        "zh": "官方 singularitysummit YouTube RSS（频道 ID UCysYMuaKnngH-NRUg0aoi8w）将本条官方演讲 “Peter Thiel -- Back to the Future” 的发布日记为 2012-03-03T05:57:48Z。Singularity Summit 活动日可能更早（常被记为 2011 年）；本次未能找到可确认的官方活动日，故采用官方上传日。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "tw-rxtwhzcY",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "A Conversation with Peter Thiel and Niall Ferguson - Institute of Politics",
+      "channel": "Harvard University",
+      "channelUrl": "https://www.youtube.com/@harvard",
+      "platform": "youtube",
+      "date": "2012-02-06",
+      "uploadDate": "2012-02-06",
+      "dateKind": "event",
+      "year": 2012,
+      "durationSec": 4401,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Harvard Institute of Politics event page (https://iop.harvard.edu/events/conversation-peter-thiel-and-niall-ferguson) lists “A Conversation with Peter Thiel and Niall Ferguson,” John F. Kennedy Jr. Forum, Monday, February 6, 2012, 6:00pm EST. Official Harvard University YouTube listing duration 1:13:21. The YouTube upload day still needs a check.",
+        "zh": "哈佛大学政治研究所官方活动页（https://iop.harvard.edu/events/conversation-peter-thiel-and-niall-ferguson）列明 “A Conversation with Peter Thiel and Niall Ferguson”，John F. Kennedy Jr. Forum，2012-02-06（周一）18:00 EST。官方 Harvard University YouTube 列表时长 1:13:21。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "8OhIWMQd0jA",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Max Levchin and Peter Thiel: Smart Venture Capital in 2011 (2/2/11)",
+      "channel": "Commonwealth Club World Affairs of California",
+      "channelUrl": "https://www.youtube.com/@commonwealthclubworldaffairs",
+      "platform": "youtube",
+      "date": "2011-02-02",
+      "uploadDate": "2011-02-02",
+      "dateKind": "event",
+      "year": 2011,
+      "durationSec": 3905,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Commonwealth Club World Affairs of California YouTube title is “Max Levchin and Peter Thiel: Smart Venture Capital in 2011 (2/2/11).” Duration 1:05:05 from the official channel listing. The YouTube upload day still needs a check.",
+        "zh": "加州 Commonwealth Club 官方 YouTube 标题为 “Max Levchin and Peter Thiel: Smart Venture Capital in 2011 (2/2/11)”。官方频道列表时长为 1:05:05。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "esk7W9Jowtc",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel on René Girard",
+      "channel": "ImitatioVideo",
+      "channelUrl": "https://www.youtube.com/@ImitatioVideo",
+      "platform": "youtube",
+      "date": "2011-01-05",
+      "uploadDate": "2011-01-05",
+      "dateKind": "upload",
+      "year": 2011,
+      "durationSec": 655,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official ImitatioVideo YouTube RSS (channel ID UCbJMklvu5Hi-OZtq1YaMkcQ; Imitatio is the Thiel Foundation’s René Girard research program) published this official talk “Peter Thiel on René Girard” on 2011-01-05T03:53:29Z. Duration 10:55 from the official channel listing.",
+        "zh": "官方 ImitatioVideo YouTube RSS（频道 ID UCbJMklvu5Hi-OZtq1YaMkcQ；Imitatio 是蒂尔基金会的勒内·基拉尔研究项目）将本条官方讲话 “Peter Thiel on René Girard” 的发布日记为 2011-01-05T03:53:29Z。官方频道列表时长为 10:55。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "HOB7nezuQ7g",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "TEDxSiliconValley - Peter Thiel - 12/12/09",
+      "channel": "TEDx Talks",
+      "channelUrl": "https://www.youtube.com/@TEDx",
+      "platform": "youtube",
+      "date": "2009-12-12",
+      "uploadDate": "2009-12-12",
+      "dateKind": "event",
+      "year": 2009,
+      "durationSec": 841,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official TEDx Talks YouTube title is “TEDxSiliconValley - Peter Thiel - 12/12/09.” Duration 14:01 from the official channel listing. The YouTube upload day still needs a check.",
+        "zh": "官方 TEDx Talks YouTube 标题为 “TEDxSiliconValley - Peter Thiel - 12/12/09”。官方频道列表时长为 14:01。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "tYzA_m0c0xQ",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Government, Economic Growth, and Speculative Investing with Peter Thiel",
+      "channel": "Hoover Institution",
+      "channelUrl": "https://www.youtube.com/@HooverInstitution",
+      "platform": "youtube",
+      "date": "2008-11-24",
+      "uploadDate": "2008-12-01",
+      "dateKind": "event",
+      "year": 2008,
+      "durationSec": 2337,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Hoover Institution Uncommon Knowledge page (https://www.hoover.org/plus/research/government-economic-growth-and-speculative-investing-peter-thiel) says “Recorded on Monday, November 24, 2008,” describes “this Uncommon Knowledge interview from November 24, 2008,” and also lists a December 1, 2008 episode line. Official Hoover YouTube (tYzA_m0c0xQ, 38:57). A shorter official Hoover packaging of related material (tu4VkOBq4NE, “The U.S. Economy with Peter Thiel,” 37:23) should be treated as a dropped cross-post, not a second row. The YouTube upload day still needs a check.",
+        "zh": "胡佛研究所官方 Uncommon Knowledge 节目页（https://www.hoover.org/plus/research/government-economic-growth-and-speculative-investing-peter-thiel）写明 “Recorded on Monday, November 24, 2008”，并另有 2008 年 12 月 1 日的节目行。官方 Hoover YouTube（tYzA_m0c0xQ，38:57）。较短的官方包装 tu4VkOBq4NE（“The U.S. Economy with Peter Thiel”，37:23）应视为交叉发布，不再另收。上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "e-X8D1gOU1E",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel and Richard Rahn | Virtual Money, Privacy, and the Internet",
+      "channel": "Independent Institute",
+      "channelUrl": "https://www.youtube.com/@independentinstitute",
+      "platform": "youtube",
+      "date": "1999-10-20",
+      "uploadDate": "1999-10-20",
+      "dateKind": "event",
+      "year": 1999,
+      "durationSec": 3665,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official Independent Institute event page (https://www.independent.org/news/events/virtual-money-privacy-and-the-internet/) and official multimedia page (https://www.independent.org/multimedia/2014/12/01/virtual-money-privacy-and-the-internet/), which embeds this video and uses audio filenames dated 1999-10-20, give the event as Wednesday, October 20, 1999, at The Independent Institute, Oakland, CA, recorded Wed. October 20, 1999. Official Independent Institute YouTube listing duration 1:01:05. The YouTube upload day (the 2014 posting of this archival video) still needs a check.",
+        "zh": "独立研究所官方活动页（https://www.independent.org/news/events/virtual-money-privacy-and-the-internet/）及官方多媒体页（https://www.independent.org/multimedia/2014/12/01/virtual-money-privacy-and-the-internet/，嵌入本视频，音频文件名含 1999-10-20）写明活动于 1999-10-20（周三）在加州奥克兰独立研究所举行，录制日期同日。官方 YouTube 列表时长 1:01:05。该档案视频的 YouTube 上传日（约 2014 年发布）仍需核对。"
       },
       "chapters": [],
       "verifiedOn": "2026-12-01"
