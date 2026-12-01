@@ -1,1103 +1,19 @@
 {
   "collectionId": "high-views",
-  "fetchedAt": "2026-12-01T01:08:09.762766+00:00",
-  "source": "Public snapshot of official X accounts. Not a complete historical archive and not a live feed. Retweets excluded. Replies and quote posts included. Ranked by the saved X view count (publicMetrics.impression_count), not by likes. A post is included when impression_count is at least 100000000, or when the author is not @elonmusk and impression_count is at least 50000000. Counts stay as saved until this file is rebuilt.",
+  "fetchedAt": "2026-11-30T06:10:35.387372+00:00",
+  "source": "Unofficial public snapshot of official X accounts. Not a complete historical archive and not a live feed. Retweets excluded. Replies and quote posts included when they qualify. Long posts only: after HTML unescape, stripping http(s) URLs, stripping leading @mentions on replies, and collapsing whitespace, the remaining text must be at least 500 Unicode characters. Text that exists only in an image or a video does not count. Ranked by the saved X view count (publicMetrics.impression_count), not by likes. A post is included when that count is at least 10000000, or when the author is not @elonmusk and the count is at least 3000000. Counts stay as saved until this file is rebuilt.",
   "metric": "publicMetrics.impression_count",
   "threshold": {
-    "globalMin": 100000000,
-    "otherAccountMin": 50000000,
-    "rule": "Include an official, non-retweet post already in the saved snapshot if publicMetrics.impression_count >= 100000000, or if the author is not @elonmusk and impression_count >= 50000000."
+    "globalMin": 10000000,
+    "otherAccountMin": 3000000,
+    "visibleCharsMin": 500,
+    "rule": "Include an official, non-retweet post already in the saved snapshot when its visible text is at least 500 Unicode characters and publicMetrics.impression_count >= 10000000, or when the author is not @elonmusk, its visible text is at least 500 Unicode characters, and impression_count >= 3000000. Visible text is the saved text after HTML unescape, stripping http(s) URLs, stripping leading @mentions on replies, and collapsing whitespace. Text that exists only in an image or a video does not count. Likes are not used. A missing view count, or 0, does not qualify."
   },
   "sort": "impressions-desc",
-  "count": 109,
+  "count": 25,
   "posts": [
     {
       "rank": 1,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1901209991253541221",
-      "url": "https://x.com/elonmusk/status/1901209991253541221",
-      "createdAt": "2025-03-16T09:52:39.000Z",
-      "text": "😂 https://t.co/IGqCXjryLV",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 47250,
-        "impression_count": 208756982,
-        "like_count": 568101,
-        "quote_count": 2001,
-        "reply_count": 9850,
-        "retweet_count": 45158
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 2,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1909313772080255415",
-      "url": "https://x.com/elonmusk/status/1909313772080255415",
-      "createdAt": "2025-04-07T18:34:11.000Z",
-      "text": "https://t.co/8thYN2waCI",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 25384,
-        "impression_count": 207447789,
-        "like_count": 497767,
-        "quote_count": 3884,
-        "reply_count": 11136,
-        "retweet_count": 39045
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/Gn8-wT6aMAA8TIL.jpg",
-          "alt": null
-        },
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/Gn8-wT1akAAF9ss.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 3,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1840621953008169128",
-      "url": "https://x.com/elonmusk/status/1840621953008169128",
-      "createdAt": "2024-09-30T05:17:25.000Z",
-      "text": "Sex/gender is literally true down to the bones https://t.co/aWbisY2dZl",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 51408,
-        "impression_count": 185625649,
-        "like_count": 636417,
-        "quote_count": 4333,
-        "reply_count": 10378,
-        "retweet_count": 73136
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 4,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1896222587229004252",
-      "url": "https://x.com/elonmusk/status/1896222587229004252",
-      "createdAt": "2025-03-02T15:34:29.000Z",
-      "text": "The reality of war https://t.co/APwT3ToL1k",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 54191,
-        "impression_count": 171966059,
-        "like_count": 1164807,
-        "quote_count": 8199,
-        "reply_count": 20786,
-        "retweet_count": 123637
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GlC8ZCaXsAAzFVd.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 5,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1880536914690036015",
-      "url": "https://x.com/elonmusk/status/1880536914690036015",
-      "createdAt": "2025-01-18T08:45:13.000Z",
-      "text": "From MAGA to MEGA:\n\nMake Europe Great Again!",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 8925,
-        "impression_count": 168570366,
-        "like_count": 401032,
-        "quote_count": 8721,
-        "reply_count": 37633,
-        "retweet_count": 47242
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 6,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1930685402631053403",
-      "url": "https://x.com/elonmusk/status/1930685402631053403",
-      "createdAt": "2025-06-05T17:57:25.000Z",
-      "text": "Is it time to create a new political party in America that actually represents the 80% in the middle?",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 14571,
-        "impression_count": 164667246,
-        "like_count": 254662,
-        "quote_count": 18924,
-        "reply_count": 113128,
-        "retweet_count": 35661
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 7,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1931896196836081975",
-      "url": "https://x.com/elonmusk/status/1931896196836081975",
-      "createdAt": "2025-06-09T02:08:40.000Z",
-      "text": "This is not ok https://t.co/feOtg6f6ge",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 49822,
-        "impression_count": 160608104,
-        "like_count": 1245241,
-        "quote_count": 16512,
-        "reply_count": 98305,
-        "retweet_count": 108417
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/Gs95WgQa8AESI5j.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 8,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1881746484229763524",
-      "url": "https://x.com/elonmusk/status/1881746484229763524",
-      "createdAt": "2025-01-21T16:51:37.000Z",
-      "text": "The legacy media is pure propaganda. \n\nYou are the media now. https://t.co/lgkIbzcAZP",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 37724,
-        "impression_count": 154804077,
-        "like_count": 835661,
-        "quote_count": 7842,
-        "reply_count": 44127,
-        "retweet_count": 137021
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 9,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1837912839950045574",
-      "url": "https://x.com/elonmusk/status/1837912839950045574",
-      "createdAt": "2024-09-22T17:52:22.000Z",
-      "text": "Wow, eyebrows really matter 😂 https://t.co/mu23Y37UyU",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 9002,
-        "impression_count": 153272089,
-        "like_count": 447297,
-        "quote_count": 3025,
-        "reply_count": 27070,
-        "retweet_count": 27688
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 10,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1904513372269514941",
-      "url": "https://x.com/elonmusk/status/1904513372269514941",
-      "createdAt": "2025-03-25T12:39:06.000Z",
-      "text": "https://t.co/AGzg4O21St",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 33580,
-        "impression_count": 151689328,
-        "like_count": 875031,
-        "quote_count": 4921,
-        "reply_count": 17621,
-        "retweet_count": 60052
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1904252556735651840/pu/img/z3FdfD1MZmt_6IZ5.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 11,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1898047203253325905",
-      "url": "https://x.com/elonmusk/status/1898047203253325905",
-      "createdAt": "2025-03-07T16:24:51.000Z",
-      "text": "Do you support @DOGE reducing government waste &amp; fraud?",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 2870,
-        "impression_count": 146916961,
-        "like_count": 116778,
-        "quote_count": 2803,
-        "reply_count": 49098,
-        "retweet_count": 25489
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 12,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1929954109689606359",
-      "url": "https://x.com/elonmusk/status/1929954109689606359",
-      "createdAt": "2025-06-03T17:31:31.000Z",
-      "text": "I’m sorry, but I just can’t stand it anymore.\n\nThis massive, outrageous, pork-filled Congressional spending bill is a disgusting abomination.\n\nShame on those who voted for it: you know you did wrong. You know it.",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 34486,
-        "impression_count": 144809553,
-        "like_count": 625204,
-        "quote_count": 18573,
-        "reply_count": 53623,
-        "retweet_count": 77441
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 13,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1873417011294093499",
-      "url": "https://x.com/elonmusk/status/1873417011294093499",
-      "createdAt": "2024-12-29T17:13:16.000Z",
-      "text": "Please post a bit more positive, beautiful or informative content on this platform",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 12237,
-        "impression_count": 144141201,
-        "like_count": 424032,
-        "quote_count": 25276,
-        "reply_count": 82577,
-        "retweet_count": 40647
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 14,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1876145346352668722",
-      "url": "https://x.com/elonmusk/status/1876145346352668722",
-      "createdAt": "2025-01-06T05:54:42.000Z",
-      "text": "True https://t.co/HNnrTXf94N",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 6766,
-        "impression_count": 143054596,
-        "like_count": 479983,
-        "quote_count": 2210,
-        "reply_count": 9734,
-        "retweet_count": 41348
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 15,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2027981570594775101",
-      "url": "https://x.com/elonmusk/status/2027981570594775101",
-      "createdAt": "2026-03-01T05:37:39.000Z",
-      "text": "Highest usage of 𝕏 ever https://t.co/jvq87EDkEq",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 6662,
-        "impression_count": 140427551,
-        "like_count": 312763,
-        "quote_count": 2089,
-        "reply_count": 13471,
-        "retweet_count": 23122
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 16,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2041328344499888579",
-      "url": "https://x.com/elonmusk/status/2041328344499888579",
-      "createdAt": "2026-04-07T01:32:58.000Z",
-      "text": "NASA Artemis passing close to the Moon https://t.co/jLvGoW1IR9",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 81983,
-        "impression_count": 139971111,
-        "like_count": 1249371,
-        "quote_count": 4666,
-        "reply_count": 20975,
-        "retweet_count": 109731
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2041309231891283968/img/0dlE4w6L7Xzz2a1X.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 17,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1806703588699255125",
-      "url": "https://x.com/elonmusk/status/1806703588699255125",
-      "createdAt": "2024-06-28T14:57:57.000Z",
-      "text": "lol https://t.co/rQ7wEea88w",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 9926,
-        "impression_count": 138695128,
-        "like_count": 797782,
-        "quote_count": 4701,
-        "reply_count": 43500,
-        "retweet_count": 52139
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 18,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1900854079733023011",
-      "url": "https://x.com/elonmusk/status/1900854079733023011",
-      "createdAt": "2025-03-15T10:18:23.000Z",
-      "text": "Built bullet tough https://t.co/xwyxyri9nj",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 8834,
-        "impression_count": 138013826,
-        "like_count": 210848,
-        "quote_count": 1454,
-        "reply_count": 14495,
-        "retweet_count": 18836
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 19,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1977221400675918292",
-      "url": "https://x.com/elonmusk/status/1977221400675918292",
-      "createdAt": "2025-10-12T03:54:51.000Z",
-      "text": "🎯 https://t.co/kSKabzd4cC",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 17679,
-        "impression_count": 136845814,
-        "like_count": 582641,
-        "quote_count": 1657,
-        "reply_count": 35210,
-        "retweet_count": 32916
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 20,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1932695486684950962",
-      "url": "https://x.com/elonmusk/status/1932695486684950962",
-      "createdAt": "2025-06-11T07:04:46.000Z",
-      "text": "I regret some of my posts about President @realDonaldTrump last week. They went too far.",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 39713,
-        "impression_count": 135650327,
-        "like_count": 998377,
-        "quote_count": 45520,
-        "reply_count": 144294,
-        "retweet_count": 83277
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 21,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1888718811911815412",
-      "url": "https://x.com/elonmusk/status/1888718811911815412",
-      "createdAt": "2025-02-09T22:37:10.000Z",
-      "text": "🇺🇸 Gulf of America 🇺🇸 https://t.co/7ztxK7kxlc",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 9516,
-        "impression_count": 132938457,
-        "like_count": 364962,
-        "quote_count": 3161,
-        "reply_count": 27277,
-        "retweet_count": 24772
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 22,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1874558969802547611",
-      "url": "https://x.com/elonmusk/status/1874558969802547611",
-      "createdAt": "2025-01-01T20:51:00.000Z",
-      "text": "The whole Tesla senior team is investigating this matter right now. \n\nWill post more information as soon as we learn anything.\n\nWe’ve never seen anything like this. https://t.co/MpmICGvLXf",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 8755,
-        "impression_count": 132624390,
-        "like_count": 214389,
-        "quote_count": 2425,
-        "reply_count": 13724,
-        "retweet_count": 24877
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 23,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1884078753154060486",
-      "url": "https://x.com/elonmusk/status/1884078753154060486",
-      "createdAt": "2025-01-28T03:19:13.000Z",
-      "text": "They literally did the meme https://t.co/zctJWbpdzW https://t.co/8lyhInTn76",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 22093,
-        "impression_count": 132117172,
-        "like_count": 412797,
-        "quote_count": 1606,
-        "reply_count": 8276,
-        "retweet_count": 39559
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GiWXo59XUAAwW7w.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 24,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1892154755297722503",
-      "url": "https://x.com/elonmusk/status/1892154755297722503",
-      "createdAt": "2025-02-19T10:10:22.000Z",
-      "text": "😂 https://t.co/BD8AnCBNgy",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 11721,
-        "impression_count": 132003517,
-        "like_count": 433185,
-        "quote_count": 1436,
-        "reply_count": 9339,
-        "retweet_count": 22024
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 25,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1895535520836681851",
-      "url": "https://x.com/elonmusk/status/1895535520836681851",
-      "createdAt": "2025-02-28T18:04:20.000Z",
-      "text": "Watch this carefully. Very important. \n https://t.co/wdM3XdbrH1",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 129692,
-        "impression_count": 131374501,
-        "like_count": 637030,
-        "quote_count": 15308,
-        "reply_count": 59459,
-        "retweet_count": 106107
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1895532109160194048/pu/img/NMar1dVicKeci1AF.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 26,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1873932514282397766",
-      "url": "https://x.com/elonmusk/status/1873932514282397766",
-      "createdAt": "2024-12-31T03:21:42.000Z",
-      "text": "Cybertruck looks like the future https://t.co/K2GAhH0vaN",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 8655,
-        "impression_count": 129546175,
-        "like_count": 294188,
-        "quote_count": 1681,
-        "reply_count": 11442,
-        "retweet_count": 13300
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 27,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1881419178516832441",
-      "url": "https://x.com/elonmusk/status/1881419178516832441",
-      "createdAt": "2025-01-20T19:11:01.000Z",
-      "text": "🇺🇸🇺🇸 AMERICA IS GOING TO MARS 🇺🇸🇺🇸\n\n https://t.co/Jfvi43YWse",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 28475,
-        "impression_count": 128898161,
-        "like_count": 678009,
-        "quote_count": 8400,
-        "reply_count": 34037,
-        "retweet_count": 50165
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/1881396868443508736/img/GPjlD4FV7u5b2Odh.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 28,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1804188196546449660",
-      "url": "https://x.com/elonmusk/status/1804188196546449660",
-      "createdAt": "2024-06-21T16:22:40.000Z",
-      "text": "https://t.co/Z5nzuQlVFA",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 38366,
-        "impression_count": 128703145,
-        "like_count": 1215593,
-        "quote_count": 6236,
-        "reply_count": 19753,
-        "retweet_count": 102525
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GQnDmLTbYAE51RG.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 29,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1909484451958341667",
-      "url": "https://x.com/elonmusk/status/1909484451958341667",
-      "createdAt": "2025-04-08T05:52:24.000Z",
-      "text": "https://t.co/17A9JHT7yy",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 26573,
-        "impression_count": 128634558,
-        "like_count": 710233,
-        "quote_count": 3790,
-        "reply_count": 21696,
-        "retweet_count": 51910
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1908835315109765120/pu/img/ilq_nQwWpyEv3cAL.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 30,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1896209615412764885",
-      "url": "https://x.com/elonmusk/status/1896209615412764885",
-      "createdAt": "2025-03-02T14:42:56.000Z",
-      "text": "Yeah https://t.co/SZ85hOe2XU",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 14120,
-        "impression_count": 127398749,
-        "like_count": 309896,
-        "quote_count": 1389,
-        "reply_count": 13554,
-        "retweet_count": 34233
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 31,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1873943610581999931",
-      "url": "https://x.com/elonmusk/status/1873943610581999931",
-      "createdAt": "2024-12-31T04:05:47.000Z",
-      "text": "Exciting times ahead! https://t.co/3kCadkHg1n",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 28473,
-        "impression_count": 125732573,
-        "like_count": 718687,
-        "quote_count": 4067,
-        "reply_count": 15052,
-        "retweet_count": 59511
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GgGVyBJWkAAS_IQ.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 32,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1895514356374520011",
-      "url": "https://x.com/elonmusk/status/1895514356374520011",
-      "createdAt": "2025-02-28T16:40:14.000Z",
-      "text": "“All dressed up today” 😂 https://t.co/gEuLhxqvfu",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 20040,
-        "impression_count": 125303185,
-        "like_count": 381282,
-        "quote_count": 3042,
-        "reply_count": 26691,
-        "retweet_count": 29095
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 33,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2057464814637633609",
-      "url": "https://x.com/elonmusk/status/2057464814637633609",
-      "createdAt": "2026-05-21T14:13:32.000Z",
-      "text": "Why have they said nothing about the murder, aided by the police, of this innocent English boy? https://t.co/vAHTk8dHRn",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 4808,
-        "impression_count": 124237303,
-        "like_count": 280645,
-        "quote_count": 652,
-        "reply_count": 5971,
-        "retweet_count": 44889
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 34,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1884670471201055192",
-      "url": "https://x.com/elonmusk/status/1884670471201055192",
-      "createdAt": "2025-01-29T18:30:30.000Z",
-      "text": "https://t.co/GihPM8F9fW",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 37008,
-        "impression_count": 124077595,
-        "like_count": 1270831,
-        "quote_count": 9292,
-        "reply_count": 31482,
-        "retweet_count": 136854
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GiexzhPXEAATm9-.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 35,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1902824994809278711",
-      "url": "https://x.com/elonmusk/status/1902824994809278711",
-      "createdAt": "2025-03-20T20:50:06.000Z",
-      "text": "https://t.co/6clis9g02E",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 17637,
-        "impression_count": 123779578,
-        "like_count": 564029,
-        "quote_count": 7788,
-        "reply_count": 23156,
-        "retweet_count": 37685
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GmgxPfUXMAAtXEN.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 36,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1805804111037919520",
-      "url": "https://x.com/elonmusk/status/1805804111037919520",
-      "createdAt": "2024-06-26T03:23:44.000Z",
-      "text": "https://t.co/MnvArHwJRm",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 29515,
-        "impression_count": 123062237,
-        "like_count": 937885,
-        "quote_count": 8944,
-        "reply_count": 29802,
-        "retweet_count": 73196
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/1805739976895668224/img/qBYJC3SPUUtw_50r.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 37,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2042348111809691858",
-      "url": "https://x.com/elonmusk/status/2042348111809691858",
-      "createdAt": "2026-04-09T21:05:09.000Z",
-      "text": "Tesla driving itself around LA https://t.co/NyM36R6J7a",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 23664,
-        "impression_count": 123022384,
-        "like_count": 355310,
-        "quote_count": 2217,
-        "reply_count": 12073,
-        "retweet_count": 25832
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2041748114709868547/img/SyKYO9xogrsCeSqu.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 38,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1641678128736026624",
-      "url": "https://x.com/elonmusk/status/1641678128736026624",
-      "createdAt": "2023-03-31T05:45:41.000Z",
-      "text": "If you don’t like reality, just ignore it",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 5757,
-        "impression_count": 122897700,
-        "like_count": 509489,
-        "quote_count": 18952,
-        "reply_count": 27904,
-        "retweet_count": 75449
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 39,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1879956005922193458",
-      "url": "https://x.com/elonmusk/status/1879956005922193458",
-      "createdAt": "2025-01-16T18:16:54.000Z",
-      "text": "Wow, a lot has happened in 21 years! https://t.co/QNoOWuIfLP",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 14696,
-        "impression_count": 122179111,
-        "like_count": 548226,
-        "quote_count": 1500,
-        "reply_count": 15784,
-        "retweet_count": 27412
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 40,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1900743271283888555",
-      "url": "https://x.com/elonmusk/status/1900743271283888555",
-      "createdAt": "2025-03-15T02:58:04.000Z",
-      "text": "That’s a happy picture 🥰 https://t.co/wJ6CuR1umL",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 11592,
-        "impression_count": 121326301,
-        "like_count": 684353,
-        "quote_count": 2480,
-        "reply_count": 26368,
-        "retweet_count": 53527
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 41,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1806557484120740284",
-      "url": "https://x.com/elonmusk/status/1806557484120740284",
-      "createdAt": "2024-06-28T05:17:23.000Z",
-      "text": "30 years ago https://t.co/y8MDRQYY32",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 15603,
-        "impression_count": 119828599,
-        "like_count": 947558,
-        "quote_count": 20162,
-        "reply_count": 32993,
-        "retweet_count": 36154
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GRIudQZXsAAesX7.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 42,
       "handle": "elonmusk",
       "slug": "elon-musk",
       "kind": "person",
@@ -1121,1051 +37,7 @@
       "inLiveSiteSnapshot": true
     },
     {
-      "rank": 43,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1806186887498870838",
-      "url": "https://x.com/elonmusk/status/1806186887498870838",
-      "createdAt": "2024-06-27T04:44:45.000Z",
-      "text": "🤣🤣 https://t.co/RSQHPjFAPZ",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 14370,
-        "impression_count": 118903338,
-        "like_count": 476468,
-        "quote_count": 2241,
-        "reply_count": 10870,
-        "retweet_count": 36349
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 44,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1874614362612326761",
-      "url": "https://x.com/elonmusk/status/1874614362612326761",
-      "createdAt": "2025-01-02T00:31:07.000Z",
-      "text": "The evil knuckleheads picked the wrong vehicle for a terrorist attack. Cybertruck actually contained the explosion and directed the blast upwards. \n\nNot even the glass doors of the lobby were broken. https://t.co/9vj1JdcRZV",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 23897,
-        "impression_count": 118413106,
-        "like_count": 493514,
-        "quote_count": 4990,
-        "reply_count": 22123,
-        "retweet_count": 61704
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 45,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1895123700766167077",
-      "url": "https://x.com/elonmusk/status/1895123700766167077",
-      "createdAt": "2025-02-27T14:47:54.000Z",
-      "text": "Thunder Dome vibes \n https://t.co/gYVNl1ufPS",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 23756,
-        "impression_count": 117703780,
-        "like_count": 385953,
-        "quote_count": 2701,
-        "reply_count": 19632,
-        "retweet_count": 33553
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/1895107732039966720/img/ivKs3OA4vLh5Yg6r.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 46,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2027953916365672815",
-      "url": "https://x.com/elonmusk/status/2027953916365672815",
-      "createdAt": "2026-03-01T03:47:45.000Z",
-      "text": "Another one bites the dust",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 10617,
-        "impression_count": 117659584,
-        "like_count": 441003,
-        "quote_count": 3612,
-        "reply_count": 19989,
-        "retweet_count": 31703
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 47,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1922938397422698912",
-      "url": "https://x.com/elonmusk/status/1922938397422698912",
-      "createdAt": "2025-05-15T08:53:35.000Z",
-      "text": "Teslas have automatic overheat protection to cool the car, ensuring the safety of babies and pets https://t.co/cIddZxOYql",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 10882,
-        "impression_count": 116429092,
-        "like_count": 287018,
-        "quote_count": 1087,
-        "reply_count": 6985,
-        "retweet_count": 19776
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 48,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1973579201715511323",
-      "url": "https://x.com/elonmusk/status/1973579201715511323",
-      "createdAt": "2025-10-02T02:42:03.000Z",
-      "text": "Cancel Netflix https://t.co/C0cPhbnaB4",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 15016,
-        "impression_count": 115210129,
-        "like_count": 583463,
-        "quote_count": 3825,
-        "reply_count": 42009,
-        "retweet_count": 61336
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 49,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1880040599761596689",
-      "url": "https://x.com/elonmusk/status/1880040599761596689",
-      "createdAt": "2025-01-16T23:53:03.000Z",
-      "text": "Success is uncertain, but entertainment is guaranteed! ✨ \n https://t.co/nn3PiP8XwG",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 102395,
-        "impression_count": 114689807,
-        "like_count": 1214077,
-        "quote_count": 10105,
-        "reply_count": 33587,
-        "retweet_count": 116384
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/1880026934861602816/img/HBd24VxbElMNnI_Y.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 50,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1904394693062062354",
-      "url": "https://x.com/elonmusk/status/1904394693062062354",
-      "createdAt": "2025-03-25T04:47:31.000Z",
-      "text": "https://t.co/uNXwxEN0uk",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 13604,
-        "impression_count": 114549407,
-        "like_count": 343901,
-        "quote_count": 2610,
-        "reply_count": 18969,
-        "retweet_count": 30617
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/1797057633054228480/img/TUft2fozFagNko2n.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 51,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1883412365498003505",
-      "url": "https://x.com/elonmusk/status/1883412365498003505",
-      "createdAt": "2025-01-26T07:11:14.000Z",
-      "text": "New name for the water that separates England and France https://t.co/R6Lipj1Dra",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 13262,
-        "impression_count": 114222061,
-        "like_count": 406845,
-        "quote_count": 5890,
-        "reply_count": 39274,
-        "retweet_count": 29570
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GiM5kJVXUAA0VxA.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 52,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1887889037354008729",
-      "url": "https://x.com/elonmusk/status/1887889037354008729",
-      "createdAt": "2025-02-07T15:39:56.000Z",
-      "text": "I love @realDonaldTrump as much as a straight man can love another man",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 22403,
-        "impression_count": 114151915,
-        "like_count": 723154,
-        "quote_count": 25438,
-        "reply_count": 52565,
-        "retweet_count": 61008
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 53,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1901204835711455288",
-      "url": "https://x.com/elonmusk/status/1901204835711455288",
-      "createdAt": "2025-03-16T09:32:10.000Z",
-      "text": "Going back to this haircut https://t.co/t4AzVR104K",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 12312,
-        "impression_count": 114056377,
-        "like_count": 902713,
-        "quote_count": 6366,
-        "reply_count": 62535,
-        "retweet_count": 37281
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GmJvuBSX0AAd39Z.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 54,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1881517448056467775",
-      "url": "https://x.com/elonmusk/status/1881517448056467775",
-      "createdAt": "2025-01-21T01:41:31.000Z",
-      "text": "😂💯 https://t.co/yhnMtP10Pk",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 14468,
-        "impression_count": 114020412,
-        "like_count": 537629,
-        "quote_count": 1723,
-        "reply_count": 13438,
-        "retweet_count": 36749
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 55,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1840422534212108781",
-      "url": "https://x.com/elonmusk/status/1840422534212108781",
-      "createdAt": "2024-09-29T16:05:00.000Z",
-      "text": "Coffee in the morning is so great https://t.co/NOt7UrQghv",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 36090,
-        "impression_count": 113997607,
-        "like_count": 687748,
-        "quote_count": 7380,
-        "reply_count": 22668,
-        "retweet_count": 47563
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GYp-ijfXsAAlVWL.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 56,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1910235482010558635",
-      "url": "https://x.com/elonmusk/status/1910235482010558635",
-      "createdAt": "2025-04-10T07:36:44.000Z",
-      "text": "🎯 https://t.co/YnpG4hYCcH",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 11720,
-        "impression_count": 113829760,
-        "like_count": 553298,
-        "quote_count": 2045,
-        "reply_count": 12217,
-        "retweet_count": 55940
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 57,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1890136220656636409",
-      "url": "https://x.com/elonmusk/status/1890136220656636409",
-      "createdAt": "2025-02-13T20:29:26.000Z",
-      "text": "😂 https://t.co/ZL5iyQtkTG",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 17672,
-        "impression_count": 113814395,
-        "like_count": 556436,
-        "quote_count": 2281,
-        "reply_count": 15173,
-        "retweet_count": 49725
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 58,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1872080985451598039",
-      "url": "https://x.com/elonmusk/status/1872080985451598039",
-      "createdAt": "2024-12-26T00:44:23.000Z",
-      "text": "https://t.co/nad63csUhQ",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 22004,
-        "impression_count": 113809284,
-        "like_count": 1056636,
-        "quote_count": 6089,
-        "reply_count": 25269,
-        "retweet_count": 94844
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/Gfr3u8oWwAA43_T.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 59,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1909392731342094507",
-      "url": "https://x.com/elonmusk/status/1909392731342094507",
-      "createdAt": "2025-04-07T23:47:56.000Z",
-      "text": "Please make a miniature pet wooly mammoth https://t.co/UxoIWmzq6h",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 8676,
-        "impression_count": 113561103,
-        "like_count": 248471,
-        "quote_count": 1586,
-        "reply_count": 11537,
-        "retweet_count": 15248
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 60,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1876664245305438469",
-      "url": "https://x.com/elonmusk/status/1876664245305438469",
-      "createdAt": "2025-01-07T16:16:37.000Z",
-      "text": "If the people of Greenland want to be part of America, which I hope they do, they would be most welcome! 🇺🇸 🇬🇱 https://t.co/lgzbVDpYOG",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 9745,
-        "impression_count": 112566847,
-        "like_count": 331279,
-        "quote_count": 4365,
-        "reply_count": 25671,
-        "retweet_count": 31711
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 61,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2039978694425682321",
-      "url": "https://x.com/elonmusk/status/2039978694425682321",
-      "createdAt": "2026-04-03T08:09:56.000Z",
-      "text": "Next flight of Starship and first flight of V3 ship &amp; booster is 4 to 6 weeks away  https://t.co/tg4OQQ7pyI",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 15631,
-        "impression_count": 112356377,
-        "like_count": 432138,
-        "quote_count": 1700,
-        "reply_count": 13867,
-        "retweet_count": 31253
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/1977866490797031424/img/1jLcaj3Vqny7o_Bk.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 62,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2019212107020136611",
-      "url": "https://x.com/elonmusk/status/2019212107020136611",
-      "createdAt": "2026-02-05T00:50:56.000Z",
-      "text": "Whoever said “money can’t buy happiness” really knew what they were talking about 😔",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 42191,
-        "impression_count": 112276039,
-        "like_count": 584961,
-        "quote_count": 31881,
-        "reply_count": 123102,
-        "retweet_count": 57325
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 63,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1901383630678524205",
-      "url": "https://x.com/elonmusk/status/1901383630678524205",
-      "createdAt": "2025-03-16T21:22:38.000Z",
-      "text": "🎯🤣 https://t.co/IZBMK0sC0X",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 8081,
-        "impression_count": 111941128,
-        "like_count": 376190,
-        "quote_count": 1402,
-        "reply_count": 9264,
-        "retweet_count": 36739
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 64,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2052629745616163036",
-      "url": "https://x.com/elonmusk/status/2052629745616163036",
-      "createdAt": "2026-05-08T06:00:42.000Z",
-      "text": "Hitler was a socialist, therefore all socialists are Hitler",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 21708,
-        "impression_count": 111508202,
-        "like_count": 629207,
-        "quote_count": 12432,
-        "reply_count": 40025,
-        "retweet_count": 69748
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 65,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1892616876611486179",
-      "url": "https://x.com/elonmusk/status/1892616876611486179",
-      "createdAt": "2025-02-20T16:46:41.000Z",
-      "text": "https://t.co/RpCTIUJAgW",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 32936,
-        "impression_count": 111428265,
-        "like_count": 669301,
-        "quote_count": 5653,
-        "reply_count": 17250,
-        "retweet_count": 41833
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GkPtBREXoAA16Yj.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 66,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1958424155164176731",
-      "url": "https://x.com/elonmusk/status/1958424155164176731",
-      "createdAt": "2025-08-21T07:01:19.000Z",
-      "text": "Yes https://t.co/vyM3XqQ66Y",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 22119,
-        "impression_count": 111341726,
-        "like_count": 566941,
-        "quote_count": 1731,
-        "reply_count": 10036,
-        "retweet_count": 36405
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 67,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1877053020405412042",
-      "url": "https://x.com/elonmusk/status/1877053020405412042",
-      "createdAt": "2025-01-08T18:01:28.000Z",
-      "text": "A friend in LA just took this video https://t.co/WJBWCHmCUs",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 32829,
-        "impression_count": 110497228,
-        "like_count": 502702,
-        "quote_count": 9014,
-        "reply_count": 51392,
-        "retweet_count": 74503
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/1877052938306433024/img/c7Vwr4Wy23b8OCXv.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 68,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1931111047408369863",
-      "url": "https://x.com/elonmusk/status/1931111047408369863",
-      "createdAt": "2025-06-06T22:08:46.000Z",
-      "text": "The people have spoken. A new political party is needed in America to represent the 80% in the middle!\n\nAnd exactly 80% of people agree 😂\n\nThis is fate. https://t.co/JkeOlG7Kl4",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 5284,
-        "impression_count": 110384015,
-        "like_count": 180164,
-        "quote_count": 4130,
-        "reply_count": 36755,
-        "retweet_count": 15274
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 69,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1838241402867654765",
-      "url": "https://x.com/elonmusk/status/1838241402867654765",
-      "createdAt": "2024-09-23T15:37:57.000Z",
-      "text": "Pretty sure I saw this scene in The Joker https://t.co/rJbGwsa1pU",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 18837,
-        "impression_count": 109625177,
-        "like_count": 460169,
-        "quote_count": 2262,
-        "reply_count": 13554,
-        "retweet_count": 58388
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 70,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2036954117508309087",
-      "url": "https://x.com/elonmusk/status/2036954117508309087",
-      "createdAt": "2026-03-25T23:51:21.000Z",
-      "text": "🚀 https://t.co/GUJsXDxgTV",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 2091,
-        "impression_count": 109547063,
-        "like_count": 69022,
-        "quote_count": 202,
-        "reply_count": 2615,
-        "retweet_count": 3922
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 71,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1880975630646612254",
-      "url": "https://x.com/elonmusk/status/1880975630646612254",
-      "createdAt": "2025-01-19T13:48:31.000Z",
-      "text": "I have been against a TikTok ban for a long time, because it goes against freedom of speech. \n\nThat said, the current situation where TikTok is allowed to operate in America, but 𝕏 is not allowed to operate in China is unbalanced. \n\nSomething needs to change. https://t.co/YVu2hkZEVZ",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 12067,
-        "impression_count": 109475421,
-        "like_count": 434935,
-        "quote_count": 5790,
-        "reply_count": 38654,
-        "retweet_count": 50752
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 72,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1880536003494162775",
-      "url": "https://x.com/elonmusk/status/1880536003494162775",
-      "createdAt": "2025-01-18T08:41:36.000Z",
-      "text": "This is real https://t.co/G3Z09Os1AF",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 10962,
-        "impression_count": 109143189,
-        "like_count": 407904,
-        "quote_count": 1877,
-        "reply_count": 17189,
-        "retweet_count": 33104
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 73,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1838339043337146481",
-      "url": "https://x.com/elonmusk/status/1838339043337146481",
-      "createdAt": "2024-09-23T22:05:57.000Z",
-      "text": "Your Tesla can now drive itself through complex parking lots to find you https://t.co/ATqMCnntcQ",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 13383,
-        "impression_count": 109130703,
-        "like_count": 267801,
-        "quote_count": 2812,
-        "reply_count": 11801,
-        "retweet_count": 23660
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 74,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1915035030126248313",
-      "url": "https://x.com/elonmusk/status/1915035030126248313",
-      "createdAt": "2025-04-23T13:28:25.000Z",
-      "text": "Only 66 years from first flight to landing on the Moon in 1969. \n\nHere we are, 76 years later cannot yet return to the Moon. We should have been on Mars by now. https://t.co/Oo3DhxLrAl",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 14920,
-        "impression_count": 109053407,
-        "like_count": 327688,
-        "quote_count": 4101,
-        "reply_count": 37315,
-        "retweet_count": 34445
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 75,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1893354895308190093",
-      "url": "https://x.com/elonmusk/status/1893354895308190093",
-      "createdAt": "2025-02-22T17:39:18.000Z",
-      "text": "美しい魂 https://t.co/5K7XpMqAxA",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 32748,
-        "impression_count": 108754842,
-        "like_count": 828608,
-        "quote_count": 5575,
-        "reply_count": 18446,
-        "retweet_count": 52071
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GkaMPbhWAAAjGmu.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 76,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1839132221346652202",
-      "url": "https://x.com/elonmusk/status/1839132221346652202",
-      "createdAt": "2024-09-26T02:37:45.000Z",
-      "text": "How time flies! https://t.co/xgl7Zr05tR",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 18338,
-        "impression_count": 108169156,
-        "like_count": 706770,
-        "quote_count": 4324,
-        "reply_count": 20379,
-        "retweet_count": 69376
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GYXpAeVXQAERW5H.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 77,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1874342693310259604",
-      "url": "https://x.com/elonmusk/status/1874342693310259604",
-      "createdAt": "2025-01-01T06:31:36.000Z",
-      "text": "I have a good feeling about 2025 https://t.co/LLgTEkpNdP",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 11130,
-        "impression_count": 106485363,
-        "like_count": 1052346,
-        "quote_count": 4338,
-        "reply_count": 39319,
-        "retweet_count": 49011
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GgMAvwgWUAAVID9.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 78,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1936512512465453332",
-      "url": "https://x.com/elonmusk/status/1936512512465453332",
-      "createdAt": "2025-06-21T19:52:16.000Z",
-      "text": "Cybertruck crushes Lambo https://t.co/gEJGBPF81g",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 13556,
-        "impression_count": 105651169,
-        "like_count": 326329,
-        "quote_count": 1290,
-        "reply_count": 13257,
-        "retweet_count": 22592
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 79,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2039368064463241399",
-      "url": "https://x.com/elonmusk/status/2039368064463241399",
-      "createdAt": "2026-04-01T15:43:30.000Z",
-      "text": "Such great content from Japan! 🇯🇵 https://t.co/3QBMcjls17",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 4344,
-        "impression_count": 105642528,
-        "like_count": 167788,
-        "quote_count": 665,
-        "reply_count": 4286,
-        "retweet_count": 11332
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 80,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2046846861105897857",
-      "url": "https://x.com/elonmusk/status/2046846861105897857",
-      "createdAt": "2026-04-22T07:01:34.000Z",
-      "text": "As I was saying … https://t.co/iKaIVT9kxT",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 2976,
-        "impression_count": 104995273,
-        "like_count": 181634,
-        "quote_count": 376,
-        "reply_count": 3101,
-        "retweet_count": 23417
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 81,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1904060455158428146",
-      "url": "https://x.com/elonmusk/status/1904060455158428146",
-      "createdAt": "2025-03-24T06:39:22.000Z",
-      "text": "https://t.co/FrY2PeWUsU",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 33080,
-        "impression_count": 104732782,
-        "like_count": 621701,
-        "quote_count": 4034,
-        "reply_count": 25222,
-        "retweet_count": 48616
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1903936192216768512/pu/img/Iap9zq_UGexqiSkM.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 82,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1898596842335588384",
-      "url": "https://x.com/elonmusk/status/1898596842335588384",
-      "createdAt": "2025-03-09T04:48:56.000Z",
-      "text": "Good idea https://t.co/5Vvr7XEe0b",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 56863,
-        "impression_count": 104399539,
-        "like_count": 401344,
-        "quote_count": 558,
-        "reply_count": 4621,
-        "retweet_count": 22401
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 83,
+      "rank": 2,
       "handle": "elonmusk",
       "slug": "elon-musk",
       "kind": "person",
@@ -2189,659 +61,55 @@
       "inLiveSiteSnapshot": true
     },
     {
-      "rank": 84,
+      "rank": 3,
       "handle": "elonmusk",
       "slug": "elon-musk",
       "kind": "person",
       "name": "Elon Musk",
       "nameZh": "马斯克",
-      "id": "1803813308715106808",
-      "url": "https://x.com/elonmusk/status/1803813308715106808",
-      "createdAt": "2024-06-20T15:33:00.000Z",
-      "text": "We are nothing without our fans https://t.co/t1IAWKyyW8",
+      "id": "1903556327290626165",
+      "url": "https://x.com/elonmusk/status/1903556327290626165",
+      "createdAt": "2025-03-22T21:16:09.000Z",
+      "text": "Very few people know that there is a major political party in South Africa that is actively promoting white genocide. \n\nThe video below was just yesterday. A whole arena chanting about killing white people. \n\nA month ago, the South African government passed a law legalizing taking property from white people at will with no payment. \n\nWhere is the outrage? Why is there no coverage by the legacy media?\n\nStarlink can’t get a license to operate in South Africa simply because I’m not black. How is that right?",
       "isReply": false,
       "isQuote": true,
       "publicMetrics": {
-        "bookmark_count": 5540,
-        "impression_count": 104302614,
-        "like_count": 352887,
-        "quote_count": 1483,
-        "reply_count": 8691,
-        "retweet_count": 18898
+        "bookmark_count": 11289,
+        "impression_count": 62993500,
+        "like_count": 233321,
+        "quote_count": 3663,
+        "reply_count": 23261,
+        "retweet_count": 58938
       },
       "media": [],
       "inLiveSiteSnapshot": true
     },
     {
-      "rank": 85,
+      "rank": 4,
       "handle": "elonmusk",
       "slug": "elon-musk",
       "kind": "person",
       "name": "Elon Musk",
       "nameZh": "马斯克",
-      "id": "1885403170479702314",
-      "url": "https://x.com/elonmusk/status/1885403170479702314",
-      "createdAt": "2025-01-31T19:01:59.000Z",
-      "text": "😮 https://t.co/9dMxvdIa6Z",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 15003,
-        "impression_count": 104159936,
-        "like_count": 285213,
-        "quote_count": 1293,
-        "reply_count": 9418,
-        "retweet_count": 29016
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 86,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2033056916348481772",
-      "url": "https://x.com/elonmusk/status/2033056916348481772",
-      "createdAt": "2026-03-15T05:45:15.000Z",
-      "text": "Yeah https://t.co/NWe6vcVUqd",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 4004,
-        "impression_count": 104021951,
-        "like_count": 76490,
-        "quote_count": 316,
-        "reply_count": 3391,
-        "retweet_count": 4495
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 87,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1898772719627374699",
-      "url": "https://x.com/elonmusk/status/1898772719627374699",
-      "createdAt": "2025-03-09T16:27:48.000Z",
-      "text": "Yes https://t.co/yvxF16HZva",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 6665,
-        "impression_count": 103902922,
-        "like_count": 499163,
-        "quote_count": 2729,
-        "reply_count": 27215,
-        "retweet_count": 43842
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 88,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1889514824410776037",
-      "url": "https://x.com/elonmusk/status/1889514824410776037",
-      "createdAt": "2025-02-12T03:20:14.000Z",
-      "text": "https://t.co/hErEkthzLa",
+      "id": "2018068911875346740",
+      "url": "https://x.com/elonmusk/status/2018068911875346740",
+      "createdAt": "2026-02-01T21:08:17.000Z",
+      "text": "Nobody has fought harder for full release of the Epstein files and prosecutions of those who abused children more than I did, knowing full well that the legacy media, far-left propagandists and those who are actually guilty would:\n\n1. Admit nothing\n2. Deny everything \n3. Make counter-accusations against me\n\nI knew that I would be smeared relentlessly, despite never having attended his parties or been on his “Lolita Express” plane or set foot on his creepy island or done anything wrong at all. \n\nNonetheless, the extreme pain of being accused of being the opposite of who I am was worth it. \n\nThe strong must protect those cannot protect themselves, especially vulnerable children. I will gladly accept any amount of future pain to do more to protect kids and give them a chance to grow up and have happy lives.",
       "isReply": false,
       "isQuote": false,
       "publicMetrics": {
-        "bookmark_count": 12465,
-        "impression_count": 103685776,
-        "like_count": 765068,
-        "quote_count": 3578,
-        "reply_count": 17986,
-        "retweet_count": 34423
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/Gjjntu4WIAA-XdV.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 89,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1889465497197871424",
-      "url": "https://x.com/elonmusk/status/1889465497197871424",
-      "createdAt": "2025-02-12T00:04:13.000Z",
-      "text": "🥰 https://t.co/ZvzwEylupm",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 14060,
-        "impression_count": 103447207,
-        "like_count": 557607,
-        "quote_count": 1931,
-        "reply_count": 15176,
-        "retweet_count": 46475
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 90,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2028113604948463667",
-      "url": "https://x.com/elonmusk/status/2028113604948463667",
-      "createdAt": "2026-03-01T14:22:18.000Z",
-      "text": "Yes, and destroying democracy https://t.co/geoQj0DpLW",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 2446,
-        "impression_count": 103102188,
-        "like_count": 124583,
-        "quote_count": 405,
-        "reply_count": 4509,
-        "retweet_count": 12615
+        "bookmark_count": 19365,
+        "impression_count": 62363022,
+        "like_count": 391749,
+        "quote_count": 4824,
+        "reply_count": 30719,
+        "retweet_count": 54163
       },
       "media": [],
       "inLiveSiteSnapshot": true
     },
     {
-      "rank": 91,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1877048844996735214",
-      "url": "https://x.com/elonmusk/status/1877048844996735214",
-      "createdAt": "2025-01-08T17:44:53.000Z",
-      "text": "https://t.co/yLWCJxpoax",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 40726,
-        "impression_count": 103019805,
-        "like_count": 609256,
-        "quote_count": 7459,
-        "reply_count": 34549,
-        "retweet_count": 84410
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/1877029054462722049/img/W6F3j4rji32ULDFm.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 92,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2046976021467931076",
-      "url": "https://x.com/elonmusk/status/2046976021467931076",
-      "createdAt": "2026-04-22T15:34:49.000Z",
-      "text": "Many https://t.co/t4FoPFwAqH",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 1425,
-        "impression_count": 103015358,
-        "like_count": 69666,
-        "quote_count": 179,
-        "reply_count": 2601,
-        "retweet_count": 8325
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 93,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2043420056311455960",
-      "url": "https://x.com/elonmusk/status/2043420056311455960",
-      "createdAt": "2026-04-12T20:04:40.000Z",
-      "text": "Engineering is real magic https://t.co/aSALzL2oqJ",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 23336,
-        "impression_count": 102731858,
-        "like_count": 497580,
-        "quote_count": 1891,
-        "reply_count": 11899,
-        "retweet_count": 38159
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2043038093792677888/img/LdRQ660bCENvG3j1.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 94,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2022819445538709734",
-      "url": "https://x.com/elonmusk/status/2022819445538709734",
-      "createdAt": "2026-02-14T23:45:12.000Z",
-      "text": "Dragon is docked with @Space_Station \n https://t.co/nrX1aDJsBz",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 23250,
-        "impression_count": 102606477,
-        "like_count": 623226,
-        "quote_count": 2017,
-        "reply_count": 14988,
-        "retweet_count": 36864
-      },
-      "media": [
-        {
-          "type": "video",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2022761513711284224/img/6ugdZHL6_R8M2ywl.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 95,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1893340139323031658",
-      "url": "https://x.com/elonmusk/status/1893340139323031658",
-      "createdAt": "2025-02-22T16:40:40.000Z",
-      "text": "Time to go to Mars\n https://t.co/qwuqbvqBOL",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 29666,
-        "impression_count": 102560531,
-        "like_count": 596323,
-        "quote_count": 6912,
-        "reply_count": 53389,
-        "retweet_count": 44569
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 96,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1944707324998000751",
-      "url": "https://x.com/elonmusk/status/1944707324998000751",
-      "createdAt": "2025-07-14T10:35:31.000Z",
-      "text": "https://t.co/kL8FNrgjs7",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 22192,
-        "impression_count": 102475215,
-        "like_count": 414471,
-        "quote_count": 9338,
-        "reply_count": 22848,
-        "retweet_count": 22602
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/Gvz9AQ-WoAArGwQ.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 97,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1895523926849314937",
-      "url": "https://x.com/elonmusk/status/1895523926849314937",
-      "createdAt": "2025-02-28T17:18:15.000Z",
-      "text": "🔥😂 https://t.co/hpVS1GpHJF",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 11709,
-        "impression_count": 102367980,
-        "like_count": 206907,
-        "quote_count": 1177,
-        "reply_count": 11109,
-        "retweet_count": 18481
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 98,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1801977467218853932",
-      "url": "https://x.com/elonmusk/status/1801977467218853932",
-      "createdAt": "2024-06-15T13:58:01.000Z",
-      "text": "We should eliminate electronic voting machines. The risk of being hacked by humans or AI, while small, is still too high. https://t.co/PHzJsoXpLh",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 7675,
-        "impression_count": 102167145,
-        "like_count": 360441,
-        "quote_count": 10243,
-        "reply_count": 30578,
-        "retweet_count": 74327
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 99,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1883694908298625359",
-      "url": "https://x.com/elonmusk/status/1883694908298625359",
-      "createdAt": "2025-01-27T01:53:58.000Z",
-      "text": "This is awesome https://t.co/WeWUeF17Gm",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 7091,
-        "impression_count": 102054660,
-        "like_count": 378027,
-        "quote_count": 1859,
-        "reply_count": 17569,
-        "retweet_count": 40426
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 100,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1881525808822702385",
-      "url": "https://x.com/elonmusk/status/1881525808822702385",
-      "createdAt": "2025-01-21T02:14:44.000Z",
-      "text": "Restoring American sovereignty over health! https://t.co/6XRbuJk6ks",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 12683,
-        "impression_count": 101674218,
-        "like_count": 493578,
-        "quote_count": 3095,
-        "reply_count": 13379,
-        "retweet_count": 53632
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 101,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1882589745219534902",
-      "url": "https://x.com/elonmusk/status/1882589745219534902",
-      "createdAt": "2025-01-24T00:42:26.000Z",
-      "text": "Seriously https://t.co/ea2ZRrt9BH",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 32835,
-        "impression_count": 101458244,
-        "like_count": 664114,
-        "quote_count": 4786,
-        "reply_count": 32409,
-        "retweet_count": 96148
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 102,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1895591926667358635",
-      "url": "https://x.com/elonmusk/status/1895591926667358635",
-      "createdAt": "2025-02-28T21:48:28.000Z",
-      "text": "Time to find out what really happened to the hundreds of billions of dollars sent to Ukraine …",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 12122,
-        "impression_count": 101408912,
-        "like_count": 658150,
-        "quote_count": 7671,
-        "reply_count": 49989,
-        "retweet_count": 83073
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 103,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2035823114479931739",
-      "url": "https://x.com/elonmusk/status/2035823114479931739",
-      "createdAt": "2026-03-22T20:57:08.000Z",
-      "text": "Unless we have photo ID, elections are obviously subject to massive unprovable fraud https://t.co/v9h4DO9XGK",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 3673,
-        "impression_count": 100914813,
-        "like_count": 246834,
-        "quote_count": 1066,
-        "reply_count": 9458,
-        "retweet_count": 26596
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 104,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1880530086241399093",
-      "url": "https://x.com/elonmusk/status/1880530086241399093",
-      "createdAt": "2025-01-18T08:18:05.000Z",
-      "text": "Wow! https://t.co/uD0UPYQypp",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 9630,
-        "impression_count": 100885214,
-        "like_count": 739145,
-        "quote_count": 2695,
-        "reply_count": 15100,
-        "retweet_count": 69681
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 105,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1889703032239132716",
-      "url": "https://x.com/elonmusk/status/1889703032239132716",
-      "createdAt": "2025-02-12T15:48:06.000Z",
-      "text": "https://t.co/UW7kwTNrh1",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 10456,
-        "impression_count": 100639324,
-        "like_count": 637398,
-        "quote_count": 3270,
-        "reply_count": 21038,
-        "retweet_count": 32517
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/GjmS44EXEAAx-jo.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 106,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "1898594184115736757",
-      "url": "https://x.com/elonmusk/status/1898594184115736757",
-      "createdAt": "2025-03-09T04:38:22.000Z",
-      "text": "How many people are being killed? https://t.co/vdpCUL6aTE",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 6560,
-        "impression_count": 100464333,
-        "like_count": 244637,
-        "quote_count": 1783,
-        "reply_count": 28995,
-        "retweet_count": 39471
-      },
-      "media": [],
-      "inLiveSiteSnapshot": false
-    },
-    {
-      "rank": 107,
-      "handle": "elonmusk",
-      "slug": "elon-musk",
-      "kind": "person",
-      "name": "Elon Musk",
-      "nameZh": "马斯克",
-      "id": "2048543344746250466",
-      "url": "https://x.com/elonmusk/status/2048543344746250466",
-      "createdAt": "2026-04-26T23:22:48.000Z",
-      "text": "Remember this https://t.co/RyNYPUrAAW",
-      "isReply": false,
-      "isQuote": true,
-      "publicMetrics": {
-        "bookmark_count": 6619,
-        "impression_count": 100246291,
-        "like_count": 257705,
-        "quote_count": 844,
-        "reply_count": 6542,
-        "retweet_count": 34632
-      },
-      "media": [],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 108,
-      "handle": "JensenHuang",
-      "slug": "jensen-huang",
-      "kind": "person",
-      "name": "Jensen Huang",
-      "nameZh": "黄仁勋",
-      "id": "2080643682408321103",
-      "url": "https://x.com/JensenHuang/status/2080643682408321103",
-      "createdAt": "2026-07-24T13:18:05.000Z",
-      "text": "For my first post, I’m sharing a letter @NVIDIA signed on why open models matter.\n\nAI will transform every industry, power every company, and be built by every country.\n\nOpen models strengthen safety and cybersecurity, accelerate innovation and diffusion, and enable sovereignty.\n\nThe world needs both frontier closed models and frontier open models.\n\nhttps://t.co/AUKzoQ5Ikb",
-      "isReply": false,
-      "isQuote": false,
-      "publicMetrics": {
-        "bookmark_count": 45349,
-        "impression_count": 69509075,
-        "like_count": 193656,
-        "quote_count": 12102,
-        "reply_count": 16547,
-        "retweet_count": 34412
-      },
-      "media": [
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/HN_qDVsa4AAI6XJ.jpg",
-          "alt": null
-        },
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/HN_qDV1a8AARQwg.jpg",
-          "alt": null
-        },
-        {
-          "type": "photo",
-          "previewUrl": "https://pbs.twimg.com/media/HN_qDV1awAAPTlH.jpg",
-          "alt": null
-        }
-      ],
-      "inLiveSiteSnapshot": true
-    },
-    {
-      "rank": 109,
+      "rank": 5,
       "handle": "JensenHuang",
       "slug": "jensen-huang",
       "kind": "person",
@@ -2860,6 +128,521 @@
         "quote_count": 24853,
         "reply_count": 65231,
         "retweet_count": 122526
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 6,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "1905731750275510312",
+      "url": "https://x.com/elonmusk/status/1905731750275510312",
+      "createdAt": "2025-03-28T21:20:30.000Z",
+      "text": "@xAI has acquired @X in an all-stock transaction. The combination values xAI at $80 billion and X at $33 billion ($45B less $12B debt). \n\nSince its founding two years ago, xAI has rapidly become one of the leading AI labs in the world, building models and data centers at unprecedented speed and scale.\n\nX is the digital town square where more than 600M active users go to find the real-time source of ground truth and, in the last two years, has been transformed into one of the most efficient companies in the world, positioning it to deliver scalable future growth.\n\nxAI and X’s futures are intertwined. Today, we officially take the step to combine the data, models, compute, distribution and talent. This combination will unlock immense potential by blending xAI’s advanced AI capability and expertise with X’s massive reach. The combined company will deliver smarter, more meaningful experiences to billions of people while staying true to our core mission of seeking truth and advancing knowledge. This will allow us to build a platform that doesn’t just reflect the world but actively accelerates human progress.\n\nI would like to recognize the hardcore dedication of everyone at xAI and X that has brought us to this point. This is just the beginning.\n\nThank you for your continued partnership and support.",
+      "isReply": true,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 14236,
+        "impression_count": 60127301,
+        "like_count": 222502,
+        "quote_count": 6043,
+        "reply_count": 15361,
+        "retweet_count": 28719
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 7,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "2031751255060885911",
+      "url": "https://x.com/elonmusk/status/2031751255060885911",
+      "createdAt": "2026-03-11T15:17:01.000Z",
+      "text": "Macrohard or Digital Optimus is a joint xAI-Tesla project, coming as part of Tesla’s investment agreement with xAI. \n\nGrok is the master conductor/navigator with deep understanding of the world to direct digital Optimus, which is processing and actioning the past 5 secs of real-time computer screen video and keyboard/mouse actions. Grok is like a much more advanced and sophisticated version of turn-by-turn navigation software. \n\nYou can think of it as Digital Optimus AI being System 1 (instinctive part of the mind) and Grok being System 2. (thinking part of the mind). \n\nThis will run very competitively on the super low cost Tesla AI4 ($650) paired with relatively frugal use of the much more expensive xAI Nvidia hardware. And it will be the only real-time smart AI system. This is a big deal. \n\nIn principle, it is capable of emulating the function of entire companies. That is why the program is called MACROHARD, a funny reference to Microsoft. \n\nNo other company can yet do this.",
+      "isReply": false,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 9494,
+        "impression_count": 47900936,
+        "like_count": 75106,
+        "quote_count": 1615,
+        "reply_count": 7993,
+        "retweet_count": 9416
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 8,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "2020640004628742577",
+      "url": "https://x.com/elonmusk/status/2020640004628742577",
+      "createdAt": "2026-02-08T23:24:53.000Z",
+      "text": "For those unaware, SpaceX has already shifted focus to building a self-growing city on the Moon, as we can potentially achieve that in less than 10 years, whereas Mars would take 20+ years. \n\nThe mission of SpaceX remains the same: extend consciousness and life as we know it to the stars. \n\nIt is only possible to travel to Mars when the planets align every 26 months (six month trip time), whereas we can launch to the Moon every 10 days (2 day trip time). This means we can iterate much faster to complete a Moon city than a Mars city.\n\nThat said, SpaceX will also strive to build a Mars city and begin doing so in about 5 to 7 years, but the overriding priority is securing the future of civilization and the Moon is faster.",
+      "isReply": false,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 19395,
+        "impression_count": 46797664,
+        "like_count": 250573,
+        "quote_count": 6070,
+        "reply_count": 25138,
+        "retweet_count": 23788
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 9,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "1992499020590108745",
+      "url": "https://x.com/elonmusk/status/1992499020590108745",
+      "createdAt": "2025-11-23T07:42:40.000Z",
+      "text": "Most people don’t know that Tesla has had an advanced AI chip and board engineering team for many years.\n\nThat team has already designed and deployed several million AI chips in our cars and data centers. These chips are what enable Tesla to be the leader in real-world AI.\n\nThe current version in cars is AI4, we are close to taping out AI5 and are starting work on AI6. Our goal is to bring a new AI chip design to volume production every 12 months. We expect to build chips at higher volumes ultimately than all other AI chips combined. Read that sentence again, as I’m not kidding.\n\nThese chips will profoundly change the world in positive ways, saving millions of lives due to safer driving and providing advanced medical care to all people via Optimus. \n\nSend an email with three bullet points describing evidence of your exceptional ability to AI_Chips@Tesla.com. \n\nWe are particularly interested in applying cutting edge AI to chip design. \n\nThanks,\nElon",
+      "isReply": false,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 9206,
+        "impression_count": 40607169,
+        "like_count": 118852,
+        "quote_count": 1920,
+        "reply_count": 15290,
+        "retweet_count": 13262
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 10,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "2116039632743702637",
+      "url": "https://x.com/elonmusk/status/2116039632743702637",
+      "createdAt": "2026-10-30T05:28:57.000Z",
+      "text": "My biggest concern is that if there is a clean sweep by Democrats of the House, Senate and Presidency in 2028, they will:\n\n1. Make DC and Puerto Rico states to gain a strong majority in the Senate. \n\n2. Open the borders and legalize everyone living in America illegally to cement a permanent majority.\n\n3. Increase the size of the Supreme Court to gain an immediate majority. \n\nThis would result in America becoming a permanent one-party state and the end of democracy in any meaningful sense of the word.\n\nAll that is needed to ensure this doesn’t happen is 51 Republican senators in 2029. That is why you should vote for Republican senators this election. Other reasons are irrelevant compared to this one.",
+      "isReply": false,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 21799,
+        "impression_count": 40405498,
+        "like_count": 372619,
+        "quote_count": 7175,
+        "reply_count": 43221,
+        "retweet_count": 70690
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 11,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "1888285166411321456",
+      "url": "https://x.com/elonmusk/status/1888285166411321456",
+      "createdAt": "2025-02-08T17:54:00.000Z",
+      "text": "The Democratic Party still doesn’t realize how many Americans they have alienated with their shady, ironically UNDEMOCRATIC tactics. \n\nAgainst the wishes of their electorate, they stopped Bernie from being the candidate several years ago, then trashed RFK very unfairly and then switched Kamala for Biden without even holding a primary!\n\nNow they are relentlessly trashing @DOGE, which is just trying to stop fraud, waste and abuse of your taxpayer dollars and report back to the public with maximum transparency! It’s messed up.",
+      "isReply": false,
+      "isQuote": true,
+      "publicMetrics": {
+        "bookmark_count": 4441,
+        "impression_count": 34976792,
+        "like_count": 140814,
+        "quote_count": 1118,
+        "reply_count": 9694,
+        "retweet_count": 26364
+      },
+      "media": [],
+      "inLiveSiteSnapshot": false
+    },
+    {
+      "rank": 12,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "2004956450599170300",
+      "url": "https://x.com/elonmusk/status/2004956450599170300",
+      "createdAt": "2025-12-27T16:44:02.000Z",
+      "text": "The radical left has been using fraudulent government programs for a long time to import and retain vast numbers of illegal (and legal, in some cases) immigrants to win elections and turn America into a single-party state, destroying any real democracy. \n\nThe more you look at it, the more you will be horrified at what your tax money is doing and the fact that, if this is not reversed, your vote will mean nothing. \n\nThe most obvious case example is the Somali voting bloc in Minnesota, a state that historically had zero Somalis, electing Ilhan Omar to the US Congress.\n\nThe same is happening in Europe, UK, Canada, Australia and New Zealand.",
+      "isReply": false,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 8383,
+        "impression_count": 33460943,
+        "like_count": 199280,
+        "quote_count": 2720,
+        "reply_count": 16201,
+        "retweet_count": 43928
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 13,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "1983444317139333565",
+      "url": "https://x.com/elonmusk/status/1983444317139333565",
+      "createdAt": "2025-10-29T08:02:30.000Z",
+      "text": "When Tolkien wrote about the hobbits, he was referring to the gentlefolk of the English shires, who don’t realize the horrors that take place far away.\n\nThey were able to live their lives in peace and tranquility, but only because they were protected by the hard men of Gondor.\n\nWhat happened to the nice man who was brutally murdered while walking his dog will happen to all of England if the tide of illegal immigration is not turned. \n\nIt is time for the English to ally with the hard men, like Tommy Robinson, and fight for their survival or they shall surely all die.",
+      "isReply": false,
+      "isQuote": true,
+      "publicMetrics": {
+        "bookmark_count": 8143,
+        "impression_count": 24817811,
+        "like_count": 143440,
+        "quote_count": 1853,
+        "reply_count": 9982,
+        "retweet_count": 26133
+      },
+      "media": [],
+      "inLiveSiteSnapshot": false
+    },
+    {
+      "rank": 14,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "2010804262419456311",
+      "url": "https://x.com/elonmusk/status/2010804262419456311",
+      "createdAt": "2026-01-12T20:01:09.000Z",
+      "text": "California state government spending on waste & fraud will keep increasing until the GOLDEN STATE has COOKED all the GOLDEN GEESE. Mark my words. \n\nThis has always been inevitable and is not due to Newsom or any individual. The Democratic Party is utterly controlled by the unions and the trial lawyers and California is a one-party state.\n\nAny politician nominally “in charge” of California has two choices: \n\n1. Stop sending crazy money to the public sector unions and law firms.\n\n2. Sacrifice the most productive citizens to pay the graft. \n\nThey will always pick the second choice, because they will lose their primary if they pick the first. \n\nOnly bankruptcy will force a righting of the state, but, between now and then, they will feast on the golden geese who were laying the golden eggs.",
+      "isReply": false,
+      "isQuote": true,
+      "publicMetrics": {
+        "bookmark_count": 3409,
+        "impression_count": 19191908,
+        "like_count": 58998,
+        "quote_count": 425,
+        "reply_count": 4123,
+        "retweet_count": 11319
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 15,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "2006014310607167607",
+      "url": "https://x.com/elonmusk/status/2006014310607167607",
+      "createdAt": "2025-12-30T14:47:36.000Z",
+      "text": "Correct. \n\nMy Tesla and SpaceX shares, which are almost all my “wealth”, only go up in value as a function of how much useful product those companies produce and service. \n\nThis means my “wealth” can only increase due to producing more products and services for the public. Moreover, anyone else who is a shareholder in Tesla and SpaceX, which incudes employees, participates in the upside of stock appreciation. \n\nThat is because I am a maker, not a taker like the Bernie Sanders type politicians of the world. They take and they’re on the take, because they cannot or will not make.",
+      "isReply": false,
+      "isQuote": true,
+      "publicMetrics": {
+        "bookmark_count": 7746,
+        "impression_count": 17555281,
+        "like_count": 111931,
+        "quote_count": 1174,
+        "reply_count": 5575,
+        "retweet_count": 11394
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 16,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "1839193508713738265",
+      "url": "https://x.com/elonmusk/status/1839193508713738265",
+      "createdAt": "2024-09-26T06:41:17.000Z",
+      "text": "America is being smothered by ever larger mountains of irrational regulations from ever more new agencies that serve no purpose apart from the aggrandizement of bureaucrats. \n\nHumanity, and life as we know it, are doomed to extinction without significant regulatory reform. We need to become a multiplanet civilization and a spacefaring species!\n\nThis is my absolute showstopper for why Kamala and the giant government machine that is her legion of puppetmasters cannot win. \n\nTrump or doom. This is the fork in the road of destiny.",
+      "isReply": false,
+      "isQuote": true,
+      "publicMetrics": {
+        "bookmark_count": 3638,
+        "impression_count": 13426721,
+        "like_count": 136765,
+        "quote_count": 1861,
+        "reply_count": 10069,
+        "retweet_count": 31906
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 17,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "1986833400171577503",
+      "url": "https://x.com/elonmusk/status/1986833400171577503",
+      "createdAt": "2025-11-07T16:29:30.000Z",
+      "text": "You are a taker, not a maker. All you’ve done your whole life is take from the makers of the world. \n\nThe zero-sum mindset you have is at the root of so much evil. Once you realize that civilization is not zero-sum and that it is about making far more than one consumes, then it becomes obvious that the path to prosperity for all is just let the makers make.\n\nRegarding Tesla, the reality is that I have been given nothing. \n\nHowever, if I lead Tesla to become the most valuable company in the world by far and it stays that way for 5 years, shareholders voted to award me 12% of what is built. Anyone who wants to come along for the ride can buy Tesla stock.\n\nIf Tesla “merely” becomes a $1.999 trillion dollar company, I get nothing. This is a great deal for shareholders, which is why they voted so overwhelmingly to approve this, for which I am immensely grateful. \n\nAnd they did so by a margin far more than you won your political seat.",
+      "isReply": true,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 10403,
+        "impression_count": 12458662,
+        "like_count": 129425,
+        "quote_count": 2283,
+        "reply_count": 8993,
+        "retweet_count": 15709
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 18,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "2114063986744275011",
+      "url": "https://x.com/elonmusk/status/2114063986744275011",
+      "createdAt": "2026-10-24T18:38:26.000Z",
+      "text": "Correct. \n\nUsing Starlink, a civilian commercial service, for offensive drone strikes to kill people has never been allowed, nor should it be. \n\nStarshield, a different system, is controlled by the US government. What they decide to do is up to them. \n\nUkraine military violated Starlink terms of service and used it for offensive drone strikes to kill people. That loophole was closed last week.\n\nStarlink remains critical to the defense of Ukraine, as it is the only system that cannot be jammed or blown up, at least for now. Were Starlink to be turned off, the Ukrainian front line would collapse immediately. This is NOT a threat, it is simply a statement of fact.\n\nStarlink was also crucial to preventing Russia from overrunning Ukraine in the early days of the war, as all other means of communication were destroyed or jammed by Russia. \n\nSpaceX has done more to defend Ukraine than any private company on Earth BY FAR. \n\nThat said, I have nothing but UTTER CONTEMPT for the virtue-signaling evil warmongers who push for endless slaughter and offer no realistic solution to the conflict. May you burn in hell. \n\nEnd of story.",
+      "isReply": false,
+      "isQuote": true,
+      "publicMetrics": {
+        "bookmark_count": 13198,
+        "impression_count": 11875280,
+        "like_count": 192098,
+        "quote_count": 3545,
+        "reply_count": 11198,
+        "retweet_count": 32513
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 19,
+      "handle": "JensenHuang",
+      "slug": "jensen-huang",
+      "kind": "person",
+      "name": "Jensen Huang",
+      "nameZh": "黄仁勋",
+      "id": "2114773600574279837",
+      "url": "https://x.com/JensenHuang/status/2114773600574279837",
+      "createdAt": "2026-10-26T17:38:11.000Z",
+      "text": "I was the opening act for a family of ducks.\n\nThank you, Berlin. What a GTC.\n\nEurope is building its AI ecosystem and economy, from AI factories to agents to robots.\n\nDSX POD: Vera Rubin modular factories built, cabled and tested in the factory, then delivered ready to produce intelligence.\n\nAgents: models, harnesses, sandboxes, knowledge and tools. NVIDIA Agent Toolkit brings the pieces together so companies control what their agents know, access and do.  NVIDIA OpenShell enhances safety.\n\nPhysical AI: new customers across AI-RAN, robotaxis and robotics.\n\nPersonal AI: after four years building with Microsoft, RTX Spark brings personal agents to the Windows PC.\n\nThank you to President @EmmanuelMacron, Prime Minister @andyburnham and Chancellor @bundeskanzler for hosting me. Great to celebrate Sferical One with Sweden’s technology leaders. And thank you to President @TokayevKZ for the warm welcome.\n\nAnd to our partners and NVIDIA teams: thank you for making it happen.\n\nThe keynote is here: https://t.co/s9GISZ1Swi",
+      "isReply": false,
+      "isQuote": true,
+      "publicMetrics": {
+        "bookmark_count": 1455,
+        "impression_count": 11710305,
+        "like_count": 15295,
+        "quote_count": 268,
+        "reply_count": 5067,
+        "retweet_count": 979
+      },
+      "media": [],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 20,
+      "handle": "JensenHuang",
+      "slug": "jensen-huang",
+      "kind": "person",
+      "name": "Jensen Huang",
+      "nameZh": "黄仁勋",
+      "id": "2104499465055023424",
+      "url": "https://x.com/JensenHuang/status/2104499465055023424",
+      "createdAt": "2026-09-28T09:12:26.000Z",
+      "text": "Today, with over 100 industry partners, we introduced the NVIDIA Open Agent Safety Platform, bringing together OpenShell and Sentry.\n\nArtificial intelligence is extraordinary technology that will advance discovery, productivity, security, health, and prosperity for generations to come.\n\nBut its full promise can only be realized when people have confidence that AI is being built to be safe and deployed with wisdom and responsibility.\n\nThis is bigger than a single product. It's the beginning of an open ecosystem to build the trust layer for safe agent systems.\n\nTogether, we are building the foundation of the AI economy.\n\nTrust and innovation are not in conflict. Safety is how trust is earned. We must build not only the most capable AI, but the most trusted AI, so that this extraordinary technology can realize its enormous promise for the world. https://t.co/ugYWQ1MyRi",
+      "isReply": false,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 5074,
+        "impression_count": 11655836,
+        "like_count": 29666,
+        "quote_count": 1404,
+        "reply_count": 1981,
+        "retweet_count": 4277
+      },
+      "media": [
+        {
+          "type": "photo",
+          "previewUrl": "https://pbs.twimg.com/media/HTSuRsKaUAE1VGz.jpg",
+          "alt": null
+        }
+      ],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 21,
+      "handle": "elonmusk",
+      "slug": "elon-musk",
+      "kind": "person",
+      "name": "Elon Musk",
+      "nameZh": "马斯克",
+      "id": "1954203294991028602",
+      "url": "https://x.com/elonmusk/status/1954203294991028602",
+      "createdAt": "2025-08-09T15:29:07.000Z",
+      "text": "In a romantic pre-Raphaelite style, a tender moment unfolds between a handsome knight in gleaming silver armor and a beautiful woman in a flowing white gown adorned with flowers. \n\nThe knight, with a sword at his side, sits astride a brown horse with a red-gold draped saddle, leaning down affectionately toward the woman, who wears a floral crown and gazes up lovingly with long hair cascading. \n\nShe gently touches his armored hand, their faces drawing closer in a soft, intimate kiss, while the horse shifts subtly and her gown sways in a light breeze. \n\nThe scene is set in an enchanting garden overflowing with vibrant pink roses, colorful wildflowers, lush green foliage, and an ancient stone archway under soft sunlight. Captured in a smooth close-up shot with a subtle zoom-in, evoking a dreamy, enchanting atmosphere of timeless romance.",
+      "isReply": false,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 6373,
+        "impression_count": 10522625,
+        "like_count": 69103,
+        "quote_count": 1148,
+        "reply_count": 9395,
+        "retweet_count": 7038
+      },
+      "media": [
+        {
+          "type": "photo",
+          "previewUrl": "https://pbs.twimg.com/media/Gx65idYW0AAiysg.jpg",
+          "alt": null
+        }
+      ],
+      "inLiveSiteSnapshot": false
+    },
+    {
+      "rank": 22,
+      "handle": "Tesla",
+      "slug": "tesla",
+      "kind": "company",
+      "name": "Tesla",
+      "nameZh": "特斯拉",
+      "id": "2124222447855743019",
+      "url": "https://x.com/Tesla/status/2124222447855743019",
+      "createdAt": "2026-11-21T19:24:32.000Z",
+      "text": "FSD v15 now starting to roll out – upgrading every part of the end-to-end driving network \n\nSafety\n25x better handling of safety critical cases\n\nTesla Reality View \nAdds a live visualization of the drive that lets you see & control what FSD is planning to do\n\nNavigation for start & end of the trip now learns end-to-end from fleet route preferences. Later v15 releases will expand this to the entire route.\n\nYou also should notice better detection of signs, animals, debris, potholes and standing water, plus more natural speed handling in school zones and inclement weather.\n\nLastly, FSD can now slow for speed cameras & Bike Rack Mode lets you enable FSD w/ bike racks or similar hitch accessories",
+      "isReply": false,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 6863,
+        "impression_count": 9870177,
+        "like_count": 47753,
+        "quote_count": 3424,
+        "reply_count": 3420,
+        "retweet_count": 6463
+      },
+      "media": [
+        {
+          "type": "video",
+          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2124221674111512576/img/jtjoJUSLKl6Nz6dX.jpg",
+          "alt": null
+        }
+      ],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 23,
+      "handle": "SpaceX",
+      "slug": "spacex",
+      "kind": "company",
+      "name": "SpaceX",
+      "nameZh": "太空探索技术公司",
+      "id": "2125637438710153247",
+      "url": "https://x.com/SpaceX/status/2125637438710153247",
+      "createdAt": "2026-11-25T17:07:12.000Z",
+      "text": "Our supercompute site in Cochise County has been designed with Arizona in mind: no gas plant, no industrial water use, and a dry-cooling closed-loop water system. SpaceX will also invest $50B+ into the area, bringing 1,000 local permanent jobs and up to 5,500 construction jobs to the area. We will pay for our own power and pay $3.6B to upgrade the grid. Current residents will not subsidize this project – in fact, residential rates for SSVEC customers may decrease by up to 40%.\n\nWe value input from the local community, and we are looking forward to addressing questions during our planned meeting on December 9. We’re asking the Commission to keep it and let residents be heard. We think it's important these conversations happen publicly and in a timely manner. We are committed to helping build and grow the communities we live and work in for the better → https://t.co/R1KkJZUOeM",
+      "isReply": false,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 1695,
+        "impression_count": 4935171,
+        "like_count": 25780,
+        "quote_count": 433,
+        "reply_count": 975,
+        "retweet_count": 3219
+      },
+      "media": [
+        {
+          "type": "photo",
+          "previewUrl": "https://pbs.twimg.com/media/HX_H08GXQAAzWMF.jpg",
+          "alt": null
+        }
+      ],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 24,
+      "handle": "JensenHuang",
+      "slug": "jensen-huang",
+      "kind": "person",
+      "name": "Jensen Huang",
+      "nameZh": "黄仁勋",
+      "id": "2105348324484342238",
+      "url": "https://x.com/JensenHuang/status/2105348324484342238",
+      "createdAt": "2026-09-30T17:25:30.000Z",
+      "text": "Yesterday at the White House, leaders from across our industry came together to sign the White House Accord on Super Intelligence.\n\nThe principle is simple: the companies building this technology have the primary responsibility to develop and deploy it safely, and to be accountable when they fall short.\n\nThe Accord reinforces that responsibility with robust internal controls, independent external evaluation, and board level oversight.\n\nSuper Intelligence offers an extraordinary opportunity to advance discovery, productivity, security, health, and prosperity.\n\nThe future of Super Intelligence will be shaped not only by what it can do, but by the confidence it earns. By building with ambition, rigor, and responsibility, we can help ensure this extraordinary technology expands opportunity and improves lives for generations to come.",
+      "isReply": false,
+      "isQuote": false,
+      "publicMetrics": {
+        "bookmark_count": 2456,
+        "impression_count": 3373271,
+        "like_count": 28111,
+        "quote_count": 770,
+        "reply_count": 3226,
+        "retweet_count": 3379
+      },
+      "media": [
+        {
+          "type": "photo",
+          "previewUrl": "https://pbs.twimg.com/media/HTepwRjbgAAM2us.jpg",
+          "alt": null
+        },
+        {
+          "type": "photo",
+          "previewUrl": "https://pbs.twimg.com/media/HTey3FEbUAAXxSs.jpg",
+          "alt": null
+        }
+      ],
+      "inLiveSiteSnapshot": true
+    },
+    {
+      "rank": 25,
+      "handle": "JensenHuang",
+      "slug": "jensen-huang",
+      "kind": "person",
+      "name": "Jensen Huang",
+      "nameZh": "黄仁勋",
+      "id": "2094173025881272408",
+      "url": "https://x.com/JensenHuang/status/2094173025881272408",
+      "createdAt": "2026-08-30T21:18:51.000Z",
+      "text": "Gavin, spot on.\n\nAI is bringing manufacturing back to America and reindustrializing the nation after decades of offshoring.\n\nAI is creating demand that drives investment in our aging power grid and sustainable energy, powered by market forces, not subsidies.\n\nAI is creating construction and manufacturing jobs across energy plants, chip fabs and data centers.\n\nAI is creating new companies and industries. $400 billion has been invested in AI startups in the past six months alone.\n\nBuilders must partner with communities to build in their hometowns, earn trust and create local benefits.\n\nWe have an opportunity to create lasting benefits for communities across America and help America lead the next industrial revolution.",
+      "isReply": false,
+      "isQuote": true,
+      "publicMetrics": {
+        "bookmark_count": 3026,
+        "impression_count": 3301297,
+        "like_count": 20078,
+        "quote_count": 363,
+        "reply_count": 869,
+        "retweet_count": 2137
       },
       "media": [],
       "inLiveSiteSnapshot": true
