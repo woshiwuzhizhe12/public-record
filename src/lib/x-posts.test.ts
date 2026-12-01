@@ -355,6 +355,66 @@ describe("on-demand year files", () => {
       assert.equal(account?.userId, null);
     }
   });
+
+  it("adds Lex Fridman’s official catalogue without a second copy or an X snapshot", () => {
+    const catalogue = readJson(new URL("../data/catalogue.json", import.meta.url)) as {
+      people: Array<{ slug: string; name: string; nameZh: string; letter: { en: string; zh: string } }>;
+      videos: Array<{ id: string; person?: string; people?: string[]; title: string; durationSec: number; uploadDate: string; chapters: unknown[] }>;
+    };
+    const lex = catalogue.people.find((person) => person.slug === "lex-fridman");
+    assert.equal(lex?.name, "Lex Fridman");
+    assert.equal(lex?.nameZh, "莱克斯·弗里德曼");
+    assert.deepEqual(lex?.letter, { en: "L", zh: "L" });
+
+    const ids = catalogue.videos.map((video) => video.id);
+    assert.equal(ids.length, new Set(ids).size);
+    assert.equal(ids.includes("NvsI8ijW8xU"), false);
+    assert.equal(ids.includes("6JipQNWuYnA"), false);
+
+    const visible = catalogue.videos.filter((video) => video.person === "lex-fridman" || video.people?.includes("lex-fridman"));
+    assert.equal(visible.length, 518);
+
+    const patched = [
+      "dEv99vxKjVI",
+      "smK9dgdTl40",
+      "DxREm3s1scA",
+      "JN3KPFbWCy8",
+      "Kbk9BiPhm7o",
+      "vif8NQcjVf0",
+      "FGCP2F_7rQk",
+      "I94u4_Wb82E",
+      "9Dkk9-cPpH8",
+      "5zlEvwmVOhA",
+      "AoYlTGyRVvE",
+      "tlOyZSAZh2k",
+      "9iOGfAAticY",
+      "g4OJooMbgRE",
+      "ZIcQwDkcaWk",
+      "ikMmkHzlTpk",
+    ];
+    for (const id of patched) {
+      assert.equal(ids.filter((row) => row === id).length, 1);
+      const video = catalogue.videos.find((row) => row.id === id);
+      assert.equal(video?.people?.includes("lex-fridman"), true);
+    }
+    const episode252 = catalogue.videos.find((video) => video.id === "DxREm3s1scA");
+    assert.equal(episode252?.title, "Elon Musk: SpaceX, Mars, Tesla Autopilot, Self-Driving, Robotics, and AI | Lex Fridman Podcast #252");
+    assert.deepEqual(episode252?.people, ["elon-musk", "lex-fridman"]);
+    assert.equal(catalogue.videos.find((video) => video.id === "FKCJWkPehdY")?.people?.includes("joe-rogan"), true);
+    assert.equal(catalogue.videos.find((video) => video.id === "gk4tEO4jDUM")?.people?.includes("joe-rogan"), true);
+    const jre1188 = catalogue.videos.find((video) => video.id === "j5FOumrXyww");
+    assert.equal(jre1188?.person, "joe-rogan");
+    assert.deepEqual(jre1188?.people, ["joe-rogan", "lex-fridman"]);
+
+    const attribution = readFileSync(new URL("../../public/portraits/ATTRIBUTION.md", import.meta.url), "utf8");
+    assert.match(attribution, /Lex Fridman/);
+    assert.match(attribution, /CC0 1\.0/);
+    assert.match(attribution, /lexfridman/);
+    assert.equal(statSync(new URL("../../public/portraits/lex-fridman.jpg", import.meta.url)).size > 0, true);
+    assert.equal(existsSync(new URL("../../public/x-posts/lexfridman", import.meta.url)), false);
+    const index = readJson(indexUrl) as { accounts: Array<{ slug: string }> };
+    assert.equal(index.accounts.some((account) => account.slug === "lex-fridman"), false);
+  });
 });
 
 describe("post filters", () => {

@@ -198,7 +198,7 @@ export function ArchiveView() {
               </>
             ) : (
               <span className="font-semibold text-foreground">
-                {postState === "no-posts" ? t.xNoPostsShort : postState === "unconfirmed" ? t.xUnconfirmedShort : t.xNoAccountShort}
+                {postState === "no-posts" ? t.xNoPostsShort : postState === "unconfirmed" ? t.xUnconfirmedShort : postState === "unlisted" ? t.xUnlistedShort : t.xNoAccountShort}
               </span>
             )}
           </p>
