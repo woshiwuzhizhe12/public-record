@@ -240,6 +240,30 @@
         "en": "Full-length Lex Fridman Podcast episodes from the official Lex Fridman YouTube channel, plus official long interviews of Lex as a guest, kept in one unofficial file. Episodes with Elon Musk, Jensen Huang, or Joe Rogan also stay on their files. Clips, compilations, shorts, and unofficial re-uploads are left out. Dates and runtimes were checked against YouTube or the official podcast feed.",
         "zh": "来自官方 Lex Fridman YouTube 频道的完整《莱克斯·弗里德曼播客》节目，以及莱克斯作为嘉宾的官方长访谈，收在一份非官方档案里。和埃隆·马斯克、黄仁勋或乔·罗根的那几期，也仍留在他们的档案中。片段、合集、短视频和非官方转载不收录。日期和时长已对照 YouTube 或官方播客源核对。"
       }
+    },
+    {
+      "slug": "justin-sun",
+      "name": "Justin Sun",
+      "nameZh": "孙宇晨",
+      "active": true,
+      "letter": {
+        "en": "J",
+        "zh": "S"
+      },
+      "headline": {
+        "en": [
+          "Justin Sun,",
+          "the open file."
+        ],
+        "zh": [
+          "孙宇晨，",
+          "一份公开档案。"
+        ]
+      },
+      "lede": {
+        "en": "Official long interviews, conference talks, keynotes, and press events, kept in one unofficial file. Videos play from Justin Sun’s official YouTube channels, the official TRON DAO channel, or the conference or interviewer that published them. His official solo podcast series is hosted on Vimeo and is not in this catalogue. Clips, shorts, compilations, vlogs, and unofficial re-uploads are left out. Dates and runtimes were checked against official channel listings, official media pages, or official event records; some YouTube upload days still need a check.",
+        "zh": "官方长访谈、会议演讲、主题演讲和新闻活动，收在一份非官方档案里。视频在孙宇晨的官方 YouTube 频道、官方 TRON DAO 频道，或发表它们的会议和访谈者频道播放。他的官方个人播客系列放在 Vimeo 上，本目录没有收录。片段、短视频、合集、个人随拍和非官方转载不收录。日期和时长已对照官方频道列表、官方媒体页或官方活动记录核对；部分 YouTube 上传日仍需再查。"
+      }
     }
   ],
   "videos": [
@@ -71366,6 +71390,1431 @@
           "title": "Excitement about AI"
         }
       ],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "Gv3G3VIKt3g",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun: TRON's 400M Accounts, Tokenized U.S. Stocks & AI Agents",
+      "channel": "Bitcoincom News",
+      "channelUrl": "https://www.youtube.com/@BitcoincomNews",
+      "platform": "youtube",
+      "date": "2026-10-27",
+      "uploadDate": "2026-10-27",
+      "dateKind": "event",
+      "year": 2026,
+      "durationSec": 1383,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Bitcoin.com’s official News Interviews RSS (https://anchor.fm/s/1012666d0/podcast/rss) lists “Justin Sun on TRON’s U.S. Stock Plans and the AI Payment Economy” with pubDate 2026-10-27 (audio duration 23:02). That episode title-matches this official Bitcoincom News YouTube upload (23:03). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "Bitcoin.com 官方 News Interviews RSS（https://anchor.fm/s/1012666d0/podcast/rss）将“Justin Sun on TRON’s U.S. Stock Plans and the AI Payment Economy”的发布日记为 2026-10-27（音频时长 23:02），与本条官方 YouTube 上传（23:03）题名对应。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "t9yOf0f4IMY",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Fireside Chat with Justin Sun - TOKEN2049 Singapore 2026",
+      "channel": "TOKEN2049",
+      "channelUrl": "https://www.youtube.com/@TOKEN2049",
+      "platform": "youtube",
+      "date": "2026-10-16",
+      "uploadDate": "2026-10-16",
+      "dateKind": "event",
+      "year": 2026,
+      "durationSec": 839,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2026-10-16 (https://www.hejustinsun.com/in-the-media---articles/fireside-chat-with-justin-sun-token2049-singapore-2026). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2026-10-16（https://www.hejustinsun.com/in-the-media---articles/fireside-chat-with-justin-sun-token2049-singapore-2026）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "VdV0JnFYgBw",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Digital Summit Asia 2026 | TRON, Stablecoins & AI Payments",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2026-10-08",
+      "uploadDate": "2026-10-08",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 1801,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "YouTube RSS lists the publication time as 2026-10-08T11:30:48+00:00 (UTC). Duration comes from the official channel listing.",
+        "zh": "YouTube RSS 显示的发布时间为 2026-10-08T11:30:48+00:00（UTC）。时长来自官方频道列表。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "FDH7RQ6J1cQ",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "The Globalization of Bitcoin Capital w/ Justin Sun & Bonnie Chang | Bitcoin Asia 2026",
+      "channel": "Bitcoin Magazine",
+      "channelUrl": "https://www.youtube.com/@BitcoinMagazine",
+      "platform": "youtube",
+      "date": "2026-08-27",
+      "uploadDate": "2026-08-27",
+      "dateKind": "event",
+      "year": 2026,
+      "durationSec": 1787,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2026-08-27 (https://www.hejustinsun.com/in-the-media---articles/the-globalization-of-bitcoin-capital-w-justin-sun-bonnie-chang-bitcoin-asia-2026). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2026-08-27（https://www.hejustinsun.com/in-the-media---articles/the-globalization-of-bitcoin-capital-w-justin-sun-bonnie-chang-bitcoin-asia-2026）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "x2p7Mf9eJ1g",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Virtual Keynote by Justin Sun (Tron) | The Future of Financial Infrastructure | PBW 2026",
+      "channel": "Signal Week",
+      "channelUrl": "https://www.youtube.com/@Signal-Week",
+      "platform": "youtube",
+      "date": "2026-04-30",
+      "uploadDate": "2026-04-30",
+      "dateKind": "event",
+      "year": 2026,
+      "durationSec": 729,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2026-04-30 (https://www.hejustinsun.com/in-the-media---articles/virtual-keynote-by-justin-sun-tron-the-future-of-financial-infrastructure-pbw-2026). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2026-04-30（https://www.hejustinsun.com/in-the-media---articles/virtual-keynote-by-justin-sun-tron-the-future-of-financial-infrastructure-pbw-2026）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "g_K3v5k3_7I",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun with Bilal Bin Saqib : Pakistan’s Crypto Future | Stablecoins & Tokenization",
+      "channel": "Pakistan Virtual Assets Regulatory Authority and Bilal Bin Saqib",
+      "channelUrl": "https://www.youtube.com",
+      "platform": "youtube",
+      "date": "2025-12-15",
+      "uploadDate": "2025-12-15",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 2525,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-12-15 (https://www.hejustinsun.com/in-the-media---articles/a-successful-visit-to-pakistan-1). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-12-15（https://www.hejustinsun.com/in-the-media---articles/a-successful-visit-to-pakistan-1）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "oCGNHZY7bKY",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "The Road to Binance Blockchain Week 2025 | TRON’s Next Chapter",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2025-11-30",
+      "uploadDate": "2025-11-30",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 758,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-11-30 (https://www.hejustinsun.com/in-the-media---articles/the-road-to-binance-blockchain-week-2025-trons-next-chapter). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-11-30（https://www.hejustinsun.com/in-the-media---articles/the-road-to-binance-blockchain-week-2025-trons-next-chapter）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "Twfj5kH3gAY",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Blockchain Life Dubai | TRON Ecosystem in 2025",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2025-10-27",
+      "uploadDate": "2025-10-27",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 527,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-10-27 (https://www.hejustinsun.com/in-the-media---articles/blockchain-life-dubai-tron-ecosystem-in-2025). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-10-27（https://www.hejustinsun.com/in-the-media---articles/blockchain-life-dubai-tron-ecosystem-in-2025）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "-DHob0v1_3I",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun: From Space to Stablecoins - Tron’s Big Bet on Crypto’s Future",
+      "channel": "Bitcoin.com - Official Channel",
+      "channelUrl": "https://www.youtube.com/@BitcoincomOfficial",
+      "platform": "youtube",
+      "date": "2025-10-12",
+      "uploadDate": "2025-10-12",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 1903,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Bitcoin.com’s official News Interviews RSS (https://anchor.fm/s/1012666d0/podcast/rss) lists “Justin Sun: From Space to Stablecoins | Tron’s Big Bet on the Future of Crypto, Perps & Institutional Adoption | Bitcoin.com News Podcast” with pubDate 2025-10-12 (audio duration 31:42). That episode title-matches this official Bitcoin.com YouTube upload (31:43). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "Bitcoin.com 官方 News Interviews RSS（https://anchor.fm/s/1012666d0/podcast/rss）将“Justin Sun: From Space to Stablecoins …”的发布日记为 2025-10-12（音频时长 31:42），与本条官方 YouTube 上传（31:43）题名对应。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "moLGcT0Vzgc",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun - The Evolution of TRON - TOKEN2049 Singapore 2025",
+      "channel": "TOKEN2049",
+      "channelUrl": "https://www.youtube.com/@TOKEN2049",
+      "platform": "youtube",
+      "date": "2025-10-08",
+      "uploadDate": "2025-10-08",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 754,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-10-08 (https://www.hejustinsun.com/in-the-media---articles/the-evolution-of-tron-from-blockchain-to-global-infrastructure-token2049). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-10-08（https://www.hejustinsun.com/in-the-media---articles/the-evolution-of-tron-from-blockchain-to-global-infrastructure-token2049）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "waLGD53JVd8",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Building the Future of Crypto | Origin Summit 2025",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2025-10-08",
+      "uploadDate": "2025-10-08",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 1766,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-10-08 (https://www.hejustinsun.com/in-the-media---articles/building-the-future-of-crypto-origin-summit-2025). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-10-08（https://www.hejustinsun.com/in-the-media---articles/building-the-future-of-crypto-origin-summit-2025）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "PjuWymJu0Fg",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Bitcoin.com Interview | KBW2025",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2025-10-08",
+      "uploadDate": "2025-10-08",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 2154,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-10-08 (https://www.hejustinsun.com/in-the-media---articles/bitcoincom-interview-kbw2025). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-10-08（https://www.hejustinsun.com/in-the-media---articles/bitcoincom-interview-kbw2025）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "7EbQcQg6IPg",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "TRON is now on @nasdaq",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/channel/UCGOZTh-j_ETY-rK-DTgOnaA",
+      "platform": "youtube",
+      "date": "2025-07-24",
+      "uploadDate": "2025-07-24",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 603,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-07-24 (https://www.hejustinsun.com/in-the-media---articles/tron-is-now-on-nasdaq). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-07-24（https://www.hejustinsun.com/in-the-media---articles/tron-is-now-on-nasdaq）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "CB-aRsxqtIE",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "What Bitcoin, Warren Buffett & a $6M Banana Taught Me | TOKEN2049 x Deribit",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2025-05-15",
+      "uploadDate": "2025-05-15",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 1507,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-05-15 (https://www.hejustinsun.com/in-the-media---articles/from-forbes-to-8-trillion-my-journey-with-tron-stablecoins-web3). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-05-15（https://www.hejustinsun.com/in-the-media---articles/from-forbes-to-8-trillion-my-journey-with-tron-stablecoins-web3）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "R487OF9NbKs",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "From Forbes to $8 Trillion: My Journey with TRON, Stablecoins & Web3",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2025-05-15",
+      "uploadDate": "2025-05-15",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 637,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-05-15 (https://www.hejustinsun.com/in-the-media---articles/from-forbes-to-8-trillion-my-journey-with-tron-stablecoins-web3). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-05-15（https://www.hejustinsun.com/in-the-media---articles/from-forbes-to-8-trillion-my-journey-with-tron-stablecoins-web3）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "vJXfs42lHuw",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun - TRON as the Global Settlement Layer - TOKEN2049 Dubai 2025",
+      "channel": "TOKEN2049",
+      "channelUrl": "https://www.youtube.com/@TOKEN2049",
+      "platform": "youtube",
+      "date": "2025-04-30",
+      "uploadDate": "2025-04-30",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 919,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-04-30 (https://www.hejustinsun.com/in-the-media---articles/tron-powering-the-global-settlement-layer-token2049-dubai-2025). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-04-30（https://www.hejustinsun.com/in-the-media---articles/tron-powering-the-global-settlement-layer-token2049-dubai-2025）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "C19zN1LDjVM",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Beautiful Moments in Dubai 🇦🇪 | Fireside Chat with Eric Trump & Zach Witkoff",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2025-04-30",
+      "uploadDate": "2025-04-30",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 1863,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-04-30 (https://www.hejustinsun.com/in-the-media---articles/fireside-chat-with-eric-trump-zach-witkoff-in-dubai). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-04-30（https://www.hejustinsun.com/in-the-media---articles/fireside-chat-with-eric-trump-zach-witkoff-in-dubai）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "O11ZsQ4xv8I",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "First Digital Trust (FDT)’s Diversion of Public Trust Funds and the Aria Investment Scam",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2025-04-02",
+      "uploadDate": "2025-04-02",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 4937,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-04-02 (https://www.hejustinsun.com/in-the-media---articles/first-digital-trust-fdts-diversion-of-public-trust-funds-and-the-aria-investment-scam). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-04-02（https://www.hejustinsun.com/in-the-media---articles/first-digital-trust-fdts-diversion-of-public-trust-funds-and-the-aria-investment-scam）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "rLIl58Tb6N4",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "T3 Financial Crime Unit Panel — Coming Together on Cyber Crime | DC Blockchain 2025",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2025-03-28",
+      "uploadDate": "2025-03-28",
+      "dateKind": "event",
+      "year": 2025,
+      "durationSec": 1517,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2025-03-28 (https://www.hejustinsun.com/in-the-media---articles/t3-financial-crime-unit-panel-coming-together-on-cyber-crime-dc-blockchain). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2025-03-28（https://www.hejustinsun.com/in-the-media---articles/t3-financial-crime-unit-panel-coming-together-on-cyber-crime-dc-blockchain）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "tyRJTzIm6dA",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "The Bitcoin vs Crypto Debate | Justin Sun vs Marty Bent at Bitcoin MENA 2024",
+      "channel": "Bitcoin Magazine",
+      "channelUrl": "https://www.youtube.com/@BitcoinMagazine",
+      "platform": "youtube",
+      "date": "2024-12-11",
+      "uploadDate": "2024-12-11",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 1828,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2024-12-11 (https://www.hejustinsun.com/in-the-media---articles/bitcoin-vs-crypto-justin-sun-and-marty-bent). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2024-12-11（https://www.hejustinsun.com/in-the-media---articles/bitcoin-vs-crypto-justin-sun-and-marty-bent）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "SAT4_oRjtgI",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Arkham X Justin Sun at CAMPUS Punta Cana",
+      "channel": "Arkham",
+      "channelUrl": "https://www.youtube.com/@ArkhamIntel",
+      "platform": "youtube",
+      "date": "2024-11-21",
+      "uploadDate": "2024-11-21",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 857,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2024-11-21 (https://www.hejustinsun.com/in-the-media---articles/arkham-x-justin-sun-at-campus-punta-cana). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2024-11-21（https://www.hejustinsun.com/in-the-media---articles/arkham-x-justin-sun-at-campus-punta-cana）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "aaa0BVlrUlg",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "THE BREAK DOWN #498: LIVE WITH JUSTIN SUN. MEME SEASON. IS UPTOBER REAL?",
+      "channel": "Gokhshtein News Network",
+      "channelUrl": "https://www.youtube.com/@GokhshteinNewsNetwork",
+      "platform": "youtube",
+      "date": "2024-10-16",
+      "uploadDate": "2024-10-16",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 5987,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2024-10-16 (https://www.hejustinsun.com/in-the-media---articles/live-with-justin-sun.-meme-season.-is-uptober-real). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2024-10-16（https://www.hejustinsun.com/in-the-media---articles/live-with-justin-sun.-meme-season.-is-uptober-real）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "WzMMj3UoKK0",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "TRON Meme Coin Frenzy🔥Justin Sun INTERVIEW",
+      "channel": "Paul Barron Network",
+      "channelUrl": "https://www.youtube.com/@PaulBarronNetwork",
+      "platform": "youtube",
+      "date": "2024-09-09",
+      "uploadDate": "2024-09-09",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 1024,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2024-09-09 (https://www.hejustinsun.com/in-the-media---articles/tron-meme-coin-frenzy%F0%9F%94%A5justin-sun-interview). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2024-09-09（https://www.hejustinsun.com/in-the-media---articles/tron-meme-coin-frenzy%F0%9F%94%A5justin-sun-interview）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "fHYDSmT9Ra8",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Tron: Cheaper, Faster, and Leading Crypto Adoption | A Quiet Revolution with Justin Sun",
+      "channel": "The Wolf Of All Streets",
+      "channelUrl": "https://www.youtube.com/@ScottMelker",
+      "platform": "youtube",
+      "date": "2024-03-31",
+      "uploadDate": "2024-03-31",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 1522,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2024-03-31 (https://www.hejustinsun.com/in-the-media---articles/tron-cheaper-faster-and-leading-crypto-adoption-a-quiet-revolution-with-justin-sun). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2024-03-31（https://www.hejustinsun.com/in-the-media---articles/tron-cheaper-faster-and-leading-crypto-adoption-a-quiet-revolution-with-justin-sun）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "sQmC8ffh8C4",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun: On Tron, Vitalik, and Becoming Humble",
+      "channel": "Bankless",
+      "channelUrl": "https://www.youtube.com/@Bankless",
+      "platform": "youtube",
+      "date": "2024-03-11",
+      "uploadDate": "2024-03-11",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 4651,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2024-03-11 (https://www.hejustinsun.com/in-the-media---articles/justin-sun-on-tron-vitalik-and-becoming-humble). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2024-03-11（https://www.hejustinsun.com/in-the-media---articles/justin-sun-on-tron-vitalik-and-becoming-humble）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "RqhK7xoodJU",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun x Miguel Morel Fireside Chat | 2024 Look-Ahead",
+      "channel": "Arkham",
+      "channelUrl": "https://www.youtube.com/@ArkhamIntel",
+      "platform": "youtube",
+      "date": "2024-02-06",
+      "uploadDate": "2024-02-06",
+      "dateKind": "event",
+      "year": 2024,
+      "durationSec": 1732,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2024-02-06 (https://www.hejustinsun.com/in-the-media---articles/justin-sun-x-miguel-morel-fireside-chat-2024-look-ahead). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2024-02-06（https://www.hejustinsun.com/in-the-media---articles/justin-sun-x-miguel-morel-fireside-chat-2024-look-ahead）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "k2zjYPuPjaM",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "The Future of Inscriptions and Meme Culture in TRON Ecosystems",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2023-12-14",
+      "uploadDate": "2023-12-14",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 651,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page for this talk is dated 2023-12-14 (https://www.hejustinsun.com/in-the-media---articles/the-future-of-inscriptions-and-meme-culture-in-tron-ecosystems). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次谈话日期记为 2023-12-14（https://www.hejustinsun.com/in-the-media---articles/the-future-of-inscriptions-and-meme-culture-in-tron-ecosystems）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "rWlRD1j7ZZc",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Real World Assets RWA: Unlocking Value in the Digital Age",
+      "channel": "JustinSun TRON",
+      "channelUrl": "https://www.youtube.com/@JustinSunTRON",
+      "platform": "youtube",
+      "date": "2023-10-23",
+      "uploadDate": "2023-10-23",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 927,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2023-10-23 (https://www.hejustinsun.com/in-the-media---articles/real-world-assets-rwa-unlocking-value-in-the-digital-age). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2023-10-23（https://www.hejustinsun.com/in-the-media---articles/real-world-assets-rwa-unlocking-value-in-the-digital-age）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "umucB98EefQ",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Interview with Justin Sun: TRON, Crypto In Asia, & More!!",
+      "channel": "The Bureau Podcast",
+      "channelUrl": "https://www.youtube.com/@bureaupodcast",
+      "platform": "youtube",
+      "date": "2023-09-25",
+      "uploadDate": "2023-09-25",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 1460,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2023-09-25 (https://www.hejustinsun.com/in-the-media---articles/interview-with-justin-sun-tron-crypto-in-asia-more). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2023-09-25（https://www.hejustinsun.com/in-the-media---articles/interview-with-justin-sun-tron-crypto-in-asia-more）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "nGb47goivFg",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Exclusive Interview with TRON Founder Justin Sun | KBW2023",
+      "channel": "Korea Blockchain Week",
+      "channelUrl": "https://www.youtube.com/channel/UC-MK1kjpWhHz4i9yAPRAQ0g",
+      "platform": "youtube",
+      "date": "2023-09-24",
+      "uploadDate": "2023-09-24",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 426,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2023-09-24 (https://www.hejustinsun.com/in-the-media---articles/exclusive-interview-with-tron-founder-justin-sun-kbw-2023). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2023-09-24（https://www.hejustinsun.com/in-the-media---articles/exclusive-interview-with-tron-founder-justin-sun-kbw-2023）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "nVFUFbFV4zI",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "TRON – User activity, stablecoins, emerging markets | H.E. Justin Sun | Fundamentals ep.64",
+      "channel": "Token Terminal",
+      "channelUrl": "https://www.youtube.com/@TokenTerminal",
+      "platform": "youtube",
+      "date": "2023-07-25",
+      "uploadDate": "2023-07-25",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 1051,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2023-07-25 (https://www.hejustinsun.com/in-the-media---articles/tron-%E2%80%93-user-activity-stablecoins-emerging-markets-h.e.-justin-sun-fundamentals-ep.64). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2023-07-25（https://www.hejustinsun.com/in-the-media---articles/tron-%E2%80%93-user-activity-stablecoins-emerging-markets-h.e.-justin-sun-fundamentals-ep.64）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "DuJ-nSXVzQ4",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun argues crypto winter is over and addresses the SEC charges against him",
+      "channel": "CNBC Television",
+      "channelUrl": "https://www.youtube.com/@CNBCTelevision",
+      "platform": "youtube",
+      "date": "2023-05-16",
+      "uploadDate": "2023-05-16",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 1660,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2023-05-16 (https://www.hejustinsun.com/in-the-media---articles/justin-sun-argues-crypto-winter-is-over-and-addresses-the-sec-charges). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2023-05-16（https://www.hejustinsun.com/in-the-media---articles/justin-sun-argues-crypto-winter-is-over-and-addresses-the-sec-charges）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "lA8zfuSkXpY",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Exclusive Interview with Justin Sun, Founder of TRON",
+      "channel": "Benzinga",
+      "channelUrl": "https://www.youtube.com/@Benzinga",
+      "platform": "youtube",
+      "date": "2023-05-16",
+      "uploadDate": "2023-05-16",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 742,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Benzinga’s official video record on its Videonest platform (https://videonest.co/benzinga/videos/1551804/exclusive-interview-with-justin-sun-founder-of-tro-s8aNo_24vT) lists this exclusive interview with uploadDate 2023-05-16T12:58:33.000Z and duration 742 seconds, matching the official Benzinga YouTube listing. The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "Benzinga 官方视频平台 Videonest（https://videonest.co/benzinga/videos/1551804/exclusive-interview-with-justin-sun-founder-of-tro-s8aNo_24vT）将这次独家采访的 uploadDate 记为 2023-05-16T12:58:33.000Z，时长 742 秒，与 Benzinga 官方 YouTube 列表一致。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "Byz08sHxek8",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Crypto Unlocked: Real Global Crypto Use Cases - Tron DAO",
+      "channel": "Benzinga",
+      "channelUrl": "https://www.youtube.com/@Benzinga",
+      "platform": "youtube",
+      "date": "2023-05-09",
+      "uploadDate": "2023-05-09",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 8297,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2023-05-09 (https://www.hejustinsun.com/in-the-media---articles/crypto-unlocked-real-global-crypto-use-cases---tron-dao). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2023-05-09（https://www.hejustinsun.com/in-the-media---articles/crypto-unlocked-real-global-crypto-use-cases---tron-dao）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "Y0l9bOKtCL8",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun Crypto DeFined Interview",
+      "channel": "TruthDAO",
+      "channelUrl": "https://www.youtube.com/channel/UC08n-0EIcs0lNzqiFZpqNgQ",
+      "platform": "youtube",
+      "date": "2023-01-31",
+      "uploadDate": "2023-01-31",
+      "dateKind": "event",
+      "year": 2023,
+      "durationSec": 1591,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Justin Sun’s official media page dates this appearance to 2023-01-31 (https://www.hejustinsun.com/in-the-media---articles/justin-sun-crypto-defined-interview). The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "孙宇晨官方媒体页将这次出场日期记为 2023-01-31（https://www.hejustinsun.com/in-the-media---articles/justin-sun-crypto-defined-interview）。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "0q5_kCGzZ7w",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "TRON Founder Justin Sun on Crypto Contagion Concerns",
+      "channel": "CoinDesk",
+      "channelUrl": "https://www.youtube.com/@CoinDesk",
+      "platform": "youtube",
+      "date": "2022-12-21",
+      "uploadDate": "2022-12-21",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 825,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "CoinDesk’s official video record (JWPlayer media RFO0asQy, pubdate 1671636103) publishes this same-titled interview at 2022-12-21T15:21:43Z. Duration 13:45 comes from the official CoinDesk YouTube listing (JW duration 824s). Official page: https://www.coindesk.com/video/tron-founder-justin-sun-on-crypto-contagion-concerns. The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "CoinDesk 官方视频记录（JWPlayer media RFO0asQy，pubdate 1671636103）将同名采访发布时间记为 2022-12-21T15:21:43Z。时长 13:45 来自 CoinDesk 官方 YouTube 列表（JW 时长 824 秒）。官方页面：https://www.coindesk.com/video/tron-founder-justin-sun-on-crypto-contagion-concerns。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "LvFOkfZX4MY",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Hong Kong Is in ‘Embrace Crypto Mode’, Says Justin Sun",
+      "channel": "Bloomberg Television",
+      "channelUrl": "https://www.youtube.com/@markets",
+      "platform": "youtube",
+      "date": "2022-12-20",
+      "uploadDate": "2022-12-20",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 425,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Bloomberg’s official article “Tron’s Justin Sun Says China Sees Hong Kong As Crypto Policy Trial” (https://www.bloomberg.com/news/articles/2022-12-21/tron-s-justin-sun-says-china-sees-hong-kong-as-crypto-policy-trial) covers this Bloomberg Television interview and carries a byline of 20 December 2022, 11:23 p.m. EST (the URL slug is 2022-12-21). Duration 7:05 comes from Bloomberg Television’s official YouTube listing. Direct retrieval of the article HTML returned HTTP 403 in this pass; the byline is taken from the official article record. The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "彭博官方报道《Tron’s Justin Sun Says China Sees Hong Kong As Crypto Policy Trial》（https://www.bloomberg.com/news/articles/2022-12-21/tron-s-justin-sun-says-china-sees-hong-kong-as-crypto-policy-trial）对应这次 Bloomberg Television 采访，署名日期为 2022-12-20 晚上 11:23（美国东部时间；URL 日期为 2022-12-21）。时长 7:05 来自 Bloomberg Television 官方 YouTube 列表。本次直接抓取正文返回 HTTP 403，日期取自官方报道记录。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "r5Lx49pWqUo",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "TRON Founder Justin Sun on FTX Fallout",
+      "channel": "CoinDesk",
+      "channelUrl": "https://www.youtube.com/@CoinDesk",
+      "platform": "youtube",
+      "date": "2022-11-11",
+      "uploadDate": "2022-11-11",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 812,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "CoinDesk’s official video record (JWPlayer media utJiITjj, pubdate 1668183448) publishes “TRON Founder Justin Sun on FTX Fallout: We're Trying Our Best to Evaluate the Situation” at 2022-11-11T16:17:28Z (already 2022-11-12 00:17 in Asia/Shanghai). The catalogue date uses that UTC publication day. The official CoinDesk YouTube listing for this interview is 13:32; the JWPlayer duration field is 56 seconds and was not used. Official page: https://www.coindesk.com/video/tron-founder-justin-sun-on-ftx-fallout-were-trying-our-best-to-evaluate-the-situation. The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "CoinDesk 官方视频记录（JWPlayer media utJiITjj，pubdate 1668183448）将《TRON Founder Justin Sun on FTX Fallout: We're Trying Our Best to Evaluate the Situation》发布时间记为 2022-11-11T16:17:28Z（Asia/Shanghai 已是 2022-11-12 00:17）。目录日期采用该 UTC 发布日。CoinDesk 官方 YouTube 列表时长为 13:32；JWPlayer 时长字段为 56 秒，未采用。官方页面：https://www.coindesk.com/video/tron-founder-justin-sun-on-ftx-fallout-were-trying-our-best-to-evaluate-the-situation。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "qoBgvpuUaAA",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun on Huobi Being Acquired by About Capital",
+      "channel": "CoinDesk",
+      "channelUrl": "https://www.youtube.com/@CoinDesk",
+      "platform": "youtube",
+      "date": "2022-10-11",
+      "uploadDate": "2022-10-11",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 679,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "CoinDesk’s official video record (JWPlayer media d3dk6vb5, pubdate 1665498937) publishes this same-titled interview at 2022-10-11T14:35:37Z. Duration 11:19 comes from the official CoinDesk YouTube listing (JW duration 678s). Official page: https://www.coindesk.com/video/justin-sun-on-huobi-being-acquired-by-about-capital. The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "CoinDesk 官方视频记录（JWPlayer media d3dk6vb5，pubdate 1665498937）将同名采访发布时间记为 2022-10-11T14:35:37Z。时长 11:19 来自 CoinDesk 官方 YouTube 列表（JW 时长 678 秒）。官方页面：https://www.coindesk.com/video/justin-sun-on-huobi-being-acquired-by-about-capital。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "lgdbKD1mbQI",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Is Tron's USDD the next UST? w/ Justin Sun, Founder of Tron Network – 69",
+      "channel": "Coingecko",
+      "channelUrl": "https://www.youtube.com/@Coingecko",
+      "platform": "youtube",
+      "date": "2022-08-19",
+      "uploadDate": "2022-08-19",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 2401,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "CoinGecko’s official podcast episode page “Is Tron's USDD the next UST? with Justin Sun, Founder of Tron Network - Ep. 69” is dated 19 August 2022 (https://podcast.coingecko.com/719703/episodes/11164543-is-tron-s-usdd-the-next-ust-with-justin-sun-founder-of-tron-network-ep-69). Duration 40:01 comes from CoinGecko’s official YouTube listing. The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "CoinGecko 官方播客单集页《Is Tron's USDD the next UST? with Justin Sun, Founder of Tron Network - Ep. 69》日期为 2022-08-19（https://podcast.coingecko.com/719703/episodes/11164543-is-tron-s-usdd-the-next-ust-with-justin-sun-founder-of-tron-network-ep-69）。时长 40:01 来自 CoinGecko 官方 YouTube 列表。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "AKqlU0fkQWQ",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Tron Founder Justin Sun on Ethereum Merge, USDD Stablecoin Outlook",
+      "channel": "CoinDesk",
+      "channelUrl": "https://www.youtube.com/@CoinDesk",
+      "platform": "youtube",
+      "date": "2022-08-08",
+      "uploadDate": "2022-08-08",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 905,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "CoinDesk’s official video record (JWPlayer media 3jCRLgFk, pubdate 1659967076) publishes this same-titled interview at 2022-08-08T13:57:56Z. Duration 15:05 comes from the official CoinDesk YouTube listing (JW duration 904s). Official page: https://www.coindesk.com/video/tron-founder-justin-sun-on-ethereum-merge-usdd-stablecoin-outlook. The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "CoinDesk 官方视频记录（JWPlayer media 3jCRLgFk，pubdate 1659967076）将同名采访发布时间记为 2022-08-08T13:57:56Z。时长 15:05 来自 CoinDesk 官方 YouTube 列表（JW 时长 904 秒）。官方页面：https://www.coindesk.com/video/tron-founder-justin-sun-on-ethereum-merge-usdd-stablecoin-outlook。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "MIDJVPQkKCw",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Tron Founder Justin Sun on Stablecoins in Wake of Terra Collapse",
+      "channel": "CoinDesk",
+      "channelUrl": "https://www.youtube.com/@CoinDesk",
+      "platform": "youtube",
+      "date": "2022-05-20",
+      "uploadDate": "2022-05-20",
+      "dateKind": "event",
+      "year": 2022,
+      "durationSec": 1171,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "CoinDesk’s official video record (JWPlayer media mFOmcQuX, pubdate 1653055800) publishes this same-titled interview at 2022-05-20T14:10:00Z. Duration 19:31 comes from the official CoinDesk YouTube listing (JW duration 1170s). Official page: https://www.coindesk.com/video/tron-founder-justin-sun-on-stablecoins-in-wake-of-terra-collapse-2. The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "CoinDesk 官方视频记录（JWPlayer media mFOmcQuX，pubdate 1653055800）将同名采访发布时间记为 2022-05-20T14:10:00Z。时长 19:31 来自 CoinDesk 官方 YouTube 列表（JW 时长 1170 秒）。官方页面：https://www.coindesk.com/video/tron-founder-justin-sun-on-stablecoins-in-wake-of-terra-collapse-2。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "X6W4rcw-Gns",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "The Future of Crypto and Defi with Justin Sun, Founder and CEO of Tron",
+      "channel": "The Wolf Of All Streets",
+      "channelUrl": "https://www.youtube.com/@ScottMelker",
+      "platform": "youtube",
+      "date": "2021-01-19",
+      "uploadDate": "2021-01-19",
+      "dateKind": "event",
+      "year": 2021,
+      "durationSec": 4330,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The official Wolf Of All Streets podcast RSS (https://feeds.megaphone.fm/wolfofallstreets) lists “The Future of Crypto and Defi with Justin Sun, Founder and CEO of Tron” with pubDate 2021-01-19 (duration 4329 seconds). The official host YouTube listing duration is 4330 seconds. The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "The Wolf Of All Streets 官方播客 RSS（https://feeds.megaphone.fm/wolfofallstreets）将《The Future of Crypto and Defi with Justin Sun, Founder and CEO of Tron》的发布日记为 2021-01-19（时长 4329 秒）。官方 YouTube 列表时长为 4330 秒。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "ZxNTs3XsldU",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Link the Future: BitTorrent X Product Release - 2020 TRON Ecosystem Virtual Conference [Part 4]",
+      "channel": "TRON DAO",
+      "channelUrl": "https://www.youtube.com/@TRONDAOofficial",
+      "platform": "youtube",
+      "date": "2020-12-16",
+      "uploadDate": "2020-12-16",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 10856,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official BitTorrent / TRON “Link the Future” conference announcements date the 2020 TRON Ecosystem Virtual Conference / BitTorrent X product release to 16 December 2020. The YouTube upload day still needs a check.",
+        "zh": "BitTorrent／波场「Link the Future」大会的官方通告，将 2020 年波场生态线上大会／BitTorrent X 产品发布记为 2020 年 12 月 16 日。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "qqyTZ5fQhmI",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Link the Future: BitTorrent X Product Release - 2020 TRON Ecosystem Virtual Conference [Part 3]",
+      "channel": "TRON DAO",
+      "channelUrl": "https://www.youtube.com/@TRONDAOofficial",
+      "platform": "youtube",
+      "date": "2020-12-16",
+      "uploadDate": "2020-12-16",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 7472,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official BitTorrent / TRON “Link the Future” conference announcements date the 2020 TRON Ecosystem Virtual Conference / BitTorrent X product release to 16 December 2020. The YouTube upload day still needs a check.",
+        "zh": "BitTorrent／波场「Link the Future」大会的官方通告，将 2020 年波场生态线上大会／BitTorrent X 产品发布记为 2020 年 12 月 16 日。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "4hhVXrPPP9w",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Link the Future: BitTorrent X Product Release - 2020 TRON Ecosystem Virtual Conference [Part 2]",
+      "channel": "TRON DAO",
+      "channelUrl": "https://www.youtube.com/@TRONDAOofficial",
+      "platform": "youtube",
+      "date": "2020-12-16",
+      "uploadDate": "2020-12-16",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 2285,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official BitTorrent / TRON “Link the Future” conference announcements date the 2020 TRON Ecosystem Virtual Conference / BitTorrent X product release to 16 December 2020. The YouTube upload day still needs a check.",
+        "zh": "BitTorrent／波场「Link the Future」大会的官方通告，将 2020 年波场生态线上大会／BitTorrent X 产品发布记为 2020 年 12 月 16 日。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "ec09b5h9l0g",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Link the Future: BitTorrent X Product Release - 2020 TRON Ecosystem Virtual Conference [Part 1]",
+      "channel": "TRON DAO",
+      "channelUrl": "https://www.youtube.com/@TRONDAOofficial",
+      "platform": "youtube",
+      "date": "2020-12-16",
+      "uploadDate": "2020-12-16",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 8989,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Official BitTorrent / TRON “Link the Future” conference announcements date the 2020 TRON Ecosystem Virtual Conference / BitTorrent X product release to 16 December 2020. The YouTube upload day still needs a check.",
+        "zh": "BitTorrent／波场「Link the Future」大会的官方通告，将 2020 年波场生态线上大会／BitTorrent X 产品发布记为 2020 年 12 月 16 日。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "ZaUj3AOVpZg",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "A Conversation with Justin Sun, CEO of BitTorrent & Founder of TRON | The Scoop",
+      "channel": "The Block",
+      "channelUrl": "https://www.youtube.com/@theblockcrypto",
+      "platform": "youtube",
+      "date": "2020-08-20",
+      "uploadDate": "2020-08-20",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 3762,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The Block’s official Scoop episode page “Justin Sun, Founder, Tron” (episode 69, https://www.theblock.co/podcasts/the-scoop/2020-08-20-justin-sun-founder-tron-75673) is dated 20 August 2020 and describes this conversation (then CEO of BitTorrent and founder of TRON). Duration 1:02:42 comes from The Block’s official YouTube listing. The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "The Block 官方 Scoop 单集页《Justin Sun, Founder, Tron》（第 69 集，https://www.theblock.co/podcasts/the-scoop/2020-08-20-justin-sun-founder-tron-75673）日期为 2020-08-20，内容对应这次对话（时任 BitTorrent CEO、TRON 创始人）。时长 1:02:42 来自 The Block 官方 YouTube 列表。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "vjbToTLfF94",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "JustSwap Officially launched on TRON Blockchain w/ Justin Sun",
+      "channel": "TRON DAO",
+      "channelUrl": "https://www.youtube.com/@TRONDAOofficial",
+      "platform": "youtube",
+      "date": "2020-08-18",
+      "uploadDate": "2020-08-18",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 5933,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "TRON’s official milestone list (tron.network/about) dates the JustSwap launch to 18 August 2020. This official livestream is titled as that launch with Justin Sun. The YouTube upload day still needs a check.",
+        "zh": "波场官方里程碑（tron.network/about）将 JustSwap 上线记为 2020 年 8 月 18 日。这条官方直播标题写明由孙宇晨出席的上线活动。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "adRMa12izKs",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "The 2nd Anniversary of Independence DayAdvance Towards Great Voyage: TRON 4.0",
+      "channel": "TRON DAO",
+      "channelUrl": "https://www.youtube.com/@TRONDAOofficial",
+      "platform": "youtube",
+      "date": "2020-06-25",
+      "uploadDate": "2020-06-25",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 2917,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The title ties this official conference to the second Independence Day / TRON 4.0 “Great Voyage” period. TRON Independence Day is 25 June (official milestone). The exact session clock time and YouTube upload day still need a check.",
+        "zh": "标题把这场官方大会对应到独立日两周年／TRON 4.0「伟大航程」期间。波场独立日为 6 月 25 日（官方里程碑）。具体场次时刻和 YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "PNRkToKZkUo",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Global online conference Great Voyage: TRON 4.0",
+      "channel": "TRON DAO",
+      "channelUrl": "https://www.youtube.com/@TRONDAOofficial",
+      "platform": "youtube",
+      "date": "2020-06-25",
+      "uploadDate": "2020-06-25",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 28545,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The title ties this official conference to the second Independence Day / TRON 4.0 “Great Voyage” period. TRON Independence Day is 25 June (official milestone). The exact session clock time and YouTube upload day still need a check.",
+        "zh": "标题把这场官方大会对应到独立日两周年／TRON 4.0「伟大航程」期间。波场独立日为 6 月 25 日（官方里程碑）。具体场次时刻和 YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "jVkzfp1bVFo",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Crypto’s East-West Divide with Tron Founder Justin Sun",
+      "channel": "Messari",
+      "channelUrl": "https://www.youtube.com/@Messari",
+      "platform": "youtube",
+      "date": "2020-02-06",
+      "uploadDate": "2020-02-06",
+      "dateKind": "event",
+      "year": 2020,
+      "durationSec": 3297,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "Messari’s official Unqualified Opinions RSS (https://feeds.megaphone.fm/unqualifiedopinions) lists “Crypto’s East-West Divide with Tron Founder Justin Sun” with pubDate 2020-02-06 (audio duration 56:22). Duration 54:57 comes from Messari’s official YouTube listing. The YouTube upload day still needs a check, because a bot wall blocked individual watch-page metadata in this pass.",
+        "zh": "Messari 官方 Unqualified Opinions RSS（https://feeds.megaphone.fm/unqualifiedopinions）将《Crypto’s East-West Divide with Tron Founder Justin Sun》的发布日记为 2020-02-06（音频时长 56:22）。时长 54:57 来自 Messari 官方 YouTube 列表。由于本次遇到 YouTube 机器人验证，上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "p5xQwwr3Qfg",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Inside the Hype Machine: In Conversation with Justin Sun | Consensus 2019",
+      "channel": "CoinDesk",
+      "channelUrl": "https://www.youtube.com/@CoinDesk",
+      "platform": "youtube",
+      "date": "2019-05-15",
+      "uploadDate": "2019-05-15",
+      "dateKind": "event",
+      "year": 2019,
+      "durationSec": 1445,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "CoinDesk’s Consensus 2019 in New York ran 13–15 May 2019. Contemporary agenda reports scheduled Justin Sun’s “Inside the Hype Machine” conversation for Wednesday, 15 May 2019, 4:00–4:30 p.m. The official CoinDesk upload is 24 minutes, which matches that slot. The YouTube upload day still needs a check.",
+        "zh": "CoinDesk 的 Consensus 2019 于 2019 年 5 月 13–15 日在纽约举行。当时的议程报道把孙宇晨的 “Inside the Hype Machine” 对谈排在 2019 年 5 月 15 日周三下午 4:00–4:30。官方 CoinDesk 上传时长 24 分钟，与该时段相符。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "DUhBTrqrXro",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "niTROn 2019 - Justin Sun Keynote Speech",
+      "channel": "TRON DAO",
+      "channelUrl": "https://www.youtube.com/@TRONDAOofficial",
+      "platform": "youtube",
+      "date": "2019-01-17",
+      "uploadDate": "2019-01-17",
+      "dateKind": "event",
+      "year": 2019,
+      "durationSec": 1469,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "TRON’s official milestone list (tron.network/about) dates niTROn SUMMIT 2019 in San Francisco to 17 January 2019. This is the official TRON DAO upload of Justin Sun’s keynote. The YouTube upload day still needs a check.",
+        "zh": "波场官方里程碑（tron.network/about）将 2019 年旧金山 niTROn 峰会记为 2019 年 1 月 17 日。这是 TRON DAO 官方上传的孙宇晨主题演讲。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "bouK28WzVLw",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "TRON Virtual Machine Launch Event",
+      "channel": "TRON DAO",
+      "channelUrl": "https://www.youtube.com/@TRONDAOofficial",
+      "platform": "youtube",
+      "date": "2018-08-30",
+      "uploadDate": "2018-08-30",
+      "dateKind": "event",
+      "year": 2018,
+      "durationSec": 7273,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "TRON’s official milestone list (tron.network/about) dates the official launch of the TRON Virtual Machine to 30 August 2018. The YouTube upload day still needs a check.",
+        "zh": "波场官方里程碑（tron.network/about）将 TRON 虚拟机正式上线记为 2018 年 8 月 30 日。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "aDvj6_eLXtM",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "TRON Independence Day    Mainnet is officially launched",
+      "channel": "TRON DAO",
+      "channelUrl": "https://www.youtube.com/@TRONDAOofficial",
+      "platform": "youtube",
+      "date": "2018-06-25",
+      "uploadDate": "2018-06-25",
+      "dateKind": "event",
+      "year": 2018,
+      "durationSec": 41396,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "TRON’s official milestone list (tron.network/about) dates Independence Day / the genesis block to 25 June 2018. This official TRON DAO livestream is titled as that event. The YouTube upload day still needs a check.",
+        "zh": "波场官方里程碑（tron.network/about）将独立日／创世块记为 2018 年 6 月 25 日。这条 TRON DAO 官方直播的标题对应那场活动。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "EJo7bCXgzao",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "TRON will officially launch the mainnet at 11:00am, May 31, 2018 (UTC+8)！",
+      "channel": "TRON DAO",
+      "channelUrl": "https://www.youtube.com/@TRONDAOofficial",
+      "platform": "youtube",
+      "date": "2018-05-31",
+      "uploadDate": "2018-05-31",
+      "dateKind": "event",
+      "year": 2018,
+      "durationSec": 4508,
+      "topics": [],
+      "format": "conference",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "TRON’s official milestone list (tron.network/about) dates MainNet launch to 31 May 2018. This official TRON DAO stream is titled with that date (11:00, UTC+8). The YouTube upload day still needs a check.",
+        "zh": "波场官方里程碑（tron.network/about）将主网启动记为 2018 年 5 月 31 日。这条官方直播标题写明了该日期（北京时间 11:00）。YouTube 上传日仍需核对。"
+      },
+      "chapters": [],
       "verifiedOn": "2026-12-01"
     }
   ]

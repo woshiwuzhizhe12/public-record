@@ -70,3 +70,13 @@ These files are small square crops stored in this repository for the letter-rail
 - Credit: https://www.flickr.com/photos/23038560@N07/51862518048/
 - License: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
 - The file here is a tighter square crop of the face from that photograph. The crop remains in the public domain under CC0.
+
+## Justin Sun — `justin-sun.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:Head_of_the_Grenadian_Delegation_to_the_12th_World_Trade_Organization_Ministerial_Conference_Justin_Sun.jpg
+- Photographer: Jessica Genoud / World Trade Organization
+- Credit: https://www.flickr.com/photos/world_trade_organization/52142282732/
+- License: CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+- Date: 12 June 2022, WTO Ministerial Conference 12.
+- The file here is a tighter square crop of the face and upper shoulders from that photograph. This crop is shared under the same license.
+- WTO photographs may be reproduced with attribution to the WTO; the WTO asks to be informed when its photos are used.
