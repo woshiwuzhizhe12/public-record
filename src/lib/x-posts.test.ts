@@ -465,6 +465,82 @@ describe("on-demand year files", () => {
     assert.equal(index.accounts.some((account) => account.slug === "justin-sun"), false);
     assert.equal(index.accounts.some((account) => account.handle === "justinsuntron"), false);
   });
+
+  it("adds Peter Thiel’s official catalogue without an X snapshot", () => {
+    const catalogue = readJson(new URL("../data/catalogue.json", import.meta.url)) as {
+      verifiedOn: string;
+      people: Array<{
+        slug: string;
+        name: string;
+        nameZh: string;
+        active: boolean;
+        letter: { en: string; zh: string };
+        headline: { en: string[]; zh: string[] };
+      }>;
+      videos: Array<{
+        id: string;
+        person?: string;
+        people?: string[];
+        title?: string;
+        titleZh?: string;
+        sourceKind?: string;
+        platform?: string;
+        chapters?: unknown[];
+        durationSec?: number;
+        date?: string;
+        verifiedOn?: string;
+        channel?: string;
+      }>;
+    };
+    assert.equal(catalogue.verifiedOn, "2026-11-25");
+    const thiel = catalogue.people.find((person) => person.slug === "peter-thiel");
+    assert.equal(thiel?.name, "Peter Thiel");
+    assert.equal(thiel?.nameZh, "彼得·蒂尔");
+    assert.equal(thiel?.nameZh.includes("泰"), false);
+    assert.equal(thiel?.active, true);
+    assert.deepEqual(thiel?.letter, { en: "P", zh: "P" });
+    assert.equal(thiel?.headline.zh[0], "彼得·蒂尔，");
+    assert.equal(catalogue.people.filter((person) => person.slug === "peter-thiel").length, 1);
+
+    const ids = catalogue.videos.map((video) => video.id);
+    assert.equal(ids.length, new Set(ids).size);
+    const visible = catalogue.videos.filter((video) => video.person === "peter-thiel" || video.people?.includes("peter-thiel"));
+    assert.equal(visible.length, 71);
+    const owned = visible.filter((video) => video.person === "peter-thiel");
+    assert.equal(owned.length, 70);
+    assert.equal(owned.every((video) => video.sourceKind === "original"), true);
+    assert.equal(owned.every((video) => video.platform === "youtube"), true);
+    assert.equal(owned.every((video) => Array.isArray(video.chapters) && video.chapters.length === 0), true);
+    assert.equal(owned.every((video) => video.titleZh === undefined), true);
+    assert.equal(owned.every((video) => video.verifiedOn === "2026-12-01"), true);
+    assert.equal(owned.some((video) => video.id === "H9Bdv3t5VtQ" && video.date === "2026-10-22" && video.durationSec === 3468), true);
+    assert.equal(owned.some((video) => video.id === "e-X8D1gOU1E" && video.date === "1999-10-20" && video.durationSec === 3665), true);
+
+    const jre = catalogue.videos.find((video) => video.id === "klRb0_BAX9g");
+    assert.equal(jre?.person, "joe-rogan");
+    assert.equal(jre?.title, "Joe Rogan Experience #2190 - Peter Thiel");
+    assert.equal(jre?.date, "2024-08-16");
+    assert.equal(jre?.durationSec, 12634);
+    assert.equal(jre?.channel, "PowerfulJRE");
+    assert.equal(jre?.verifiedOn, "2026-11-25");
+    assert.deepEqual(jre?.people, ["joe-rogan", "peter-thiel"]);
+
+    for (const omitted of ["SYRunzR9fbk", "h67X_h-ycT0", "XJgwIgOLoyM", "k3rp4jXTYJU", "5fsUMoHZ1cY", "ko6K82pXcPA", "J2klGJRrjqw", "tyOblv9qJoQ"]) {
+      assert.equal(ids.includes(omitted), false);
+    }
+
+    const attribution = readFileSync(new URL("../../public/portraits/ATTRIBUTION.md", import.meta.url), "utf8");
+    assert.match(attribution, /Peter Thiel/);
+    assert.match(attribution, /Gage Skidmore/);
+    assert.match(attribution, /gageskidmore/);
+    assert.match(attribution, /CC BY-SA 3\.0/);
+    assert.match(attribution, /Peter_Thiel_by_Gage_Skidmore\.jpg/);
+    assert.equal(statSync(new URL("../../public/portraits/peter-thiel.jpg", import.meta.url)).size > 0, true);
+    assert.equal(existsSync(new URL("../../public/x-posts/peterthiel", import.meta.url)), false);
+    const index = readJson(indexUrl) as { accounts: Array<{ slug: string; handle?: string | null; userId?: string | null; followers?: number; tweetCount?: number }> };
+    assert.equal(index.accounts.some((account) => account.slug === "peter-thiel"), false);
+    assert.equal(index.accounts.some((account) => account.handle === "peterthiel"), false);
+  });
 });
 
 describe("post filters", () => {

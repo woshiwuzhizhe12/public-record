@@ -80,3 +80,13 @@ These files are small square crops stored in this repository for the letter-rail
 - Date: 12 June 2022, WTO Ministerial Conference 12.
 - The file here is a tighter square crop of the face and upper shoulders from that photograph. This crop is shared under the same license.
 - WTO photographs may be reproduced with attribution to the WTO; the WTO asks to be informed when its photos are used.
+
+## Peter Thiel — `peter-thiel.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:Peter_Thiel_by_Gage_Skidmore.jpg
+- Photographer: Gage Skidmore
+- Credit / Flickr: https://www.flickr.com/people/gageskidmore/
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Date: 9 February 2022, Scottsdale, Arizona
+- The file here is a tighter square crop of the face and upper shoulders from that photograph. This crop is shared under the same license.
+- Attribution to Gage Skidmore is required when the photograph is used off Wikimedia.
