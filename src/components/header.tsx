@@ -40,6 +40,7 @@ function HeaderBar() {
   const onPosts = pathname === "/" && search.get("view") === "posts";
   const onVideos = (pathname === "/" || pathname.startsWith("/v/")) && !onPosts;
   const onTimeline = pathname.startsWith("/timeline");
+  const onHighViews = pathname.startsWith("/high-views");
   const onAbout = pathname.startsWith("/about");
 
   return (
@@ -63,6 +64,9 @@ function HeaderBar() {
           </NavLink>
           <NavLink href={scopeTimeline(scope)} active={onTimeline}>
             {t.timeline}
+          </NavLink>
+          <NavLink href="/high-views" active={onHighViews}>
+            {t.highViews}
           </NavLink>
           <NavLink href="/about" active={onAbout}>
             {t.about}

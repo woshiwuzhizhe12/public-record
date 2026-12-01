@@ -123,6 +123,18 @@ const copy = {
     xLikes: "likes",
     xReplyNoun: "replies",
     xReposts: "reposts",
+    xViews: "views",
+    highViews: "High views",
+    highViewsTitle: "High-view posts",
+    highViewsLede:
+      "A public snapshot of official posts already saved for people and companies in this file, ranked by the saved X view count (impression_count), not by likes. It is not a complete archive and not a live feed. Counts are from the snapshot and will not update until this static file is rebuilt.",
+    highViewsNote:
+      "Musk’s archive is still being filled, so this list can change as more official posts are saved. Some of these posts are not yet on that person’s X tab. Other accounts in this file only have a short recent slice, so older high-view posts may be missing. Opening a post leaves this site. A preview, when it loads, stays on X.",
+    highViewsByViews: "Most views",
+    highViewsAccounts: "Accounts",
+    highViewsEmpty: "No saved posts in this collection match.",
+    highViewsLoading: "Loading saved posts…",
+    highViewsLoadError: "This collection could not be loaded from this site.",
     timelineTitle: "Timeline",
     timelineLede: "The same file, ordered by the year used on each card.",
     notFound: "That video is not in this file.",
@@ -197,6 +209,7 @@ const copy = {
         paragraphs: [
           "Person and company files can also list official public posts from X. The list is a public snapshot stored with this site and loaded from static files, not a complete history and not a live feed. The browser does not call X. Elon Musk’s account has more than a hundred thousand posts; the snapshot is still being filled, and the page shows how many are saved next to that official count. Jensen Huang’s export has no further page, and it is still a snapshot. Steve Jobs, Zhang Yiming, and Charlie Munger have no official X account, so their files say so and do not invent one. Naval Ravikant and Warren Buffett are not confirmed in this snapshot, so their files do not list a handle or posts. Lex Fridman’s official account is https://x.com/lexfridman. Posts have not been collected, so this snapshot does not list that account or any posts. Justin Sun’s official account is https://x.com/justinsuntron. Posts have not been collected, so this snapshot does not list that account or any posts. Peter Thiel’s official account is https://x.com/peterthiel. Posts have not been collected, so this snapshot does not list that account or any posts. Apple’s official account is listed, and as of the snapshot it had not posted.",
           "Each post links to the original on X. This site does not re-host the videos or images. A preview, when one is shown, is loaded from X. Retweets are left out. Replies and quote posts are included. Posts are split by account and year so the Musk file can keep growing. Replacing the snapshot means replacing those static files. The site does not scrape X from the browser.",
+          "Posts in this snapshot with a very high saved view count are also listed together on the High-view posts page (/high-views).",
         ],
       },
       {
@@ -319,6 +332,18 @@ const copy = {
     xLikes: "次喜欢",
     xReplyNoun: "条回复",
     xReposts: "次转发",
+    xViews: "次阅读",
+    highViews: "高阅读量",
+    highViewsTitle: "高阅读量帖子",
+    highViewsLede:
+      "这是一份公开快照，收录本档案中已经保存的人物与公司官方帖子，按保存的 X 阅读量（impression_count）排列，不是按喜欢数。它不是完整档案，也不是实时动态。阅读量取自这份快照，在静态文件重新生成之前不会更新。",
+    highViewsNote:
+      "马斯克的档案仍在补齐，所以随着更多官方帖子被保存，这份名单可能会变化。其中有些帖子还没有出现在该人物的 X 帖子页。本站其他账号目前只有近期的一小段，更早的高阅读量帖子可能还不在这里。打开帖子会离开本站。预览图仍由 X 托管。",
+    highViewsByViews: "阅读量最高",
+    highViewsAccounts: "账号",
+    highViewsEmpty: "这份集合里没有符合条件的帖子。",
+    highViewsLoading: "正在读取已保存的帖子…",
+    highViewsLoadError: "这份集合无法从本站读取。",
     timelineTitle: "时间线",
     timelineLede: "同一份档案，按卡片上使用的年份排列。",
     notFound: "这份档案里没有这条视频。",
@@ -393,6 +418,7 @@ const copy = {
         paragraphs: [
           "人物和公司档案也可以列出 X 上的官方公开帖子。这份列表存在本站的静态文件里，由页面按需读取，不是全部历史，也不是实时动态。浏览器不会去请求 X。仅埃隆·马斯克的账号就超过十万条；这份快照仍在补齐，页面会把已保存的条数和官方公开总数放在一起。黄仁勋的导出没有下一页，但仍然只是快照。乔布斯、张一鸣和查理·芒格没有官方 X 账号，档案会直接写明，不会编造。纳瓦尔和巴菲特的官方账号在这份快照里尚未核实，所以不列出用户名，也不收录帖子。莱克斯·弗里德曼的官方账号是 https://x.com/lexfridman。帖子尚未采集，所以这份快照不列出该账号，也不收录帖子。孙宇晨的官方账号是 https://x.com/justinsuntron。帖子尚未采集，所以这份快照不列出该账号，也不收录帖子。彼得·蒂尔的官方账号是 https://x.com/peterthiel。帖子尚未采集，所以这份快照不列出该账号，也不收录帖子。苹果的官方账号有收录，截至这份快照，该账号还没有发过帖。",
           "每条帖子都链到 X 上的原文。本站不转存视频或图片。若显示预览，图片来自 X。转帖不收录。回复和引用帖收录。帖子按账号和年份拆开，马斯克的档案才能继续变大。更新快照是更换这些静态文件，不是在浏览器里抓取 X。",
+          "这份快照里阅读量很高的帖子，也集中列在高阅读量帖子页（/high-views）。",
         ],
       },
       {
