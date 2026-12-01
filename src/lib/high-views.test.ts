@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { describe, it } from "node:test";
 import {
   HIGH_VIEW_GLOBAL_MIN,
+  HIGH_VIEW_MIN_VISIBLE_CHARS,
   HIGH_VIEW_OTHER_ACCOUNT_MIN,
   HIGH_VIEW_RULE,
   compareHighViews,
@@ -12,9 +13,13 @@ import {
   highViewsUrl,
   loadHighViews,
   meetsHighViewThreshold,
+  meetsLongformRule,
   parseHighViewSort,
+  qualifiesForHighViews,
   selectedHighViewAccount,
   sortHighViews,
+  visibleCharCount,
+  visiblePostText,
   type HighViewPost,
 } from "./high-views.ts";
 
@@ -63,26 +68,53 @@ function post(partial: Partial<HighViewPost> & Pick<HighViewPost, "id" | "create
 }
 
 describe("high-view threshold", () => {
-  it("keeps 100 million for Musk and 50 million for every other official account", () => {
-    assert.equal(HIGH_VIEW_GLOBAL_MIN, 100_000_000);
-    assert.equal(HIGH_VIEW_OTHER_ACCOUNT_MIN, 50_000_000);
-    assert.match(HIGH_VIEW_RULE, /100000000/);
-    assert.match(HIGH_VIEW_RULE, /50000000/);
+  it("keeps 10 million for Musk and 3 million for every other official account, after 500 visible characters", () => {
+    assert.equal(HIGH_VIEW_GLOBAL_MIN, 10_000_000);
+    assert.equal(HIGH_VIEW_OTHER_ACCOUNT_MIN, 3_000_000);
+    assert.equal(HIGH_VIEW_MIN_VISIBLE_CHARS, 500);
+    assert.match(HIGH_VIEW_RULE, /10000000/);
+    assert.match(HIGH_VIEW_RULE, /3000000/);
+    assert.match(HIGH_VIEW_RULE, /500/);
     assert.match(HIGH_VIEW_RULE, /elonmusk/);
+    assert.equal(HIGH_VIEW_RULE.includes("100000000"), false);
+    assert.equal(HIGH_VIEW_RULE.includes("50000000"), false);
 
-    assert.equal(meetsHighViewThreshold(100_000_000, "elonmusk"), true);
-    assert.equal(meetsHighViewThreshold(99_999_999, "elonmusk"), false);
-    assert.equal(meetsHighViewThreshold(50_000_000, "elonmusk"), false);
+    assert.equal(meetsHighViewThreshold(10_000_000, "elonmusk"), true);
+    assert.equal(meetsHighViewThreshold(9_999_999, "elonmusk"), false);
+    assert.equal(meetsHighViewThreshold(3_000_000, "elonmusk"), false);
     assert.equal(meetsHighViewThreshold(0, "elonmusk"), false);
     assert.equal(meetsHighViewThreshold(null, "elonmusk"), false);
     assert.equal(meetsHighViewThreshold(undefined, "elonmusk"), false);
     assert.equal(meetsHighViewThreshold(Number.NaN, "elonmusk"), false);
 
-    assert.equal(meetsHighViewThreshold(9_870_177, "Tesla"), false);
-    assert.equal(meetsHighViewThreshold(49_999_999, "JensenHuang"), false);
-    assert.equal(meetsHighViewThreshold(50_000_000, "JensenHuang"), true);
+    assert.equal(meetsHighViewThreshold(2_999_999, "Tesla"), false);
+    assert.equal(meetsHighViewThreshold(3_000_000, "Tesla"), true);
+    assert.equal(meetsHighViewThreshold(9_870_177, "Tesla"), true);
+    assert.equal(meetsHighViewThreshold(4_935_171, "SpaceX"), true);
     assert.equal(meetsHighViewThreshold(62_182_614, "JensenHuang"), true);
-    assert.equal(meetsHighViewThreshold(100_000_000, "JensenHuang"), true);
+    assert.equal(meetsHighViewThreshold(10_000_000, "JensenHuang"), true);
+
+    assert.equal(visiblePostText("A &amp; B", false), "A & B");
+    assert.equal(visibleCharCount("A &amp; B", false), 5);
+    assert.equal(visiblePostText("&#38;", false), "&");
+    assert.equal(visiblePostText("&#x26;", false), "&");
+    assert.equal(visiblePostText("a\n\n  b", false), "a b");
+    assert.equal(visibleCharCount("😂 https://t.co/IGqCXjryLV", false), 1);
+    assert.equal(visibleCharCount("https://t.co/8thYN2waCI", false), 0);
+    assert.equal(meetsLongformRule("😂 https://t.co/IGqCXjryLV", false), false);
+    assert.equal(meetsLongformRule("https://t.co/8thYN2waCI", false), false);
+    assert.equal(visiblePostText("@alice @bob see @cara later", true), "see @cara later");
+    assert.equal(visiblePostText("@alice @bob see @cara later", false).startsWith("@alice"), true);
+    assert.equal(visibleCharCount(`@someone ${"word ".repeat(120)}`, true) < visibleCharCount(`@someone ${"word ".repeat(120)}`, false), true);
+
+    const long = "字".repeat(500);
+    assert.equal(meetsLongformRule(long, false), true);
+    assert.equal(meetsLongformRule("字".repeat(499), false), false);
+    assert.equal(qualifiesForHighViews({ text: long, isReply: false, publicMetrics: { impression_count: 10_000_000 } }, "elonmusk"), true);
+    assert.equal(qualifiesForHighViews({ text: long, isReply: false, publicMetrics: { impression_count: 9_999_999 } }, "elonmusk"), false);
+    assert.equal(qualifiesForHighViews({ text: long, isReply: false, publicMetrics: { impression_count: 3_000_000 } }, "Tesla"), true);
+    assert.equal(qualifiesForHighViews({ text: "字".repeat(499), isReply: false, publicMetrics: { impression_count: 200_000_000 } }, "elonmusk"), false);
+    assert.equal(qualifiesForHighViews({ text: "😂 https://t.co/IGqCXjryLV", isReply: false, publicMetrics: { impression_count: 208_756_982 } }, "elonmusk"), false);
   });
 
   it("sorts by views, then time, then id, and can switch to newest", () => {
@@ -156,68 +188,114 @@ describe("high-view collection file", () => {
     fetchedAt: string;
     source: string;
     metric: string;
-    threshold: { globalMin: number; otherAccountMin: number; rule: string };
+    threshold: { globalMin: number; otherAccountMin: number; visibleCharsMin: number; rule: string };
     sort: string;
     count: number;
     posts: HighViewPost[];
   };
 
-  it("ships the slim snapshot, sorted by views, with Huang included", () => {
+  it("ships the 25 long-form posts, sorted by views, and leaves the short viral posts out", () => {
     assert.equal(file.collectionId, "high-views");
     assert.equal(file.metric, "publicMetrics.impression_count");
     assert.equal(file.sort, "impressions-desc");
     assert.equal(file.threshold.globalMin, HIGH_VIEW_GLOBAL_MIN);
     assert.equal(file.threshold.otherAccountMin, HIGH_VIEW_OTHER_ACCOUNT_MIN);
+    assert.equal(file.threshold.visibleCharsMin, HIGH_VIEW_MIN_VISIBLE_CHARS);
     assert.equal(file.threshold.rule, HIGH_VIEW_RULE);
     assert.match(file.source, /snapshot/i);
     assert.match(file.source, /not by likes/i);
+    assert.match(file.source, /unofficial/i);
     assert.equal(file.source.toLowerCase().includes("like_count"), false);
-    assert.equal(file.count, 109);
-    assert.equal(file.posts.length, 109);
+    assert.equal(file.count, 25);
+    assert.equal(file.posts.length, 25);
+
+    const expected = [
+      ["elonmusk", "2108604227643719745", 118_926_818, false],
+      ["elonmusk", "1840409051357696324", 104_387_113, false],
+      ["elonmusk", "1903556327290626165", 62_993_500, false],
+      ["elonmusk", "2018068911875346740", 62_363_022, false],
+      ["JensenHuang", "2122726005219737649", 62_182_614, false],
+      ["elonmusk", "1905731750275510312", 60_127_301, true],
+      ["elonmusk", "2031751255060885911", 47_900_936, false],
+      ["elonmusk", "2020640004628742577", 46_797_664, false],
+      ["elonmusk", "1992499020590108745", 40_607_169, false],
+      ["elonmusk", "2116039632743702637", 40_405_498, false],
+      ["elonmusk", "1888285166411321456", 34_976_792, false],
+      ["elonmusk", "2004956450599170300", 33_460_943, false],
+      ["elonmusk", "1983444317139333565", 24_817_811, false],
+      ["elonmusk", "2010804262419456311", 19_191_908, false],
+      ["elonmusk", "2006014310607167607", 17_555_281, false],
+      ["elonmusk", "1839193508713738265", 13_426_721, false],
+      ["elonmusk", "1986833400171577503", 12_458_662, true],
+      ["elonmusk", "2114063986744275011", 11_875_280, false],
+      ["JensenHuang", "2114773600574279837", 11_710_305, false],
+      ["JensenHuang", "2104499465055023424", 11_655_836, false],
+      ["elonmusk", "1954203294991028602", 10_522_625, false],
+      ["Tesla", "2124222447855743019", 9_870_177, false],
+      ["SpaceX", "2125637438710153247", 4_935_171, false],
+      ["JensenHuang", "2105348324484342238", 3_373_271, false],
+      ["JensenHuang", "2094173025881272408", 3_301_297, false],
+    ] as const;
 
     const handles = new Map<string, number>();
     for (const [index, item] of file.posts.entries()) {
+      const [handle, id, impressions, isReply] = expected[index];
       handles.set(item.handle, (handles.get(item.handle) ?? 0) + 1);
       assert.equal(item.rank, index + 1);
-      assert.equal(meetsHighViewThreshold(item.publicMetrics.impression_count, item.handle), true);
+      assert.equal(item.handle, handle);
+      assert.equal(item.id, id);
+      assert.equal(item.publicMetrics.impression_count, impressions);
+      assert.equal(item.isReply, isReply);
+      assert.equal(qualifiesForHighViews(item, item.handle), true);
+      assert.equal(visibleCharCount(item.text, item.isReply) >= HIGH_VIEW_MIN_VISIBLE_CHARS, true);
       assert.equal(item.url, `https://x.com/${item.handle}/status/${item.id}`);
-      assert.equal(item.isReply, false);
       for (const media of item.media) {
         assert.equal(media.previewUrl.startsWith("https://pbs.twimg.com/"), true);
       }
       if (index > 0) assert.equal(compareHighViews(file.posts[index - 1], item) <= 0, true);
     }
-    assert.equal(handles.get("elonmusk"), 107);
-    assert.equal(handles.get("JensenHuang"), 2);
-    assert.equal(handles.size, 2);
-    for (const forbidden of ["lexfridman", "justinsuntron", "peterthiel", "naval", "WarrenBuffett"]) {
+    assert.equal(handles.get("elonmusk"), 18);
+    assert.equal(handles.get("JensenHuang"), 5);
+    assert.equal(handles.get("Tesla"), 1);
+    assert.equal(handles.get("SpaceX"), 1);
+    assert.equal(handles.size, 4);
+    assert.equal(file.posts.filter((item) => item.isReply).length, 2);
+    for (const forbidden of ["lexfridman", "justinsuntron", "peterthiel", "naval", "WarrenBuffett", "nvidia", "LisaSu", "joerogan", "AMD"]) {
       assert.equal(handles.has(forbidden), false);
+    }
+    for (const dropped of ["1901209991253541221", "1909313772080255415", "2080643682408321103", "2125671356339499494"]) {
+      assert.equal(file.posts.some((item) => item.id === dropped), false);
     }
 
     const first = file.posts[0];
-    assert.equal(first.id, "1901209991253541221");
-    assert.equal(first.publicMetrics.impression_count, 208_756_982);
-    assert.equal(first.text, "😂 https://t.co/IGqCXjryLV");
+    assert.equal(first.text.startsWith("Dear Prime Minister Ambani,"), true);
     assert.equal(first.slug, "elon-musk");
     assert.equal(first.nameZh, "马斯克");
+    assert.equal(visibleCharCount(first.text, first.isReply), 564);
 
-    const huang = file.posts.filter((item) => item.handle === "JensenHuang");
-    assert.deepEqual(
-      huang.map((item) => [item.id, item.publicMetrics.impression_count, item.slug, item.nameZh]),
-      [
-        ["2080643682408321103", 69_509_075, "jensen-huang", "黄仁勋"],
-        ["2122726005219737649", 62_182_614, "jensen-huang", "黄仁勋"],
-      ],
-    );
-    assert.equal(huang[1].publicMetrics.like_count > first.publicMetrics.like_count, true);
-    assert.equal(huang[1].publicMetrics.impression_count < first.publicMetrics.impression_count, true);
+    const names = {
+      elonmusk: ["Elon Musk", "马斯克", "person", "elon-musk"],
+      JensenHuang: ["Jensen Huang", "黄仁勋", "person", "jensen-huang"],
+      Tesla: ["Tesla", "特斯拉", "company", "tesla"],
+      SpaceX: ["SpaceX", "太空探索技术公司", "company", "spacex"],
+    } as const;
+    for (const item of file.posts) {
+      const [name, nameZh, kind, slug] = names[item.handle as keyof typeof names];
+      assert.equal(item.name, name);
+      assert.equal(item.nameZh, nameZh);
+      assert.equal(item.kind, kind);
+      assert.equal(item.slug, slug);
+    }
 
     const live = liveIds();
     const missing = file.posts.filter((item) => !live.has(`${item.handle}\t${item.id}`));
     const present = file.posts.filter((item) => live.has(`${item.handle}\t${item.id}`));
-    assert.equal(missing.length, 57);
+    assert.deepEqual(
+      missing.map((item) => item.id),
+      ["1888285166411321456", "1983444317139333565", "1954203294991028602"],
+    );
     assert.equal(missing.every((item) => item.handle === "elonmusk" && item.inLiveSiteSnapshot === false), true);
-    assert.equal(present.length, 52);
+    assert.equal(present.length, 22);
     assert.equal(present.every((item) => item.inLiveSiteSnapshot === true), true);
   });
 
@@ -233,23 +311,46 @@ describe("high-view collection file", () => {
       return new Response(body, { status: 200, headers: { "content-type": "application/json" } });
     }, "/public-record");
     assert.deepEqual(requested, ["/public-record/x-posts/high-views.json"]);
-    assert.equal(loaded.posts.length, 109);
+    assert.equal(loaded.posts.length, 25);
     assert.equal(highViewsUrl("/public-record"), "/public-record/x-posts/high-views.json");
     assert.equal(highViewsUrl(""), "/x-posts/high-views.json");
 
     const source = readFileSync(new URL("./high-views.ts", import.meta.url), "utf8");
+    const rules = readFileSync(new URL("./high-view-rules.mjs", import.meta.url), "utf8");
     const script = readFileSync(new URL("../../scripts/build-high-views.mjs", import.meta.url), "utf8");
-    for (const text of [source, script]) {
+    const readme = readFileSync(new URL("../../README.md", import.meta.url), "utf8");
+    const copy = readFileSync(new URL("./i18n.tsx", import.meta.url), "utf8");
+    for (const text of [source, rules, script]) {
       assert.equal(text.includes("api.x.com"), false);
       assert.equal(text.includes("api.twitter.com"), false);
-      assert.equal(text.includes("100_000_000"), true);
-      assert.equal(text.includes("50_000_000"), true);
+      assert.equal(text.includes("100_000_000"), false);
+      assert.equal(text.includes("50_000_000"), false);
     }
+    assert.equal(rules.includes("10_000_000"), true);
+    assert.equal(rules.includes("3_000_000"), true);
+    assert.equal(script.includes("qualifiesForHighViews"), true);
+    assert.equal(script.includes("high-view-rules.mjs"), true);
+    assert.match(readme, /10,000,000/);
+    assert.match(readme, /3,000,000/);
+    assert.match(readme, /500 Unicode characters/);
+    assert.equal(readme.includes("100,000,000"), false);
+    assert.equal(readme.includes("50,000,000"), false);
+    assert.match(copy, /10,000,000/);
+    assert.match(copy, /3,000,000/);
+    assert.match(copy, /1,000 万/);
+    assert.match(copy, /300 万/);
+    assert.equal(copy.includes("100,000,000"), false);
+    assert.equal(copy.includes("50,000,000"), false);
 
     const musk = filterHighViews(loaded.posts, { kind: "person", slug: "elon-musk" });
-    assert.equal(musk.length, 107);
-    assert.equal(filterHighViews(loaded.posts, null).length, 109);
+    assert.equal(musk.length, 18);
+    assert.equal(filterHighViews(loaded.posts, { kind: "person", slug: "jensen-huang" }).length, 5);
+    assert.equal(filterHighViews(loaded.posts, { kind: "company", slug: "tesla" }).length, 1);
+    assert.equal(filterHighViews(loaded.posts, { kind: "company", slug: "spacex" }).length, 1);
+    assert.equal(filterHighViews(loaded.posts, null).length, 25);
     assert.equal(highViewAuthorHref(loaded.posts[0]), "/?person=elon-musk&view=posts");
+    assert.equal(highViewAuthorHref(loaded.posts.find((item) => item.handle === "Tesla")!), "/?company=tesla&view=posts");
+    assert.equal(highViewAuthorHref(loaded.posts.find((item) => item.handle === "SpaceX")!), "/?company=spacex&view=posts");
     assert.equal(highViewAuthorHref(loaded.posts[loaded.posts.length - 1]), "/?person=jensen-huang&view=posts");
     assert.equal(highViewsHref({}), "/high-views");
     assert.equal(highViewsHref({ sort: "newest", account: { kind: "person", slug: "jensen-huang" } }), "/high-views?sort=newest&person=jensen-huang");

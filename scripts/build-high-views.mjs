@@ -13,22 +13,29 @@
 // impression_count is greater or equal, so a positive view count is never
 // replaced by a smaller one. Likes are not used.
 //
-// Threshold, kept in lockstep with src/lib/high-views.ts:
-//   impression_count >= 100_000_000
-//   or the author is not @elonmusk and impression_count >= 50_000_000
-// A missing count, or 0, does not qualify.
+// A post is kept only when it is not a retweet and it passes the shared rule
+// in src/lib/high-view-rules.mjs:
+//   visible text >= 500 Unicode characters, after HTML unescape, stripping
+//   http(s) URLs, stripping leading @mentions on replies, and collapsing
+//   whitespace
+//   and impression_count >= 10_000_000
+//   or the author is not @elonmusk and impression_count >= 3_000_000
+// A missing count, or 0, does not qualify. Text that exists only in an image
+// or a video does not count. Replies stay when they clear both bars.
 
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  HIGH_VIEW_GLOBAL_MIN,
+  HIGH_VIEW_MIN_VISIBLE_CHARS,
+  HIGH_VIEW_OTHER_ACCOUNT_MIN,
+  HIGH_VIEW_RULE,
+  qualifiesForHighViews,
+} from "../src/lib/high-view-rules.mjs";
 
-const GLOBAL_MIN = 100_000_000;
-const OTHER_ACCOUNT_MIN = 50_000_000;
-const MUSK_HANDLE = "elonmusk";
-const RULE =
-  "Include an official, non-retweet post already in the saved snapshot if publicMetrics.impression_count >= 100000000, or if the author is not @elonmusk and impression_count >= 50000000.";
 const SOURCE =
-  "Public snapshot of official X accounts. Not a complete historical archive and not a live feed. Retweets excluded. Replies and quote posts included. Ranked by the saved X view count (publicMetrics.impression_count), not by likes. A post is included when impression_count is at least 100000000, or when the author is not @elonmusk and impression_count is at least 50000000. Counts stay as saved until this file is rebuilt.";
+  "Unofficial public snapshot of official X accounts. Not a complete historical archive and not a live feed. Retweets excluded. Replies and quote posts included when they qualify. Long posts only: after HTML unescape, stripping http(s) URLs, stripping leading @mentions on replies, and collapsing whitespace, the remaining text must be at least 500 Unicode characters. Text that exists only in an image or a video does not count. Ranked by the saved X view count (publicMetrics.impression_count), not by likes. A post is included when that count is at least 10000000, or when the author is not @elonmusk and the count is at least 3000000. Counts stay as saved until this file is rebuilt.";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const indexPath = join(root, "src/data/x-posts.json");
@@ -45,10 +52,11 @@ const COMPANY_NAMES = {
   tesla: { name: "Tesla", nameZh: "特斯拉" },
 };
 
-function meetsThreshold(impression, handle) {
-  if (typeof impression !== "number" || !Number.isFinite(impression) || impression <= 0) return false;
-  if (impression >= GLOBAL_MIN) return true;
-  return handle !== MUSK_HANDLE && impression >= OTHER_ACCOUNT_MIN;
+function isRetweet(raw) {
+  if (!raw || typeof raw !== "object") return false;
+  if (raw.isRetweet === true || raw.retweeted === true) return true;
+  const refs = raw.referenced_tweets ?? raw.referencedTweets;
+  return Array.isArray(refs) && refs.some((item) => item?.type === "retweeted");
 }
 
 function metricsOf(post) {
@@ -166,11 +174,12 @@ const liveIds = new Set();
 
 function consider(handle, raw, identity) {
   if (!accountsByHandle.has(handle)) return;
+  if (isRetweet(raw)) return;
   const post = postOf(raw);
   if (!post) return;
   const key = `${handle}\t${post.id}`;
   const accountIdentity = identityForAccount(accountsByHandle.get(handle), people);
-  const nextIdentity = identity ?? accountIdentity;
+  const nextIdentity = accountIdentity ?? identity;
   const prev = byKey.get(key);
   if (!prev) {
     byKey.set(key, { handle, post, identity: nextIdentity ?? accountIdentity });
@@ -234,7 +243,7 @@ for (const path of process.argv.slice(2)) {
 
 const selected = [];
 for (const row of byKey.values()) {
-  if (!meetsThreshold(row.post.publicMetrics.impression_count, row.handle)) continue;
+  if (!qualifiesForHighViews(row.post, row.handle)) continue;
   if (!row.identity?.slug || !row.identity.name || !row.identity.nameZh) {
     throw new Error(`Post ${row.handle}/${row.post.id} is missing an account name`);
   }
@@ -271,9 +280,10 @@ const file = {
   source: SOURCE,
   metric: "publicMetrics.impression_count",
   threshold: {
-    globalMin: GLOBAL_MIN,
-    otherAccountMin: OTHER_ACCOUNT_MIN,
-    rule: RULE,
+    globalMin: HIGH_VIEW_GLOBAL_MIN,
+    otherAccountMin: HIGH_VIEW_OTHER_ACCOUNT_MIN,
+    visibleCharsMin: HIGH_VIEW_MIN_VISIBLE_CHARS,
+    rule: HIGH_VIEW_RULE,
   },
   sort: "impressions-desc",
   count: posts.length,

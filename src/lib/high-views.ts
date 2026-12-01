@@ -1,17 +1,26 @@
 import type { XPost } from "../data/x-posts";
 
 /**
- * Saved X view count, not likes.
- * Include a post when impression_count >= 100,000,000, or when the author is
- * not @elonmusk and impression_count >= 50,000,000. A missing count or 0 does
- * not qualify. Keep these numbers in lockstep with scripts/build-high-views.mjs.
+ * Long-form rule, then the two-tier view rule. Both live in high-view-rules.mjs
+ * so scripts/build-high-views.mjs applies the same normalization.
+ * A post qualifies when visible text is at least 500 Unicode characters and
+ * impression_count >= 10,000,000, or the author is not @elonmusk and
+ * impression_count >= 3,000,000. Likes are not a substitute. A missing count
+ * or 0 does not qualify.
  */
-export const HIGH_VIEW_GLOBAL_MIN = 100_000_000;
-export const HIGH_VIEW_OTHER_ACCOUNT_MIN = 50_000_000;
-export const HIGH_VIEW_MUSK_HANDLE = "elonmusk";
-
-export const HIGH_VIEW_RULE =
-  "Include an official, non-retweet post already in the saved snapshot if publicMetrics.impression_count >= 100000000, or if the author is not @elonmusk and impression_count >= 50000000.";
+export {
+  HIGH_VIEW_GLOBAL_MIN,
+  HIGH_VIEW_MIN_VISIBLE_CHARS,
+  HIGH_VIEW_MUSK_HANDLE,
+  HIGH_VIEW_OTHER_ACCOUNT_MIN,
+  HIGH_VIEW_RULE,
+  htmlUnescape,
+  meetsHighViewThreshold,
+  meetsLongformRule,
+  qualifiesForHighViews,
+  visibleCharCount,
+  visiblePostText,
+} from "./high-view-rules.mjs";
 
 export type HighViewSort = "views" | "newest";
 
@@ -33,6 +42,7 @@ export type HighViewCollectionFile = {
   threshold: {
     globalMin: number;
     otherAccountMin: number;
+    visibleCharsMin: number;
     rule: string;
   };
   sort: "impressions-desc";
@@ -41,12 +51,6 @@ export type HighViewCollectionFile = {
 };
 
 const cache = new Map<string, Promise<HighViewCollectionFile>>();
-
-export function meetsHighViewThreshold(impression: number | null | undefined, handle: string): boolean {
-  if (typeof impression !== "number" || !Number.isFinite(impression) || impression <= 0) return false;
-  if (impression >= HIGH_VIEW_GLOBAL_MIN) return true;
-  return handle !== HIGH_VIEW_MUSK_HANDLE && impression >= HIGH_VIEW_OTHER_ACCOUNT_MIN;
-}
 
 export function parseHighViewSort(value: string | null | undefined): HighViewSort {
   return value === "newest" ? "newest" : "views";
