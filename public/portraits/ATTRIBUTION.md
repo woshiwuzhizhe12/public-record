@@ -62,3 +62,11 @@ These files are small square crops stored in this repository for the letter-rail
 - Credit: Official White House photograph — https://www.whitehouse.gov/photos-and-video/video/2011/02/16/2010-presidential-medal-freedom-recipient-warren-buffett
 - License: Public domain (work of the United States government)
 - The file here is that Commons crop, stored at the letter-rail size.
+
+## Lex Fridman — `lex-fridman.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:Lex_Fridman_teaching_at_MIT_in_2018.png
+- Photographer: lexfridman
+- Credit: https://www.flickr.com/photos/23038560@N07/51862518048/
+- License: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+- The file here is a tighter square crop of the face from that photograph. The crop remains in the public domain under CC0.
