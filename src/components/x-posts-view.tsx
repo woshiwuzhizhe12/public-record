@@ -13,14 +13,13 @@ import {
   fillTemplate,
   filterPosts,
   formatCount,
-  formatXTimestamp,
   isNearComplete,
-  linkifyPost,
   parsePostFilter,
   snapshotDay,
   type PostKindFilter,
 } from "@/lib/x-posts";
 import { Button } from "@/components/ui/button";
+import { XPostRow } from "@/components/x-post-row";
 import { cn } from "cn";
 
 export function XPostsPanel({ scope, displayName }: { scope: BrowseScope; displayName: string }) {
@@ -174,7 +173,7 @@ export function XPostsPanel({ scope, displayName }: { scope: BrowseScope; displa
         <>
           <ul className="mt-2 divide-y divide-border border-b border-border">
             {shown.map((post) => (
-              <PostRow key={post.id} post={post} lang={lang} />
+              <XPostRow key={post.id} post={post} />
             ))}
           </ul>
           {filtered.length > shown.length ? (
@@ -235,86 +234,6 @@ function FilterLink({ href, active, label, count }: { href: string; active: bool
       <span className={cn("tabular-nums", active ? "text-background/70" : "text-muted-foreground")}>{count}</span>
     </Link>
   );
-}
-
-function PostRow({ post, lang }: { post: XPost; lang: "en" | "zh" }) {
-  const { t } = useI18n();
-  const metrics = [
-    [post.publicMetrics.like_count, t.xLikes],
-    [post.publicMetrics.reply_count, t.xReplyNoun],
-    [post.publicMetrics.retweet_count, t.xReposts],
-  ] as const;
-  return (
-    <li className="py-5">
-      <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
-        <a href={post.url} target="_blank" rel="noreferrer" className="hover:text-foreground hover:underline">
-          <time dateTime={post.createdAt}>{formatXTimestamp(post.createdAt, lang)}</time>
-        </a>
-        {post.isReply ? <Mark>{t.xReply}</Mark> : null}
-        {post.isQuote ? <Mark>{t.xQuote}</Mark> : null}
-      </div>
-      <p className="mt-2 text-[15.5px] leading-7 break-words whitespace-pre-wrap">
-        {linkifyPost(post.text).map((part, index) =>
-          part.kind === "text" ? (
-            <span key={index}>{part.value}</span>
-          ) : (
-            <a key={index} href={part.href} target="_blank" rel="noreferrer" className="underline underline-offset-4">
-              {part.value}
-            </a>
-          ),
-        )}
-      </p>
-      <PostMedia post={post} />
-      <p className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-muted-foreground">
-        {metrics.map(([count, label]) => (
-          <span key={label}>
-            <span className="font-semibold text-foreground tabular-nums">{formatCount(count, lang)}</span> {label}
-          </span>
-        ))}
-        <a href={post.url} target="_blank" rel="noreferrer" className="font-semibold text-foreground underline underline-offset-4">
-          {t.xOpenPost}
-        </a>
-      </p>
-    </li>
-  );
-}
-
-function PostMedia({ post }: { post: XPost }) {
-  const { t } = useI18n();
-  const media = post.media.filter((item) => item.previewUrl.startsWith("https://pbs.twimg.com/"));
-  if (media.length === 0) return null;
-  return (
-    <div className={cn("mt-3 grid gap-2", media.length > 1 && "sm:grid-cols-2")}>
-      {media.map((item) => (
-        <a
-          key={item.previewUrl}
-          href={post.url}
-          target="_blank"
-          rel="noreferrer"
-          className="group relative block overflow-hidden rounded-lg bg-muted"
-        >
-          {/* Hotlinked from X. Do not optimize or re-host. */}
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={item.previewUrl}
-            alt={item.alt ?? ""}
-            loading="lazy"
-            className="max-h-80 w-full object-cover"
-            onError={(event) => event.currentTarget.parentElement?.classList.add("hidden")}
-          />
-          {item.type === "photo" ? null : (
-            <span className="absolute bottom-2 left-2 rounded-full bg-black/75 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-white uppercase">
-              {item.type === "video" ? t.xVideo : t.xGif}
-            </span>
-          )}
-        </a>
-      ))}
-    </div>
-  );
-}
-
-function Mark({ children }: { children: string }) {
-  return <span className="rounded-full border border-border px-2 py-0.5 text-[11px] font-semibold tracking-[0.12em] uppercase">{children}</span>;
 }
 
 function EmptyState({ title, body, href, action }: { title: string; body: string; href?: string; action?: string }) {
