@@ -541,6 +541,107 @@ describe("on-demand year files", () => {
     assert.equal(index.accounts.some((account) => account.slug === "peter-thiel"), false);
     assert.equal(index.accounts.some((account) => account.handle === "peterthiel"), false);
   });
+
+  it("adds Dan Koe’s official long-form catalogue without a portrait or an X snapshot", () => {
+    const catalogue = readJson(new URL("../data/catalogue.json", import.meta.url)) as {
+      verifiedOn: string;
+      people: Array<{
+        slug: string;
+        name: string;
+        nameZh: string;
+        active: boolean;
+        letter: { en: string; zh: string };
+        headline: { en: string[]; zh: string[] };
+        lede: { en: string; zh: string };
+      }>;
+      videos: Array<{
+        id: string;
+        person?: string;
+        people?: string[];
+        companies?: string[];
+        title?: string;
+        titleZh?: string;
+        sourceKind?: string;
+        platform?: string;
+        chapters?: unknown[];
+        durationSec?: number;
+        date?: string;
+        verifiedOn?: string;
+        channel?: string;
+        channelUrl?: string;
+        dateNote?: { en: string; zh: string } | null;
+      }>;
+    };
+    assert.equal(catalogue.verifiedOn, "2026-11-25");
+    const dan = catalogue.people.find((person) => person.slug === "dan-koe");
+    assert.equal(dan?.name, "Dan Koe");
+    assert.equal(dan?.nameZh, "丹·科");
+    assert.equal(dan?.active, true);
+    assert.deepEqual(dan?.letter, { en: "D", zh: "D" });
+    assert.equal(dan?.headline.en[0], "Dan Koe,");
+    assert.equal(dan?.headline.zh[0], "丹·科，");
+    assert.match(dan?.lede.en ?? "", /@DanKoeTalks/);
+    assert.match(dan?.lede.zh ?? "", /丹·科/);
+    assert.equal(catalogue.people.filter((person) => person.slug === "dan-koe").length, 1);
+
+    const ids = catalogue.videos.map((video) => video.id);
+    assert.equal(ids.length, new Set(ids).size);
+    const visible = catalogue.videos.filter((video) => video.person === "dan-koe" || video.people?.includes("dan-koe"));
+    assert.equal(visible.length, 191);
+    assert.equal(visible.every((video) => video.person === "dan-koe"), true);
+    assert.equal(visible.every((video) => video.sourceKind === "original"), true);
+    assert.equal(visible.every((video) => video.platform === "youtube"), true);
+    assert.equal(visible.every((video) => Array.isArray(video.chapters) && video.chapters.length === 0), true);
+    assert.equal(visible.every((video) => video.titleZh === undefined), true);
+    assert.equal(visible.every((video) => video.companies === undefined), true);
+    assert.equal(visible.every((video) => video.verifiedOn === "2026-12-03"), true);
+    const own = visible.filter((video) => video.channel === "Dan Koe");
+    const guest = visible.filter((video) => video.channel !== "Dan Koe");
+    assert.equal(own.length, 170);
+    assert.equal(guest.length, 21);
+    assert.equal(own.every((video) => video.channelUrl === "https://www.youtube.com/@DanKoeTalks"), true);
+    const dates = visible.map((video) => video.date ?? "").sort();
+    assert.equal(dates[0], "2021-03-26");
+    assert.equal(dates[dates.length - 1], "2026-11-10");
+    assert.equal(visible.some((video) => video.id === "zdshL1IcetU" && video.date === "2026-11-10" && video.durationSec === 1978), true);
+    assert.equal(visible.some((video) => video.id === "Ve3UikJp8NA" && video.date === "2021-03-26"), true);
+
+    const pending = [
+      ["t1yl1OUoJko", "2025-11-26", 8215],
+      ["3gPF4NGgqeU", "2025-02-14", 4123],
+      ["S6dvhMEWnDo", "2023-06-05", 3589],
+    ] as const;
+    for (const [id, date, durationSec] of pending) {
+      const video = visible.find((row) => row.id === id);
+      assert.equal(video?.date, date);
+      assert.equal(video?.durationSec, durationSec);
+      assert.match(video?.dateNote?.en ?? "", /official/i);
+      assert.equal((video?.dateNote?.zh ?? "").length > 0, true);
+    }
+
+    for (const omitted of ["CUuSkLxNkE8", "K6SYxlnNVRE", "9OiTkoKW6RI", "7lLZg9cqs2E", "Rhn9rO2w11E", "GnAm_EeZ3Bc", "ZNoODFgTq3c", "-SYqXdaZXl8", "Ziw-mUeNz1k"]) {
+      assert.equal(ids.includes(omitted), false);
+    }
+
+    const portraits = readFileSync(new URL("../data/portraits.ts", import.meta.url), "utf8");
+    assert.equal(portraits.includes("dan-koe"), false);
+    assert.equal(existsSync(new URL("../../public/portraits/dan-koe.jpg", import.meta.url)), false);
+    const companies = readFileSync(new URL("../data/companies.ts", import.meta.url), "utf8");
+    assert.equal(/eden/i.test(companies), false);
+    assert.equal(existsSync(new URL("../../public/x-posts/thedankoe", import.meta.url)), false);
+    const index = readJson(indexUrl) as { accounts: Array<{ slug: string; handle?: string | null }> };
+    assert.equal(index.accounts.some((account) => account.slug === "dan-koe"), false);
+    assert.equal(index.accounts.some((account) => account.handle === "thedankoe"), false);
+
+    const readme = readFileSync(new URL("../../README.md", import.meta.url), "utf8");
+    assert.match(readme, /Dan Koe is `\/\?person=dan-koe`/);
+    assert.match(readme, /191 appearances/);
+    assert.match(readme, /https:\/\/x\.com\/thedankoe/);
+    assert.match(readme, /Dan Koehl/);
+    const copy = readFileSync(new URL("./i18n.tsx", import.meta.url), "utf8");
+    assert.match(copy, /https:\/\/x\.com\/thedankoe/);
+    assert.match(copy, /丹·科是 D/);
+  });
 });
 
 describe("post filters", () => {

@@ -117,6 +117,7 @@ function decorate(entry: RawVideo): Video {
     ...(peopleOnVideo.includes("lex-fridman") ? ["莱克斯·弗里德曼", "Lex Fridman"] : []),
     ...(peopleOnVideo.includes("justin-sun") ? ["孙宇晨", "Justin Sun"] : []),
     ...(peopleOnVideo.includes("peter-thiel") ? ["彼得·蒂尔", "Peter Thiel"] : []),
+    ...(peopleOnVideo.includes("dan-koe") ? ["丹·科", "丹科", "Dan Koe"] : []),
     ...companySlugs.flatMap((slug) => companySearchAliases[slug] ?? []),
     ...(bilibili ? [bilibili.title, bilibili.channel, ...bilibili.chapters.map((chapter) => chapter.title)] : []),
   ];
