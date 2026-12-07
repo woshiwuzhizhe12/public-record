@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T06:10:35.387372+00:00",
+  "fetchedAt": "2026-12-07T00:53:02.347703+00:00",
   "source": "Public snapshot of official X accounts. Not a complete historical archive and not a live feed. Retweets excluded. Replies and quote posts included. Text longer than 280 characters is the full post text.",
   "accounts": [
     {
@@ -271,6 +271,103 @@
       "years": [],
       "confirmation": "unconfirmed",
       "note": "@WarrenBuffett was reported when he joined Twitter on 2 May 2013. That handle has not been confirmed with the X connector. No handle, user id, follower count, or posts are stored. Do not invent posts or list quote and tribute accounts."
+    },
+    {
+      "kind": "person",
+      "slug": "dan-koe",
+      "handle": "thedankoe",
+      "userId": "256523056",
+      "name": "Dan Koe",
+      "verifiedType": "blue",
+      "followers": 1128792,
+      "tweetCount": 30391,
+      "url": "https://x.com/thedankoe",
+      "fetched": 30294,
+      "hasNextPage": false,
+      "years": [
+        {
+          "year": 2026,
+          "count": 238,
+          "original": 128,
+          "replies": 110
+        },
+        {
+          "year": 2025,
+          "count": 771,
+          "original": 517,
+          "replies": 254
+        },
+        {
+          "year": 2024,
+          "count": 1340,
+          "original": 792,
+          "replies": 548
+        },
+        {
+          "year": 2023,
+          "count": 2204,
+          "original": 1218,
+          "replies": 986
+        },
+        {
+          "year": 2022,
+          "count": 5225,
+          "original": 1817,
+          "replies": 3408
+        },
+        {
+          "year": 2021,
+          "count": 11568,
+          "original": 3607,
+          "replies": 7961
+        },
+        {
+          "year": 2020,
+          "count": 8236,
+          "original": 3141,
+          "replies": 5095
+        },
+        {
+          "year": 2019,
+          "count": 692,
+          "original": 312,
+          "replies": 380
+        },
+        {
+          "year": 2018,
+          "count": 6,
+          "original": 0,
+          "replies": 6
+        },
+        {
+          "year": 2017,
+          "count": 1,
+          "original": 0,
+          "replies": 1
+        },
+        {
+          "year": 2016,
+          "count": 1,
+          "original": 0,
+          "replies": 1
+        },
+        {
+          "year": 2015,
+          "count": 5,
+          "original": 3,
+          "replies": 2
+        },
+        {
+          "year": 2014,
+          "count": 7,
+          "original": 4,
+          "replies": 3
+        }
+      ],
+      "newestId": "2128164363651502519",
+      "oldestId": "441712640750919680",
+      "accountCreated": "2011-02-23",
+      "note": "Unofficial public snapshot of official @thedankoe non-retweet posts, complete from account creation on 2011-02-23 through 2026-12-02. 2011, 2012, and 2013 have no official non-retweets. Posts after 2026-12-02 are not in this snapshot. Profile tweet_count 30,391 was recorded on 2026-12-03 and includes retweets."
     },
     {
       "kind": "company",

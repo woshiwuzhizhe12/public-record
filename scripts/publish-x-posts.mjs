@@ -216,6 +216,7 @@ function finalizeAccount(account, posts) {
   }
   if (account.affiliation) next.affiliation = account.affiliation;
   if (account.accountCreated) next.accountCreated = account.accountCreated;
+  if (account.confirmation) next.confirmation = account.confirmation;
   if (account.note) next.note = account.note;
   return { account: next, posts: list };
 }

@@ -47,6 +47,7 @@ describe("official X snapshot wiring", () => {
         "person:charlie-munger",
         "person:naval-ravikant",
         "person:warren-buffett",
+        "person:dan-koe",
         "company:spacex",
         "company:tesla",
         "company:nvidia",
@@ -62,7 +63,7 @@ describe("official X snapshot wiring", () => {
     assert.equal(text.includes("createdAt"), false);
     assert.ok(statSync(indexUrl).size < 20_000);
     assert.match(xSource, /snapshot/i);
-    assert.equal(snapshotDay(xFetchedAt), "2026-11-30");
+    assert.equal(snapshotDay(xFetchedAt), "2026-12-07");
   });
 
   it("wires people to the confirmed handles and counts", () => {
@@ -542,7 +543,7 @@ describe("on-demand year files", () => {
     assert.equal(index.accounts.some((account) => account.handle === "peterthiel"), false);
   });
 
-  it("adds Dan Koe’s official long-form catalogue without a portrait or an X snapshot", () => {
+  it("adds Dan Koe’s official long-form catalogue and the complete @thedankoe snapshot", () => {
     const catalogue = readJson(new URL("../data/catalogue.json", import.meta.url)) as {
       verifiedOn: string;
       people: Array<{
@@ -628,10 +629,57 @@ describe("on-demand year files", () => {
     assert.equal(existsSync(new URL("../../public/portraits/dan-koe.jpg", import.meta.url)), false);
     const companies = readFileSync(new URL("../data/companies.ts", import.meta.url), "utf8");
     assert.equal(/eden/i.test(companies), false);
-    assert.equal(existsSync(new URL("../../public/x-posts/thedankoe", import.meta.url)), false);
-    const index = readJson(indexUrl) as { accounts: Array<{ slug: string; handle?: string | null }> };
-    assert.equal(index.accounts.some((account) => account.slug === "dan-koe"), false);
-    assert.equal(index.accounts.some((account) => account.handle === "thedankoe"), false);
+    assert.equal(existsSync(new URL("../../public/x-posts/dan-koe", import.meta.url)), false);
+
+    const koe = accountForPerson("dan-koe");
+    assert.equal(koe?.handle, "thedankoe");
+    assert.equal(koe?.userId, "256523056");
+    assert.equal(koe?.name, "Dan Koe");
+    assert.equal(koe?.verifiedType, "blue");
+    assert.equal(koe?.followers, 1128792);
+    assert.equal(koe?.tweetCount, 30391);
+    assert.equal(koe?.url, "https://x.com/thedankoe");
+    assert.equal(koe?.fetched, 30294);
+    assert.equal(savedCount(koe), 30294);
+    assert.equal(koe?.hasNextPage, false);
+    assert.equal(koe?.accountCreated, "2011-02-23");
+    assert.equal(koe?.newestId, "2128164363651502519");
+    assert.equal(koe?.oldestId, "441712640750919680");
+    assert.match(koe?.note ?? "", /2011-02-23 through 2026-12-02/);
+    assert.match(koe?.note ?? "", /2011, 2012, and 2013 have no official non-retweets/);
+    assert.match(koe?.note ?? "", /Posts after 2026-12-02 are not in this snapshot/);
+    assert.equal(accountState(koe), "snapshot");
+    assert.equal(isNearComplete(koe!), true);
+    assert.deepEqual(
+      koe?.years.map((row) => [row.year, row.count]),
+      [
+        [2026, 238],
+        [2025, 771],
+        [2024, 1340],
+        [2023, 2204],
+        [2022, 5225],
+        [2021, 11568],
+        [2020, 8236],
+        [2019, 692],
+        [2018, 6],
+        [2017, 1],
+        [2016, 1],
+        [2015, 5],
+        [2014, 7],
+      ],
+    );
+    for (const year of [2011, 2012, 2013]) {
+      assert.equal(existsSync(new URL(`../../public/x-posts/thedankoe/${year}.json`, import.meta.url)), false);
+    }
+    const newest = shardFile("thedankoe", 2026)[0];
+    assert.equal(newest?.id, "2128164363651502519");
+    assert.equal(newest?.createdAt, "2026-12-02T16:28:18.000Z");
+    const oldestYear = shardFile("thedankoe", 2014);
+    const oldest = oldestYear[oldestYear.length - 1];
+    assert.equal(oldest?.id, "441712640750919680");
+    assert.equal(oldest?.createdAt, "2014-03-06T23:11:14.000Z");
+    const early = shardFile("thedankoe", 2021).find((post) => post.id === "1363533222601236482");
+    assert.equal(early?.publicMetrics.impression_count, 0);
 
     const readme = readFileSync(new URL("../../README.md", import.meta.url), "utf8");
     assert.match(readme, /Dan Koe is `\/\?person=dan-koe`/);
