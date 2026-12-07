@@ -194,7 +194,7 @@ describe("high-view collection file", () => {
     posts: HighViewPost[];
   };
 
-  it("ships the 25 long-form posts, sorted by views, and leaves the short viral posts out", () => {
+  it("ships the 38 long-form posts, sorted by views, and leaves the short viral posts out", () => {
     assert.equal(file.collectionId, "high-views");
     assert.equal(file.metric, "publicMetrics.impression_count");
     assert.equal(file.sort, "impressions-desc");
@@ -206,10 +206,11 @@ describe("high-view collection file", () => {
     assert.match(file.source, /not by likes/i);
     assert.match(file.source, /unofficial/i);
     assert.equal(file.source.toLowerCase().includes("like_count"), false);
-    assert.equal(file.count, 25);
-    assert.equal(file.posts.length, 25);
+    assert.equal(file.count, 38);
+    assert.equal(file.posts.length, 38);
 
     const expected = [
+      ["thedankoe", "2010751592346030461", 288_405_665, false],
       ["elonmusk", "2108604227643719745", 118_926_818, false],
       ["elonmusk", "1840409051357696324", 104_387_113, false],
       ["elonmusk", "1903556327290626165", 62_993_500, false],
@@ -224,17 +225,29 @@ describe("high-view collection file", () => {
       ["elonmusk", "2004956450599170300", 33_460_943, false],
       ["elonmusk", "1983444317139333565", 24_817_811, false],
       ["elonmusk", "2010804262419456311", 19_191_908, false],
+      ["thedankoe", "2010042119121957316", 18_198_137, false],
       ["elonmusk", "2006014310607167607", 17_555_281, false],
+      ["thedankoe", "2012956603297964167", 14_292_867, false],
+      ["thedankoe", "2081415714636996844", 13_789_595, false],
       ["elonmusk", "1839193508713738265", 13_426_721, false],
+      ["thedankoe", "2011827303962329458", 13_030_305, false],
       ["elonmusk", "1986833400171577503", 12_458_662, true],
       ["elonmusk", "2114063986744275011", 11_875_280, false],
       ["JensenHuang", "2114773600574279837", 11_710_305, false],
       ["JensenHuang", "2104499465055023424", 11_655_836, false],
       ["elonmusk", "1954203294991028602", 10_522_625, false],
       ["Tesla", "2124222447855743019", 9_870_177, false],
+      ["thedankoe", "2009320195848872014", 6_543_925, false],
+      ["thedankoe", "2023779299367809063", 5_516_331, false],
+      ["thedankoe", "2098813973714149757", 5_385_677, false],
       ["SpaceX", "2125637438710153247", 4_935_171, false],
+      ["thedankoe", "2069186019560394833", 4_343_214, false],
+      ["thedankoe", "2036824811712942576", 4_335_681, false],
+      ["thedankoe", "2101361833940791607", 3_514_629, false],
       ["JensenHuang", "2105348324484342238", 3_373_271, false],
       ["JensenHuang", "2094173025881272408", 3_301_297, false],
+      ["thedankoe", "2117664712532123680", 3_123_790, false],
+      ["thedankoe", "2093051293078261973", 3_100_451, false],
     ] as const;
 
     const handles = new Map<string, number>();
@@ -255,10 +268,11 @@ describe("high-view collection file", () => {
       if (index > 0) assert.equal(compareHighViews(file.posts[index - 1], item) <= 0, true);
     }
     assert.equal(handles.get("elonmusk"), 18);
+    assert.equal(handles.get("thedankoe"), 13);
     assert.equal(handles.get("JensenHuang"), 5);
     assert.equal(handles.get("Tesla"), 1);
     assert.equal(handles.get("SpaceX"), 1);
-    assert.equal(handles.size, 4);
+    assert.equal(handles.size, 5);
     assert.equal(file.posts.filter((item) => item.isReply).length, 2);
     for (const forbidden of ["lexfridman", "justinsuntron", "peterthiel", "naval", "WarrenBuffett", "nvidia", "LisaSu", "joerogan", "AMD"]) {
       assert.equal(handles.has(forbidden), false);
@@ -268,12 +282,22 @@ describe("high-view collection file", () => {
     }
 
     const first = file.posts[0];
-    assert.equal(first.text.startsWith("Dear Prime Minister Ambani,"), true);
-    assert.equal(first.slug, "elon-musk");
-    assert.equal(first.nameZh, "马斯克");
-    assert.equal(visibleCharCount(first.text, first.isReply), 564);
+    assert.equal(first.handle, "thedankoe");
+    assert.equal(first.id, "2010751592346030461");
+    assert.equal(first.text.startsWith("How to fix your entire life in 1 day"), true);
+    assert.equal(first.slug, "dan-koe");
+    assert.equal(first.name, "Dan Koe");
+    assert.equal(first.nameZh, "丹·科");
+    assert.equal(visibleCharCount(first.text, first.isReply), 30841);
+    const ambani = file.posts.find((item) => item.id === "2108604227643719745");
+    assert.equal(ambani?.text.startsWith("Dear Prime Minister Ambani,"), true);
+    assert.equal(ambani?.slug, "elon-musk");
+    assert.equal(ambani?.nameZh, "马斯克");
+    assert.equal(visibleCharCount(ambani?.text ?? "", ambani?.isReply ?? false), 564);
+    assert.equal(file.posts.some((item) => item.id === "1363533222601236482"), false);
 
     const names = {
+      thedankoe: ["Dan Koe", "丹·科", "person", "dan-koe"],
       elonmusk: ["Elon Musk", "马斯克", "person", "elon-musk"],
       JensenHuang: ["Jensen Huang", "黄仁勋", "person", "jensen-huang"],
       Tesla: ["Tesla", "特斯拉", "company", "tesla"],
@@ -295,7 +319,7 @@ describe("high-view collection file", () => {
       ["1888285166411321456", "1983444317139333565", "1954203294991028602"],
     );
     assert.equal(missing.every((item) => item.handle === "elonmusk" && item.inLiveSiteSnapshot === false), true);
-    assert.equal(present.length, 22);
+    assert.equal(present.length, 35);
     assert.equal(present.every((item) => item.inLiveSiteSnapshot === true), true);
   });
 
@@ -311,7 +335,7 @@ describe("high-view collection file", () => {
       return new Response(body, { status: 200, headers: { "content-type": "application/json" } });
     }, "/public-record");
     assert.deepEqual(requested, ["/public-record/x-posts/high-views.json"]);
-    assert.equal(loaded.posts.length, 25);
+    assert.equal(loaded.posts.length, 38);
     assert.equal(highViewsUrl("/public-record"), "/public-record/x-posts/high-views.json");
     assert.equal(highViewsUrl(""), "/x-posts/high-views.json");
 
@@ -347,11 +371,12 @@ describe("high-view collection file", () => {
     assert.equal(filterHighViews(loaded.posts, { kind: "person", slug: "jensen-huang" }).length, 5);
     assert.equal(filterHighViews(loaded.posts, { kind: "company", slug: "tesla" }).length, 1);
     assert.equal(filterHighViews(loaded.posts, { kind: "company", slug: "spacex" }).length, 1);
-    assert.equal(filterHighViews(loaded.posts, null).length, 25);
-    assert.equal(highViewAuthorHref(loaded.posts[0]), "/?person=elon-musk&view=posts");
+    assert.equal(filterHighViews(loaded.posts, { kind: "person", slug: "dan-koe" }).length, 13);
+    assert.equal(filterHighViews(loaded.posts, null).length, 38);
+    assert.equal(highViewAuthorHref(loaded.posts[0]), "/?person=dan-koe&view=posts");
     assert.equal(highViewAuthorHref(loaded.posts.find((item) => item.handle === "Tesla")!), "/?company=tesla&view=posts");
     assert.equal(highViewAuthorHref(loaded.posts.find((item) => item.handle === "SpaceX")!), "/?company=spacex&view=posts");
-    assert.equal(highViewAuthorHref(loaded.posts[loaded.posts.length - 1]), "/?person=jensen-huang&view=posts");
+    assert.equal(highViewAuthorHref(loaded.posts[loaded.posts.length - 1]), "/?person=dan-koe&view=posts");
     assert.equal(highViewsHref({}), "/high-views");
     assert.equal(highViewsHref({ sort: "newest", account: { kind: "person", slug: "jensen-huang" } }), "/high-views?sort=newest&person=jensen-huang");
     assert.deepEqual(selectedHighViewAccount({ get: (name) => (name === "person" ? "elon-musk" : null) }), {
