@@ -1,9 +1,11 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import type { XPost } from "@/data/x-posts";
+import { Button } from "@/components/ui/button";
 import { useI18n } from "@/lib/i18n";
-import { formatCount, formatXTimestamp, linkifyPost } from "@/lib/x-posts";
+import { formatCount, formatXTimestamp, isLongPost, linkifyPost, longPostPreview } from "@/lib/x-posts";
 import { cn } from "cn";
 
 export function XPostRow({
@@ -16,14 +18,34 @@ export function XPostRow({
   author?: { href: string; name: string; handle: string };
 }) {
   const { lang, t } = useI18n();
+  const long = isLongPost(post);
+  const [open, setOpen] = useState(false);
+  const rowRef = useRef<HTMLLIElement>(null);
+  const scrollOnCollapse = useRef(false);
+  const bodyId = `post-text-${post.id}`;
   const metrics = [
     [post.publicMetrics.impression_count, t.xViews, true],
     [post.publicMetrics.like_count, t.xLikes, false],
     [post.publicMetrics.reply_count, t.xReplyNoun, false],
     [post.publicMetrics.retweet_count, t.xReposts, false],
   ] as const;
+
+  function toggleBody() {
+    setOpen((current) => {
+      if (current) scrollOnCollapse.current = true;
+      return !current;
+    });
+  }
+
+  useEffect(() => {
+    if (!scrollOnCollapse.current) return;
+    scrollOnCollapse.current = false;
+    rowRef.current?.scrollIntoView({ block: "nearest" });
+  }, [open]);
+
+  const shown = long && !open ? longPostPreview(post.text) : post.text;
   return (
-    <li className="py-5">
+    <li ref={rowRef} className="scroll-mt-24 py-5">
       {author ? (
         <p className="mb-1 flex flex-wrap items-baseline gap-x-2 text-sm">
           <Link href={author.href} className="font-semibold text-foreground hover:underline">
@@ -41,17 +63,28 @@ export function XPostRow({
         {post.isReply ? <Mark>{t.xReply}</Mark> : null}
         {post.isQuote ? <Mark>{t.xQuote}</Mark> : null}
       </div>
-      <p className="mt-2 text-[15.5px] leading-7 break-words whitespace-pre-wrap">
-        {linkifyPost(post.text).map((part, index) =>
-          part.kind === "text" ? (
-            <span key={index}>{part.value}</span>
-          ) : (
-            <a key={index} href={part.href} target="_blank" rel="noreferrer" className="underline underline-offset-4">
-              {part.value}
-            </a>
-          ),
+      <p
+        id={bodyId}
+        className={cn(
+          "mt-2 text-[15.5px] leading-7 break-words whitespace-pre-wrap",
+          long && !open && "line-clamp-2",
         )}
+      >
+        <LinkedText text={shown} />
       </p>
+      {long ? (
+        <Button
+          type="button"
+          variant="outline"
+          size="sm"
+          className="mt-3 rounded-full"
+          aria-expanded={open}
+          aria-controls={bodyId}
+          onClick={toggleBody}
+        >
+          {open ? t.xHideFullText : t.xShowFullText}
+        </Button>
+      ) : null}
       <PostMedia post={post} />
       <p className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-muted-foreground">
         {metrics.map(([count, label, isViews]) => (
@@ -64,6 +97,18 @@ export function XPostRow({
         </a>
       </p>
     </li>
+  );
+}
+
+function LinkedText({ text }: { text: string }) {
+  return linkifyPost(text).map((part, index) =>
+    part.kind === "text" ? (
+      <span key={index}>{part.value}</span>
+    ) : (
+      <a key={index} href={part.href} target="_blank" rel="noreferrer" className="underline underline-offset-4">
+        {part.value}
+      </a>
+    ),
   );
 }
 

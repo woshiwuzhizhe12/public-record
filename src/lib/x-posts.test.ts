@@ -8,8 +8,11 @@ import {
   appendPostsView,
   filterPosts,
   formatXTimestamp,
+  isLongPost,
   isNearComplete,
   linkifyPost,
+  LONG_POST_PREVIEW_CHARS,
+  longPostPreview,
   parsePostFilter,
   snapshotDay,
 } from "./x-posts.ts";
@@ -734,5 +737,52 @@ describe("post filters", () => {
     assert.equal(formatXTimestamp("2026-11-29T15:33:45.000Z", "zh"), "2026年11月29日 15:33 UTC");
     assert.equal(appendPostsView("/?person=steve-jobs", "posts", "replies"), "/?person=steve-jobs&view=posts&only=replies");
     assert.equal(appendPostsView("/?company=spacex", null, "replies"), "/?company=spacex");
+  });
+});
+
+describe("long post folding", () => {
+  it("uses the same 500-character bar as high views", () => {
+    assert.equal(isLongPost({ text: "字".repeat(500), isReply: false }), true);
+    assert.equal(isLongPost({ text: "字".repeat(499), isReply: false }), false);
+    assert.equal(isLongPost({ text: "https://t.co/8thYN2waCI", isReply: false }), false);
+    assert.equal(isLongPost({ text: "hello", isReply: false }), false);
+    assert.equal(isLongPost(null), false);
+  });
+
+  it("keeps a title and the next line, and leaves the rest folded", () => {
+    const article =
+      "How to fix your entire life in 1 day\n\nIf you're anything like me, you think new years resolutions are stupid.\n\n" +
+      "Later ".repeat(80);
+    const preview = longPostPreview(article);
+    assert.equal(preview.startsWith("How to fix your entire life in 1 day\nIf you're anything like me"), true);
+    assert.equal(preview.includes("\n\n"), false);
+    assert.equal(preview.includes("Later"), false);
+    assert.equal(preview.endsWith("…"), true);
+    assert.equal(Array.from(preview).length <= LONG_POST_PREVIEW_CHARS + 1, true);
+    assert.equal(longPostPreview("Hello there"), "Hello there");
+  });
+
+  it("caps a long line on a word and counts emoji as one character", () => {
+    const line = `Hello ${"word ".repeat(80)}end`;
+    const preview = longPostPreview(line, 80);
+    assert.equal(preview.endsWith("…"), true);
+    assert.equal(preview.includes("end"), false);
+    assert.equal(preview.slice(0, -1).endsWith("word"), true);
+    assert.equal(longPostPreview("😀".repeat(30), 10), `${"😀".repeat(10)}…`);
+  });
+
+  it("folds every saved high-view article to a short opening", () => {
+    const file = readJson(new URL("../../public/x-posts/high-views.json", import.meta.url)) as {
+      posts: { text: string; isReply: boolean }[];
+    };
+    assert.equal(file.posts.length > 0, true);
+    for (const post of file.posts) {
+      assert.equal(isLongPost(post), true);
+      const preview = longPostPreview(post.text);
+      assert.equal(preview.length < post.text.length, true);
+      assert.equal(Array.from(preview).length <= LONG_POST_PREVIEW_CHARS + 1, true);
+      assert.equal(preview.endsWith("…"), true);
+    }
+    assert.equal(longPostPreview(file.posts[0]?.text ?? "").startsWith("How to fix your entire life in 1 day\n"), true);
   });
 });

@@ -1,3 +1,5 @@
+import { meetsLongformRule } from "./high-view-rules.mjs";
+
 export type PostKindFilter = "all" | "original" | "replies";
 
 export type XAccountState = "unlisted" | "no-account" | "unconfirmed" | "no-posts" | "snapshot";
@@ -79,6 +81,54 @@ export function linkifyPost(text: string): TextPart[] {
   }
   if (last < text.length) parts.push({ kind: "text", value: text.slice(last) });
   return parts;
+}
+
+/**
+ * Same 500-character bar as the High views collection.
+ * Shorter posts stay fully visible on an X tab.
+ */
+export function isLongPost(post: { text?: string | null; isReply?: boolean } | null | undefined): boolean {
+  if (!post || typeof post.text !== "string") return false;
+  return meetsLongformRule(post.text, Boolean(post.isReply));
+}
+
+/** Opening excerpt for a folded long post, counted in Unicode code points. */
+export const LONG_POST_PREVIEW_CHARS = 200;
+
+/**
+ * The first line, then the start of the next line.
+ * Blank lines are dropped so a title does not spend the preview on an empty line.
+ * The saved post text is not modified.
+ */
+export function longPostPreview(text: string, maxChars = LONG_POST_PREVIEW_CHARS): string {
+  const lines = text
+    .replace(/\r\n/g, "\n")
+    .split("\n")
+    .map((line) => line.trim())
+    .filter((line) => line.length > 0);
+  if (lines.length === 0 || maxChars <= 0) return "";
+
+  const opening = lines[0] ?? "";
+  const first = clipPreviewLine(opening, maxChars);
+  let preview = first;
+  const second = lines[1];
+  const used = Array.from(first).length;
+  if (second && used < maxChars) {
+    const remain = maxChars - used - 1;
+    if (remain > 0) preview = `${first}\n${clipPreviewLine(second, remain)}`;
+  }
+
+  if (preview === lines.join("\n")) return preview;
+  return `${preview}…`;
+}
+
+function clipPreviewLine(line: string, maxChars: number): string {
+  const chars = Array.from(line);
+  if (chars.length <= maxChars) return line;
+  const slice = chars.slice(0, maxChars).join("");
+  const lastSpace = slice.lastIndexOf(" ");
+  if (lastSpace >= 40 && lastSpace >= Math.floor(maxChars * 0.6)) return slice.slice(0, lastSpace).trimEnd();
+  return slice.trimEnd();
 }
 
 export function appendPostsView(href: string, view: string | null | undefined, only: string | null | undefined): string {
