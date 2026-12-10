@@ -137,6 +137,19 @@ const copy = {
     highViewsEmpty: "No saved posts in this collection match.",
     highViewsLoading: "Loading saved posts…",
     highViewsLoadError: "This collection could not be loaded from this site.",
+    longform: "Long essays",
+    longformTitle: "Long essays",
+    longformLede:
+      "An unofficial public snapshot of long essays by authors found on X, grouped by author. These authors are not already in the people or company files. Each post is that author’s own. After links are removed, the saved text is at least 500 characters. This collection has no view floor. Inside each author, essays are ordered by the saved view count, not by likes. Counts stay as saved on 2026-12-10 until this file is rebuilt. This is not a complete archive and not a live feed.",
+    longformNote:
+      "The essay text is the saved official post, in its original language. It is not rewritten here. When the same essay was saved twice, this page keeps the copy with the higher saved view count. Opening a post leaves this site.",
+    longformAuthors: "Authors",
+    longformCount: (n: number) => `${new Intl.NumberFormat("en-US").format(n)} ${n === 1 ? "essay" : "essays"}`,
+    longformSummary: (authors: number, posts: number) =>
+      `${new Intl.NumberFormat("en-US").format(authors)} ${authors === 1 ? "author" : "authors"} · ${new Intl.NumberFormat("en-US").format(posts)} ${posts === 1 ? "essay" : "essays"}`,
+    longformEmpty: "No saved essays in this collection.",
+    longformLoading: "Loading saved essays…",
+    longformLoadError: "This collection could not be loaded from this site.",
     timelineTitle: "Timeline",
     timelineLede: "The same file, ordered by the year used on each card.",
     notFound: "That video is not in this file.",
@@ -212,6 +225,7 @@ const copy = {
           "Person and company files can also list official public posts from X. The list is a public snapshot stored with this site and loaded from static files, not a complete history and not a live feed. The browser does not call X. Elon Musk’s account has more than a hundred thousand posts; the snapshot is still being filled, and the page shows how many are saved next to that official count. Jensen Huang’s export has no further page, and it is still a snapshot. Steve Jobs, Zhang Yiming, and Charlie Munger have no official X account, so their files say so and do not invent one. Naval Ravikant and Warren Buffett are not confirmed in this snapshot, so their files do not list a handle or posts. Lex Fridman’s official account is https://x.com/lexfridman. Posts have not been collected, so this snapshot does not list that account or any posts. Justin Sun’s official account is https://x.com/justinsuntron. Posts have not been collected, so this snapshot does not list that account or any posts. Peter Thiel’s official account is https://x.com/peterthiel. Posts have not been collected, so this snapshot does not list that account or any posts. Dan Koe’s official account is https://x.com/thedankoe. This unofficial public snapshot has 30,294 official non-retweet posts, complete from account creation on 2011-02-23 through 2026-12-02. 2011, 2012, and 2013 have no official non-retweets. Posts after 2026-12-02 are not included. The export has no further page, and it is still a snapshot. Impression counts stay as saved at fetch time. Apple’s official account is listed, and as of the snapshot it had not posted.",
           "Each post links to the original on X. This site does not re-host the videos or images. A preview, when one is shown, is loaded from X. Retweets are left out. Replies and quote posts are included. Posts are split by account and year so the Musk file can keep growing. Replacing the snapshot means replacing those static files. The site does not scrape X from the browser.",
           "Long official posts from this snapshot are also listed on the High-view posts page (/high-views). A post is included when its own text is at least 500 characters after links are removed and a reply’s opening @mentions are removed, and the saved view count is at least 10,000,000, or at least 3,000,000 when the author is not @elonmusk. Likes are not used. This does not add the full Musk archive to his X tab.",
+          "Long essays by authors found on X, who are not already in these files, are listed on the Long essays page (/longform). That collection is separate from High-view posts and has no view floor. A post is included when its saved text is at least 500 characters after links are removed. The text stays the saved official post, in its original language. These authors are not added to the people list.",
         ],
       },
       {
@@ -348,6 +362,19 @@ const copy = {
     highViewsEmpty: "这份集合里没有符合条件的帖子。",
     highViewsLoading: "正在读取已保存的帖子…",
     highViewsLoadError: "这份集合无法从本站读取。",
+    longform: "长文",
+    longformTitle: "长文",
+    longformLede:
+      "这是一份非官方的公开快照，按作者收录在 X 上找到的长文。这些作者不在本站已有的人物或公司档案里。每条都是作者本人的帖子。去掉链接之后，保存的正文至少 500 个字符。这份集合没有阅读量下限。同一位作者里按保存的阅读量排列，不按喜欢数。阅读量停在 2026-12-10 保存的数字，在静态文件重新生成之前不会更新。它不是完整档案，也不是实时动态。",
+    longformNote:
+      "正文是保存下来的官方原文，保持原语言，本站不改写。同一篇长文如果保存了两次，本页保留阅读量更高的那一份。打开帖子会离开本站。",
+    longformAuthors: "作者",
+    longformCount: (n: number) => `${new Intl.NumberFormat("zh-CN").format(n)} 篇`,
+    longformSummary: (authors: number, posts: number) =>
+      `${new Intl.NumberFormat("zh-CN").format(authors)} 位作者 · ${new Intl.NumberFormat("zh-CN").format(posts)} 篇`,
+    longformEmpty: "这份集合里没有已保存的长文。",
+    longformLoading: "正在读取已保存的长文…",
+    longformLoadError: "这份集合无法从本站读取。",
     timelineTitle: "时间线",
     timelineLede: "同一份档案，按卡片上使用的年份排列。",
     notFound: "这份档案里没有这条视频。",
@@ -423,6 +450,7 @@ const copy = {
           "人物和公司档案也可以列出 X 上的官方公开帖子。这份列表存在本站的静态文件里，由页面按需读取，不是全部历史，也不是实时动态。浏览器不会去请求 X。仅埃隆·马斯克的账号就超过十万条；这份快照仍在补齐，页面会把已保存的条数和官方公开总数放在一起。黄仁勋的导出没有下一页，但仍然只是快照。乔布斯、张一鸣和查理·芒格没有官方 X 账号，档案会直接写明，不会编造。纳瓦尔和巴菲特的官方账号在这份快照里尚未核实，所以不列出用户名，也不收录帖子。莱克斯·弗里德曼的官方账号是 https://x.com/lexfridman。帖子尚未采集，所以这份快照不列出该账号，也不收录帖子。孙宇晨的官方账号是 https://x.com/justinsuntron。帖子尚未采集，所以这份快照不列出该账号，也不收录帖子。彼得·蒂尔的官方账号是 https://x.com/peterthiel。帖子尚未采集，所以这份快照不列出该账号，也不收录帖子。丹·科的官方账号是 https://x.com/thedankoe。这份非官方公开快照收录 30,294 条官方非转帖，从账号创建日 2011-02-23 到 2026-12-02 是完整的。2011、2012 和 2013 年没有官方非转帖。2026-12-02 之后的帖子不在这份快照里。导出没有下一页，但仍然只是快照。阅读量停在抓取当时保存的数字。苹果的官方账号有收录，截至这份快照，该账号还没有发过帖。",
           "每条帖子都链到 X 上的原文。本站不转存视频或图片。若显示预览，图片来自 X。转帖不收录。回复和引用帖收录。帖子按账号和年份拆开，马斯克的档案才能继续变大。更新快照是更换这些静态文件，不是在浏览器里抓取 X。",
           "这份快照里符合标准的官方长文，也集中列在高阅读量帖子页（/high-views）。正文在去掉链接、并在回复中去掉开头的 @提及之后，至少要有 500 个字符；保存的阅读量至少 1,000 万，作者不是 @elonmusk 时至少 300 万。不按喜欢数收录。不会把马斯克的全部帖子放进他的 X 帖子页。",
+          "在 X 上找到、且尚未列入这些档案的作者，他们的长文集中列在长文页（/longform）。这份集合与高阅读量帖子分开，没有阅读量下限。去掉链接之后，保存的正文至少要有 500 个字符。正文保持为保存下来的官方原文，使用原语言。这些作者不加入人物列表。",
         ],
       },
       {
