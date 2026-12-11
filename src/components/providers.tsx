@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useState, type ReactNode } from "react";
+import { ClassicsProvider } from "@/components/classics-provider";
 import { LanguageProvider } from "@/lib/i18n";
 
 type Theme = "light" | "dark";
@@ -8,7 +9,9 @@ type Theme = "light" | "dark";
 export function Providers({ children }: { children: ReactNode }) {
   return (
     <LanguageProvider>
-      <ThemeState>{children}</ThemeState>
+      <ClassicsProvider>
+        <ThemeState>{children}</ThemeState>
+      </ClassicsProvider>
     </LanguageProvider>
   );
 }

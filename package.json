@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start -p 43123 -H 0.0.0.0",
     "lint": "eslint",
-    "test": "node --experimental-strip-types --test src/lib/filter.test.ts src/lib/membership.test.ts src/lib/x-posts.test.ts src/lib/high-views.test.ts src/lib/longform.test.ts"
+    "test": "node --experimental-strip-types --test src/lib/filter.test.ts src/lib/membership.test.ts src/lib/x-posts.test.ts src/lib/high-views.test.ts src/lib/longform.test.ts src/lib/classics.test.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

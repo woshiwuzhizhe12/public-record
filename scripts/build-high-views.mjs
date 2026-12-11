@@ -13,6 +13,9 @@
 // impression_count is greater or equal, so a positive view count is never
 // replaced by a smaller one. Likes are not used.
 //
+// The High views page also merges public/x-posts/longform-by-author.json.
+// This script keeps the view floor. It does not copy those essays into this file.
+//
 // A post is kept only when it is not a retweet and it passes the shared rule
 // in src/lib/high-view-rules.mjs:
 //   visible text >= 500 Unicode characters, after HTML unescape, stripping

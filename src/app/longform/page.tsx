@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { LongformView } from "@/components/longform-view";
+import { ClassicsView } from "@/components/classics-view";
 
 export const metadata: Metadata = {
-  title: "Long essays",
+  title: "Classics",
 };
 
-export default function LongformPage() {
-  return <LongformView />;
+export default function ClassicsPage() {
+  return <ClassicsView />;
 }

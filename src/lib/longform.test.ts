@@ -151,7 +151,7 @@ describe("longform collection", () => {
     }
   });
 
-  it("does not change the high-views collection", () => {
+  it("keeps high-views.json as the 38 posts that meet the view floor", () => {
     const highViews = JSON.parse(readFileSync(highViewsUrl, "utf8")) as { collectionId: string; count: number };
     assert.equal(highViews.collectionId, "high-views");
     assert.equal(highViews.count, 38);
@@ -191,13 +191,25 @@ describe("longform collection", () => {
 
     const header = readFileSync(new URL("../components/header.tsx", import.meta.url), "utf8");
     const page = readFileSync(new URL("../app/longform/page.tsx", import.meta.url), "utf8");
+    const classics = readFileSync(new URL("../components/classics-view.tsx", import.meta.url), "utf8");
     const copy = readFileSync(new URL("./i18n.tsx", import.meta.url), "utf8");
     assert.match(header, /href="\/longform"/);
-    assert.match(page, /Long essays/);
-    assert.match(copy, /longform: "Long essays"/);
-    assert.match(copy, /longform: "长文"/);
+    assert.match(header, /t\.classics/);
+    assert.match(page, /Classics/);
+    assert.match(classics, /classicsEmpty/);
+    assert.equal(classics.includes("loadLongform"), false);
+    assert.match(copy, /classics: "Classics"/);
+    assert.match(copy, /classics: "经典收藏"/);
+    assert.match(copy, /Saved articles stay in this browser/);
+    assert.match(copy, /收藏的文章留在这个浏览器里/);
+    assert.match(copy, /Classics page \(\/longform\)/);
+    assert.match(copy, /经典收藏页（\/longform）/);
+    assert.equal(copy.includes("Long essays page"), false);
+    assert.equal(copy.includes("长文页"), false);
     assert.match(copy, /Show full text/);
     assert.match(copy, /展开全文/);
+    assert.match(copy, /save: "Save"/);
+    assert.match(copy, /save: "收藏"/);
   });
 
   it("orders a tie by date, then id", () => {

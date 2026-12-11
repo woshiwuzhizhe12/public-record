@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, it } from "node:test";
+import type { LongformAuthor } from "./longform.ts";
 import {
   HIGH_VIEW_GLOBAL_MIN,
   HIGH_VIEW_MIN_VISIBLE_CHARS,
@@ -9,9 +10,11 @@ import {
   compareHighViews,
   filterHighViews,
   highViewAuthorHref,
+  highViewPostsFromLongform,
   highViewsHref,
   highViewsUrl,
   loadHighViews,
+  mergeHighViewPosts,
   meetsHighViewThreshold,
   meetsLongformRule,
   parseHighViewSort,
@@ -379,10 +382,100 @@ describe("high-view collection file", () => {
     assert.equal(highViewAuthorHref(loaded.posts[loaded.posts.length - 1]), "/?person=dan-koe&view=posts");
     assert.equal(highViewsHref({}), "/high-views");
     assert.equal(highViewsHref({ sort: "newest", account: { kind: "person", slug: "jensen-huang" } }), "/high-views?sort=newest&person=jensen-huang");
+    assert.equal(
+      highViewsHref({ sort: "newest", account: { kind: "person", slug: "sahil-bloom", external: true } }),
+      "/high-views?sort=newest&author=sahil-bloom",
+    );
+    assert.deepEqual(selectedHighViewAccount({ get: (name) => (name === "author" ? "sahil-bloom" : null) }), {
+      kind: "person",
+      slug: "sahil-bloom",
+      external: true,
+    });
     assert.deepEqual(selectedHighViewAccount({ get: (name) => (name === "person" ? "elon-musk" : null) }), {
       kind: "person",
       slug: "elon-musk",
     });
     assert.equal(selectedHighViewAccount({ get: () => null }), null);
+  });
+});
+
+describe("high views plus long essays", () => {
+  const essays = readJson(new URL("longform-by-author.json", publicRoot)) as { authors: LongformAuthor[] };
+  const floor = readJson(new URL("high-views.json", publicRoot)) as { posts: HighViewPost[] };
+  const catalogue = readJson(new URL("../../src/data/catalogue.json", import.meta.url)) as {
+    people: { slug: string }[];
+  };
+  const merged = mergeHighViewPosts(floor.posts, highViewPostsFromLongform(essays.authors));
+  const expected: Record<string, number> = {
+    ChrisWillx: 25,
+    ItsKieranDrew: 25,
+    JensenHuang: 5,
+    Nicolascole77: 50,
+    SahilBloom: 21,
+    SpaceX: 1,
+    Tesla: 1,
+    Tim_Denning: 52,
+    dickiebush: 25,
+    elonmusk: 18,
+    stijnnoorman: 24,
+    thedankoe: 13,
+  };
+
+  it("lists the 38 floor posts plus all 222 essays, deduped by post id", () => {
+    assert.equal(floor.posts.length, 38);
+    assert.equal(essays.authors.reduce((sum, author) => sum + author.posts.length, 0), 222);
+    assert.equal(merged.length, 260);
+    const counts: Record<string, number> = {};
+    for (const post of merged) counts[post.handle] = (counts[post.handle] ?? 0) + 1;
+    assert.deepEqual(counts, expected);
+    assert.equal(merged[0]?.id, "2010751592346030461");
+    assert.equal(merged[0]?.handle, "thedankoe");
+    const floorIds = new Set(floor.posts.map((post) => post.id));
+    const essayIds = essays.authors.flatMap((author) => author.posts.map((post) => post.id));
+    assert.equal(new Set(essayIds).size, 222);
+    assert.equal(essayIds.every((id) => merged.some((post) => post.id === id)), true);
+    assert.equal(floor.posts.every((post) => merged.some((item) => item.id === post.id)), true);
+    const overlap = essayIds.filter((id) => floorIds.has(id));
+    assert.deepEqual(overlap, []);
+    const below = merged.filter((post) => !qualifiesForHighViews(post, post.handle));
+    assert.equal(below.length > 0, true);
+    assert.equal(below.every((post) => !floorIds.has(post.id)), true);
+    assert.equal(floor.posts.every((post) => qualifiesForHighViews(post, post.handle)), true);
+    for (let index = 1; index < merged.length; index += 1) {
+      assert.equal(compareHighViews(merged[index - 1], merged[index]) <= 0, true);
+    }
+
+    const people = new Set(catalogue.people.map((person) => person.slug));
+    for (const author of essays.authors) {
+      assert.equal(people.has(author.slug), false);
+      const rows = merged.filter((post) => post.handle === author.handle);
+      assert.equal(rows.length > 0, true);
+      for (const row of rows) {
+        assert.equal(row.name, author.name);
+        assert.equal(row.nameZh, author.name);
+        assert.equal(row.profileUrl, author.xProfile);
+        assert.equal(highViewAuthorHref(row), author.xProfile);
+      }
+    }
+    for (const handle of ["sweatystartup", "Codie_Sanchez", "ShaanVP", "george__mack"]) {
+      assert.equal(merged.some((post) => post.handle === handle), false);
+    }
+
+    const duplicate = { ...floor.posts[0], id: essayIds[0] ?? "", name: "Kept from high views" };
+    const kept = mergeHighViewPosts([duplicate], highViewPostsFromLongform(essays.authors));
+    assert.equal(kept.filter((post) => post.id === duplicate.id).length, 1);
+    assert.equal(kept.find((post) => post.id === duplicate.id)?.name, "Kept from high views");
+
+    const view = readFileSync(new URL("../components/high-views-view.tsx", import.meta.url), "utf8");
+    const copy = readFileSync(new URL("./i18n.tsx", import.meta.url), "utf8");
+    assert.match(view, /mergeHighViewPosts/);
+    assert.match(view, /loadLongform/);
+    assert.equal(view.includes("longformAuthorId"), false);
+    assert.match(copy, /long essays/i);
+    assert.match(copy, /这些长文即使低于阅读量下限/);
+    assert.equal(copy.includes("It must also have at least"), false);
+    assert.equal(copy.includes("只收录本档案里已经保存的人物与公司官方长文"), false);
+    assert.match(copy, /Unofficial snapshot/);
+    assert.match(copy, /非官方快照/);
   });
 });
