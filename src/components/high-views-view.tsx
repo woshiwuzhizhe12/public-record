@@ -9,17 +9,20 @@ import {
   filterHighViews,
   highViewAuthorHref,
   highViewAuthorName,
+  highViewPostsFromLongform,
   highViewsHref,
   loadHighViews,
+  mergeHighViewPosts,
   parseHighViewSort,
   selectedHighViewAccount,
   sortHighViews,
   type HighViewCollectionFile,
   type HighViewPost,
 } from "@/lib/high-views";
+import { loadLongform } from "@/lib/longform";
 import { useI18n } from "@/lib/i18n";
 import { POSTS_PAGE_SIZE } from "@/lib/x-archive";
-import { formatCount } from "@/lib/x-posts";
+import { formatCount, isLongPost } from "@/lib/x-posts";
 import { cn } from "cn";
 
 export function HighViewsView() {
@@ -48,10 +51,11 @@ function HighViewsBody() {
   useEffect(() => {
     let cancel = false;
     setStatus("loading");
-    loadHighViews()
-      .then((loaded) => {
+    Promise.all([loadHighViews(), loadLongform()])
+      .then(([loaded, longform]) => {
         if (cancel) return;
-        setFile(loaded);
+        const posts = mergeHighViewPosts(loaded.posts, highViewPostsFromLongform(longform.authors));
+        setFile({ ...loaded, posts, count: posts.length });
         setStatus("ready");
       })
       .catch(() => {
@@ -95,7 +99,7 @@ function HighViewsBody() {
             {accounts.map((row) => (
               <FilterLink
                 key={`${row.kind}:${row.slug}`}
-                href={highViewsHref({ sort, account: { kind: row.kind, slug: row.slug } })}
+                href={highViewsHref({ sort, account: { kind: row.kind, slug: row.slug, external: row.external } })}
                 active={activeAccount?.slug === row.slug && activeAccount.kind === row.kind}
                 label={lang === "zh" ? row.nameZh : row.name}
                 count={formatCount(row.count, lang)}
@@ -136,6 +140,16 @@ function HighViewsBody() {
                   name: highViewAuthorName(post, lang),
                   handle: post.handle,
                 }}
+                save={
+                  isLongPost(post)
+                    ? {
+                        author: post.name,
+                        authorZh: post.nameZh,
+                        handle: post.handle,
+                        authorHref: highViewAuthorHref(post),
+                      }
+                    : undefined
+                }
               />
             ))}
           </ul>
@@ -153,12 +167,27 @@ function HighViewsBody() {
 }
 
 function accountsIn(posts: readonly HighViewPost[]) {
-  const map = new Map<string, { handle: string; slug: string; kind: "person" | "company"; name: string; nameZh: string; count: number }>();
+  const map = new Map<
+    string,
+    { handle: string; slug: string; kind: "person" | "company"; name: string; nameZh: string; count: number; external: boolean }
+  >();
   for (const post of posts) {
     const key = `${post.kind}:${post.slug}`;
     const row = map.get(key);
-    if (row) row.count += 1;
-    else map.set(key, { handle: post.handle, slug: post.slug, kind: post.kind, name: post.name, nameZh: post.nameZh, count: 1 });
+    if (row) {
+      row.count += 1;
+      if (!post.profileUrl) row.external = false;
+    } else {
+      map.set(key, {
+        handle: post.handle,
+        slug: post.slug,
+        kind: post.kind,
+        name: post.name,
+        nameZh: post.nameZh,
+        count: 1,
+        external: Boolean(post.profileUrl),
+      });
+    }
   }
   return [...map.values()];
 }

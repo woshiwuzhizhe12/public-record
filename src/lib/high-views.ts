@@ -7,6 +7,10 @@ import type { XPost } from "../data/x-posts";
  * impression_count >= 10,000,000, or the author is not @elonmusk and
  * impression_count >= 3,000,000. Likes are not a substitute. A missing count
  * or 0 does not qualify.
+ *
+ * The High views page also merges public/x-posts/longform-by-author.json.
+ * Those essays stay in the list even when they are below this floor.
+ * high-views.json itself stays the posts that meet the floor.
  */
 export {
   HIGH_VIEW_GLOBAL_MIN,
@@ -30,6 +34,8 @@ export type HighViewPost = XPost & {
   kind: "person" | "company";
   name: string;
   nameZh: string;
+  /** X profile for an author who is not in the people or company list. */
+  profileUrl?: string;
   rank?: number;
   inLiveSiteSnapshot?: boolean;
 };
@@ -77,10 +83,14 @@ export function filterHighViews(
   return posts.filter((post) => post.kind === account.kind && post.slug === account.slug);
 }
 
-/** A person or company query may pre-select a chip. Neither is required. */
+export type HighViewAccount = { kind: "person" | "company"; slug: string; external?: boolean };
+
+/** A person, company, or essay-author query may pre-select a chip. None is required. */
 export function selectedHighViewAccount(search: {
   get(name: string): string | null;
-}): { kind: "person" | "company"; slug: string } | null {
+}): HighViewAccount | null {
+  const author = search.get("author");
+  if (author) return { kind: "person", slug: author, external: true };
   const company = search.get("company");
   if (company) return { kind: "company", slug: company };
   const person = search.get("person");
@@ -90,18 +100,71 @@ export function selectedHighViewAccount(search: {
 
 export function highViewsHref(input: {
   sort?: HighViewSort;
-  account?: { kind: "person" | "company"; slug: string } | null;
+  account?: HighViewAccount | null;
 }): string {
   const params = new URLSearchParams();
   if (input.sort === "newest") params.set("sort", "newest");
-  if (input.account) params.set(input.account.kind === "company" ? "company" : "person", input.account.slug);
+  if (input.account) {
+    const key = input.account.external ? "author" : input.account.kind === "company" ? "company" : "person";
+    params.set(key, input.account.slug);
+  }
   const qs = params.toString();
   return qs ? `/high-views?${qs}` : "/high-views";
 }
 
-export function highViewAuthorHref(post: Pick<HighViewPost, "kind" | "slug">): string {
+export function highViewAuthorHref(post: Pick<HighViewPost, "kind" | "slug"> & { profileUrl?: string }): string {
+  if (post.profileUrl) return post.profileUrl;
   const key = post.kind === "company" ? "company" : "person";
   return `/?${key}=${encodeURIComponent(post.slug)}&view=posts`;
+}
+
+type LongformAuthorPosts = {
+  handle: string;
+  slug: string;
+  name: string;
+  xProfile: string;
+  posts: readonly XPost[];
+};
+
+/**
+ * Essays already saved in the longform file. nameZh is the English name:
+ * this site does not invent a Chinese name, and these authors are not people-list entries.
+ * Dedupe is by post id. The earlier post wins, so a high-views copy is kept.
+ */
+export function highViewPostsFromLongform(authors: readonly LongformAuthorPosts[]): HighViewPost[] {
+  const posts: HighViewPost[] = [];
+  for (const author of authors) {
+    for (const post of author.posts) {
+      posts.push({
+        id: post.id,
+        url: post.url,
+        createdAt: post.createdAt,
+        text: post.text,
+        isReply: post.isReply,
+        isQuote: post.isQuote,
+        publicMetrics: post.publicMetrics,
+        media: post.media,
+        handle: author.handle,
+        slug: author.slug,
+        kind: "person",
+        name: author.name,
+        nameZh: author.name,
+        profileUrl: author.xProfile,
+      });
+    }
+  }
+  return posts;
+}
+
+export function mergeHighViewPosts(posts: readonly HighViewPost[], additions: readonly HighViewPost[]): HighViewPost[] {
+  const seen = new Set<string>();
+  const merged: HighViewPost[] = [];
+  for (const post of [...posts, ...additions]) {
+    if (seen.has(post.id)) continue;
+    seen.add(post.id);
+    merged.push(post);
+  }
+  return sortHighViews(merged, "views");
 }
 
 export function highViewAuthorName(post: Pick<HighViewPost, "name" | "nameZh">, lang: "en" | "zh"): string {

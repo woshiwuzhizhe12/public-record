@@ -88,6 +88,7 @@ export function XPostsPanel({ scope, displayName }: { scope: BrowseScope; displa
   }
 
   if (!account?.handle || !account.url || year == null) return null;
+  const handle = account.handle;
 
   const years = account.years.slice().sort((a, b) => b.year - a.year);
   const summary = yearShard(account.years, year);
@@ -173,7 +174,19 @@ export function XPostsPanel({ scope, displayName }: { scope: BrowseScope; displa
         <>
           <ul className="mt-2 divide-y divide-border border-b border-border">
             {shown.map((post) => (
-              <XPostRow key={post.id} post={post} />
+              <XPostRow
+                key={post.id}
+                post={post}
+                save={{
+                  author: scope.kind === "company" ? scope.company.name : scope.person.name,
+                  authorZh: scope.kind === "company" ? scope.company.nameZh : scope.person.nameZh,
+                  handle,
+                  authorHref:
+                    scope.kind === "company"
+                      ? `/?company=${encodeURIComponent(scope.company.slug)}&view=posts`
+                      : `/?person=${encodeURIComponent(scope.person.slug)}&view=posts`,
+                }}
+              />
             ))}
           </ul>
           {filtered.length > shown.length ? (
