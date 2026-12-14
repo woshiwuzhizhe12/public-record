@@ -78895,6 +78895,589 @@
       "dateNote": null,
       "chapters": [],
       "verifiedOn": "2026-12-03"
+    },
+    {
+      "id": "4XjqOxsqjLk",
+      "person": "joe-rogan",
+      "people": [
+        "joe-rogan"
+      ],
+      "title": "Joe Rogan Experience #2586 - Jocko Willink",
+      "channel": "PowerfulJRE",
+      "channelUrl": "https://www.youtube.com/@joerogan",
+      "platform": "youtube",
+      "date": "2026-11-25",
+      "uploadDate": "2026-11-25",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 9055,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [],
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "id": "-V8jDI2-qgw",
+      "person": "joe-rogan",
+      "people": [
+        "joe-rogan"
+      ],
+      "title": "Joe Rogan Experience #2587 - Anthony Kim",
+      "channel": "PowerfulJRE",
+      "channelUrl": "https://www.youtube.com/@joerogan",
+      "platform": "youtube",
+      "date": "2026-11-26",
+      "uploadDate": "2026-11-26",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 7834,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [],
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "id": "cf1n4m2TajQ",
+      "person": "joe-rogan",
+      "people": [
+        "joe-rogan"
+      ],
+      "title": "Joe Rogan Experience #2588 - Deric Poston & Ehsan Ahmad",
+      "channel": "PowerfulJRE",
+      "channelUrl": "https://www.youtube.com/@joerogan",
+      "platform": "youtube",
+      "date": "2026-11-27",
+      "uploadDate": "2026-11-27",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 10380,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [],
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "id": "E9SJdZ-Ke_M",
+      "person": "joe-rogan",
+      "people": [
+        "joe-rogan"
+      ],
+      "title": "Joe Rogan Experience #2589 - Bobby Lee",
+      "channel": "PowerfulJRE",
+      "channelUrl": "https://www.youtube.com/@joerogan",
+      "platform": "youtube",
+      "date": "2026-12-01",
+      "uploadDate": "2026-12-01",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 6448,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [],
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "id": "QE8RUq-qiZI",
+      "person": "joe-rogan",
+      "people": [
+        "joe-rogan"
+      ],
+      "title": "Joe Rogan Experience #2590 - Helen Andrews",
+      "channel": "PowerfulJRE",
+      "channelUrl": "https://www.youtube.com/@joerogan",
+      "platform": "youtube",
+      "date": "2026-12-02",
+      "uploadDate": "2026-12-02",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 9239,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [],
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "id": "69lmLakvDdE",
+      "person": "lex-fridman",
+      "people": [
+        "lex-fridman"
+      ],
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "channel": "Lex Fridman",
+      "channelUrl": "https://www.youtube.com/@lexfridman",
+      "platform": "youtube",
+      "date": "2026-12-01",
+      "uploadDate": "2026-12-01",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 13202,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Introduction"
+        },
+        {
+          "start": 162,
+          "title": "Details of AI swarm attack"
+        },
+        {
+          "start": 1887,
+          "title": "Nightmare scenario for future of AI"
+        },
+        {
+          "start": 3159,
+          "title": "Leaving OpenAI"
+        },
+        {
+          "start": 4083,
+          "title": "AI taking human jobs"
+        },
+        {
+          "start": 4986,
+          "title": "AI creating a permanent dictatorship"
+        },
+        {
+          "start": 5897,
+          "title": "US-China AI race"
+        },
+        {
+          "start": 8116,
+          "title": "Point of no return by 2028"
+        },
+        {
+          "start": 8900,
+          "title": "AI war games"
+        },
+        {
+          "start": 9625,
+          "title": "A crisis of meaning"
+        },
+        {
+          "start": 11219,
+          "title": "Consciousness"
+        },
+        {
+          "start": 11456,
+          "title": "Predicting the future of humanity"
+        },
+        {
+          "start": 12252,
+          "title": "The great filter and alien civilizations"
+        },
+        {
+          "start": 12827,
+          "title": "The nature of good and evil"
+        }
+      ],
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "id": "HjQzONCwp24",
+      "person": "dan-koe",
+      "people": [
+        "dan-koe"
+      ],
+      "title": "The Deep Work Routine That Changed My Life (1 Hour A Day)",
+      "channel": "Dan Koe",
+      "channelUrl": "https://www.youtube.com/@DanKoeTalks",
+      "platform": "youtube",
+      "date": "2026-12-11",
+      "uploadDate": "2026-12-11",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 1710,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [],
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "id": "crEztVjfAPM",
+      "companies": [
+        "amd"
+      ],
+      "person": "lisa-su",
+      "people": [
+        "lisa-su"
+      ],
+      "title": "Advancing AI 2026 | Build What's Next with @AMD",
+      "channel": "AMD",
+      "channelUrl": "https://www.youtube.com/@AMD",
+      "platform": "youtube",
+      "date": "2026-07-23",
+      "uploadDate": "2026-07-23",
+      "dateKind": "stream",
+      "year": 2026,
+      "durationSec": 8031,
+      "topics": [
+        "amd",
+        "ai"
+      ],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Introduction"
+        },
+        {
+          "start": 136,
+          "title": "Welcome & Opening Keynote: Dr. Lisa Su, Chair and CEO, AMD"
+        },
+        {
+          "start": 1291,
+          "title": "Anthropic Partnership: Tom Brown, Co-founder & Chief Compute Officer, Anthropic"
+        },
+        {
+          "start": 1847,
+          "title": "OpenAI Partnership: Sachin Katti, Head of Infrastructure, OpenAI"
+        },
+        {
+          "start": 3094,
+          "title": "Meta AI Infrastructure: Santosh Janardhan, Head of Infrastructure, Meta"
+        },
+        {
+          "start": 3715,
+          "title": "Cerebras Systems: Andrew Feldman, Co-founder & CEO, Cerebras"
+        },
+        {
+          "start": 4010,
+          "title": "ROCm Software Platform: Vamsi Boppana, Senior Vice President, AI, AMD"
+        },
+        {
+          "start": 4719,
+          "title": "Phillipe Tillet,  Member of technical staff, Open AI"
+        },
+        {
+          "start": 5262,
+          "title": "Enterprise AI Infrastructure: Dan McNamara, Senior Vice President & General Manager, Compute and Enterprise AI, AMD"
+        },
+        {
+          "start": 5936,
+          "title": "Jeremy Legg, Chief Technology officer, AT&T"
+        },
+        {
+          "start": 6327,
+          "title": "Jack Huynh, SVP & GM, Computing & Graphics, AMD"
+        },
+        {
+          "start": 6850,
+          "title": "Cisco Partnership: Jeetu Patel, President & Chief Product Officer, Cisco"
+        },
+        {
+          "start": 7626,
+          "title": "Closing Keynote & Future Vision: Dr. Lisa Su"
+        }
+      ],
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "id": "SYRunzR9fbk",
+      "person": "peter-thiel",
+      "people": [
+        "peter-thiel"
+      ],
+      "title": "Peter Thiel: The Coming Collapse No One Is Prepared For",
+      "channel": "All-In Podcast",
+      "channelUrl": "https://www.youtube.com/@allin",
+      "platform": "youtube",
+      "date": "2024-09-13",
+      "uploadDate": "2024-09-13",
+      "dateKind": "upload",
+      "year": 2024,
+      "durationSec": 2733,
+      "topics": [],
+      "format": "podcast",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 0,
+          "title": "The Besties intro Peter Thiel"
+        },
+        {
+          "start": 63,
+          "title": "Why he's not financially participating in the 2024 election"
+        },
+        {
+          "start": 413,
+          "title": "US relationship with China, is defending Taiwan worth risking WW3?"
+        },
+        {
+          "start": 998,
+          "title": "State of AI: Similar to the internet in 1999"
+        },
+        {
+          "start": 1443,
+          "title": "Innovation stagnation in the US"
+        },
+        {
+          "start": 1782,
+          "title": "Thoughts on the current state of the US economy"
+        },
+        {
+          "start": 1970,
+          "title": "The higher education bubble"
+        },
+        {
+          "start": 2349,
+          "title": "Who will win AI, Nvidia's monopoly position going forward"
+        }
+      ],
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "id": "JtqP8AufO64",
+      "person": "elon-musk",
+      "people": [
+        "elon-musk"
+      ],
+      "title": "The Singularity is Here with Elon Musk",
+      "channel": "Tim Pool Show",
+      "channelUrl": "https://www.youtube.com/@timpool",
+      "platform": "youtube",
+      "date": "2026-12-06",
+      "uploadDate": "2026-12-06",
+      "dateKind": "stream",
+      "year": 2026,
+      "durationSec": 5642,
+      "topics": [
+        "tesla",
+        "spacex",
+        "ai",
+        "x",
+        "neuralink",
+        "boring",
+        "politics",
+        "society"
+      ],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "YouTube marks this as a premiere on December 6, 2026. The date shown is that premiere day.",
+        "zh": "YouTube 将这条标为 2026 年 12 月 6 日的首播。显示的日期是首播日。"
+      },
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro: Elon Musk and the threat of AI"
+        },
+        {
+          "start": 300,
+          "title": "The world is about to change dramatically"
+        },
+        {
+          "start": 540,
+          "title": "The end of human labor and the rise of humanoid robots"
+        },
+        {
+          "start": 780,
+          "title": "Elon Musk: “We’re in the singularity”"
+        },
+        {
+          "start": 960,
+          "title": "Simulation theory, Neuralink and uploading consciousness"
+        },
+        {
+          "start": 1380,
+          "title": "The age of abundance and misconceptions about wealth"
+        },
+        {
+          "start": 1980,
+          "title": "Population collapse and why America is basically empty"
+        },
+        {
+          "start": 2400,
+          "title": "Universal High Income and the future of work"
+        },
+        {
+          "start": 3360,
+          "title": "The problem with democracy"
+        },
+        {
+          "start": 3540,
+          "title": "DOGE, “magic money computers” and government fraud"
+        },
+        {
+          "start": 4320,
+          "title": "Curing aging and colonizing Mars"
+        },
+        {
+          "start": 4860,
+          "title": "“Universal Epic Income” within five to ten years"
+        }
+      ],
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "id": "Kktq0WqEH18",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun: TRON’s Next Moves and Crypto’s Great Convergence with Felix Fan (Trust Wallet)",
+      "channel": "Binance",
+      "channelUrl": "https://www.youtube.com/@BinanceYoutube",
+      "platform": "youtube",
+      "date": "2026-12-01",
+      "uploadDate": "2026-12-01",
+      "dateKind": "upload",
+      "year": 2026,
+      "durationSec": 1501,
+      "topics": [],
+      "format": "interview",
+      "sourceKind": "original",
+      "dateNote": null,
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Welcome: Justin Sun, Felix Fan, and Aaron Arnold"
+        },
+        {
+          "start": 44,
+          "title": "Justin’s priorities: stablecoins, tokenized stocks, and AI"
+        },
+        {
+          "start": 223,
+          "title": "Justin Sun on his offer to buy FTX"
+        },
+        {
+          "start": 307,
+          "title": "Exchanges vs. wallets: why choose self-custody?"
+        },
+        {
+          "start": 408,
+          "title": "Should blockchain infrastructure become invisible?"
+        },
+        {
+          "start": 482,
+          "title": "Stablecoins as everyday money in emerging markets"
+        },
+        {
+          "start": 666,
+          "title": "Wall Street tokenization and the future of self-custody"
+        },
+        {
+          "start": 741,
+          "title": "AI agents, wallet permissions, and user control"
+        },
+        {
+          "start": 875,
+          "title": "TRON’s role in AI-agent payments and cross-chain activity"
+        },
+        {
+          "start": 1045,
+          "title": "Building a sustainable self-custody wallet business"
+        },
+        {
+          "start": 1174,
+          "title": "How blockchain networks stay relevant beyond cheap transfers"
+        },
+        {
+          "start": 1368,
+          "title": "Felix’s outlook: AI terminals and social wallets"
+        },
+        {
+          "start": 1445,
+          "title": "Justin’s outlook: tokenized stocks and AI applications"
+        },
+        {
+          "start": 1486,
+          "title": "Closing remarks"
+        }
+      ],
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "id": "vvffxR49B3E",
+      "person": "justin-sun",
+      "people": [
+        "justin-sun"
+      ],
+      "title": "Justin Sun: Connecting Global Finance Through TRON | Hong Kong Digital Asset Summit 2026",
+      "channel": "Cosmoverse",
+      "channelUrl": "https://www.youtube.com/@cosmoverseHQ",
+      "platform": "youtube",
+      "date": "2026-11-06",
+      "uploadDate": "2026-11-23",
+      "dateKind": "event",
+      "year": 2026,
+      "durationSec": 1207,
+      "topics": [],
+      "format": "keynote",
+      "sourceKind": "original",
+      "dateNote": {
+        "en": "The publisher’s description says this keynote was recorded on November 6, 2026 at the Grand Hyatt Hong Kong. YouTube lists the upload as November 23, 2026.",
+        "zh": "发布者简介写明这场主题演讲录于 2026 年 11 月 6 日，地点是香港君悦酒店。YouTube 显示的上传日是 2026 年 11 月 23 日。"
+      },
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Introduction"
+        },
+        {
+          "start": 75,
+          "title": "TRON in Q4 2026"
+        },
+        {
+          "start": 154,
+          "title": "TRON network numbers"
+        },
+        {
+          "start": 227,
+          "title": "The staked TRX ETF"
+        },
+        {
+          "start": 336,
+          "title": "S&P Pantera Digital Asset Index"
+        },
+        {
+          "start": 414,
+          "title": "Protocol revenue"
+        },
+        {
+          "start": 537,
+          "title": "Regulated access in the US"
+        },
+        {
+          "start": 662,
+          "title": "Tokenized real-world assets"
+        },
+        {
+          "start": 710,
+          "title": "AI agents and agentic payments"
+        },
+        {
+          "start": 840,
+          "title": "Post-quantum readiness"
+        },
+        {
+          "start": 1030,
+          "title": "The Justin Sun Prize"
+        },
+        {
+          "start": 1178,
+          "title": "Closing"
+        }
+      ],
+      "verifiedOn": "2026-12-14"
     }
   ]
 }

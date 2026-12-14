@@ -26,6 +26,10 @@ const EXPECTED_COUNTS: Record<(typeof LONGFORM_AUTHOR_ORDER)[number], number> = 
   ItsKieranDrew: 25,
   ChrisWillx: 25,
   stijnnoorman: 24,
+  fortelabs: 13,
+  AlinDragu: 23,
+  danhockenmaier: 4,
+  jayclouse: 3,
 };
 
 const OMITTED = [
@@ -81,13 +85,13 @@ describe("longform collection", () => {
   const file = readFile();
   const posts = file.authors.flatMap((author) => author.posts.map((item) => ({ author, item })));
 
-  it("keeps the seven primary authors, in order, with no view floor and no Chinese names", () => {
+  it("keeps the eleven authors, in order, with no view floor and no Chinese names", () => {
     assert.equal(file.collectionId, "longform-by-author");
     assert.equal(file.viewFloor, null);
     assert.equal(file.visibleCharsMin, 500);
     assert.equal(file.metric, "publicMetrics.impression_count");
-    assert.equal(file.authorCount, 7);
-    assert.equal(file.postCount, 222);
+    assert.equal(file.authorCount, 11);
+    assert.equal(file.postCount, 265);
     assert.deepEqual(
       file.authors.map((author) => author.handle),
       [...LONGFORM_AUTHOR_ORDER],
@@ -108,13 +112,17 @@ describe("longform collection", () => {
       "Kieran Drew",
       "Chris Williamson",
       "Stijn Noorman",
+      "Tiago Forte",
+      "Alin Dragu",
+      "Dan Hockenmaier",
+      "Jay Clouse",
     ]);
   });
 
   it("sorts each author by saved views and keeps the higher-view copy of each repeated essay", () => {
-    assert.equal(posts.length, 222);
+    assert.equal(posts.length, 265);
     const ids = new Set(posts.map((row) => row.item.id));
-    assert.equal(ids.size, 222);
+    assert.equal(ids.size, 265);
     for (const author of file.authors) {
       assert.equal(author.posts.length, EXPECTED_COUNTS[author.handle as keyof typeof EXPECTED_COUNTS]);
       assert.equal(author.xProfile, `https://x.com/${author.handle}`);
@@ -169,8 +177,8 @@ describe("longform collection", () => {
       return new Response(body, { status: 200, headers: { "content-type": "application/json" } });
     }, "/public-record");
     assert.deepEqual(requested, ["/public-record/x-posts/longform-by-author.json"]);
-    assert.equal(loaded.authors.length, 7);
-    assert.equal(loaded.postCount, 222);
+    assert.equal(loaded.authors.length, 11);
+    assert.equal(loaded.postCount, 265);
     assert.equal(longformUrl("/public-record"), "/public-record/x-posts/longform-by-author.json");
     assert.equal(longformUrl(""), "/x-posts/longform-by-author.json");
     assert.equal(longformAuthorId("sahil-bloom"), "longform-sahil-bloom");

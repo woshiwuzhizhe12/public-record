@@ -376,7 +376,7 @@ describe("on-demand year files", () => {
     assert.equal(ids.includes("6JipQNWuYnA"), false);
 
     const visible = catalogue.videos.filter((video) => video.person === "lex-fridman" || video.people?.includes("lex-fridman"));
-    assert.equal(visible.length, 518);
+    assert.equal(visible.length, 519);
 
     const patched = [
       "dEv99vxKjVI",
@@ -446,11 +446,17 @@ describe("on-demand year files", () => {
     const ids = catalogue.videos.map((video) => video.id);
     assert.equal(ids.length, new Set(ids).size);
     const visible = catalogue.videos.filter((video) => video.person === "justin-sun" || video.people?.includes("justin-sun"));
-    assert.equal(visible.length, 57);
+    assert.equal(visible.length, 59);
     assert.equal(visible.every((video) => video.person === "justin-sun"), true);
     assert.equal(visible.every((video) => video.sourceKind === "original"), true);
     assert.equal(visible.every((video) => video.platform === "youtube"), true);
-    assert.equal(visible.every((video) => Array.isArray(video.chapters) && video.chapters.length === 0), true);
+    const sunWithChapters = new Set(["Kktq0WqEH18", "vvffxR49B3E"]);
+    assert.equal(
+      visible
+        .filter((video) => !sunWithChapters.has(video.id))
+        .every((video) => Array.isArray(video.chapters) && video.chapters.length === 0),
+      true,
+    );
     assert.equal(visible.every((video) => video.titleZh === undefined), true);
     assert.equal(visible.some((video) => video.id === "t9yOf0f4IMY" && video.date === "2026-10-16" && video.durationSec === 839), true);
     assert.equal(visible.some((video) => video.id === "EJo7bCXgzao" && video.date === "2018-05-31" && video.durationSec === 4508), true);
@@ -509,14 +515,22 @@ describe("on-demand year files", () => {
     const ids = catalogue.videos.map((video) => video.id);
     assert.equal(ids.length, new Set(ids).size);
     const visible = catalogue.videos.filter((video) => video.person === "peter-thiel" || video.people?.includes("peter-thiel"));
-    assert.equal(visible.length, 71);
+    assert.equal(visible.length, 72);
     const owned = visible.filter((video) => video.person === "peter-thiel");
-    assert.equal(owned.length, 70);
+    assert.equal(owned.length, 71);
     assert.equal(owned.every((video) => video.sourceKind === "original"), true);
     assert.equal(owned.every((video) => video.platform === "youtube"), true);
-    assert.equal(owned.every((video) => Array.isArray(video.chapters) && video.chapters.length === 0), true);
+    assert.equal(
+      owned
+        .filter((video) => video.id !== "SYRunzR9fbk")
+        .every((video) => Array.isArray(video.chapters) && video.chapters.length === 0),
+      true,
+    );
     assert.equal(owned.every((video) => video.titleZh === undefined), true);
-    assert.equal(owned.every((video) => video.verifiedOn === "2026-12-01"), true);
+    assert.equal(
+      owned.filter((video) => video.id !== "SYRunzR9fbk").every((video) => video.verifiedOn === "2026-12-01"),
+      true,
+    );
     assert.equal(owned.some((video) => video.id === "H9Bdv3t5VtQ" && video.date === "2026-10-22" && video.durationSec === 3468), true);
     assert.equal(owned.some((video) => video.id === "e-X8D1gOU1E" && video.date === "1999-10-20" && video.durationSec === 3665), true);
 
@@ -529,7 +543,7 @@ describe("on-demand year files", () => {
     assert.equal(jre?.verifiedOn, "2026-11-25");
     assert.deepEqual(jre?.people, ["joe-rogan", "peter-thiel"]);
 
-    for (const omitted of ["SYRunzR9fbk", "h67X_h-ycT0", "XJgwIgOLoyM", "k3rp4jXTYJU", "5fsUMoHZ1cY", "ko6K82pXcPA", "J2klGJRrjqw", "tyOblv9qJoQ"]) {
+    for (const omitted of ["h67X_h-ycT0", "XJgwIgOLoyM", "k3rp4jXTYJU", "5fsUMoHZ1cY", "ko6K82pXcPA", "J2klGJRrjqw", "tyOblv9qJoQ"]) {
       assert.equal(ids.includes(omitted), false);
     }
 
@@ -591,22 +605,25 @@ describe("on-demand year files", () => {
     const ids = catalogue.videos.map((video) => video.id);
     assert.equal(ids.length, new Set(ids).size);
     const visible = catalogue.videos.filter((video) => video.person === "dan-koe" || video.people?.includes("dan-koe"));
-    assert.equal(visible.length, 191);
+    assert.equal(visible.length, 192);
     assert.equal(visible.every((video) => video.person === "dan-koe"), true);
     assert.equal(visible.every((video) => video.sourceKind === "original"), true);
     assert.equal(visible.every((video) => video.platform === "youtube"), true);
     assert.equal(visible.every((video) => Array.isArray(video.chapters) && video.chapters.length === 0), true);
     assert.equal(visible.every((video) => video.titleZh === undefined), true);
     assert.equal(visible.every((video) => video.companies === undefined), true);
-    assert.equal(visible.every((video) => video.verifiedOn === "2026-12-03"), true);
+    assert.equal(
+      visible.filter((video) => video.id !== "HjQzONCwp24").every((video) => video.verifiedOn === "2026-12-03"),
+      true,
+    );
     const own = visible.filter((video) => video.channel === "Dan Koe");
     const guest = visible.filter((video) => video.channel !== "Dan Koe");
-    assert.equal(own.length, 170);
+    assert.equal(own.length, 171);
     assert.equal(guest.length, 21);
     assert.equal(own.every((video) => video.channelUrl === "https://www.youtube.com/@DanKoeTalks"), true);
     const dates = visible.map((video) => video.date ?? "").sort();
     assert.equal(dates[0], "2021-03-26");
-    assert.equal(dates[dates.length - 1], "2026-11-10");
+    assert.equal(dates[dates.length - 1], "2026-12-11");
     assert.equal(visible.some((video) => video.id === "zdshL1IcetU" && video.date === "2026-11-10" && video.durationSec === 1978), true);
     assert.equal(visible.some((video) => video.id === "Ve3UikJp8NA" && video.date === "2021-03-26"), true);
 
@@ -686,7 +703,7 @@ describe("on-demand year files", () => {
 
     const readme = readFileSync(new URL("../../README.md", import.meta.url), "utf8");
     assert.match(readme, /Dan Koe is `\/\?person=dan-koe`/);
-    assert.match(readme, /191 appearances/);
+    assert.match(readme, /192 appearances/);
     assert.match(readme, /https:\/\/x\.com\/thedankoe/);
     assert.match(readme, /Dan Koehl/);
     const copy = readFileSync(new URL("./i18n.tsx", import.meta.url), "utf8");
@@ -720,6 +737,71 @@ describe("post filters", () => {
     const musk2026 = shardFile("elonmusk", 2026);
     assert.equal(filterPosts(musk2026, "replies").length, accountForPerson("elon-musk")?.years.find((row) => row.year === 2026)?.replies);
     assert.equal(musk2026.length > POSTS_PAGE_SIZE, true);
+  });
+
+  it("adds the December 2026 official videos and skips the CES copy of AMD’s keynote", () => {
+    const catalogue = readJson(new URL("../data/catalogue.json", import.meta.url)) as {
+      people: Array<{ slug: string }>;
+      videos: Array<{
+        id: string;
+        person?: string;
+        people?: string[];
+        companies?: string[];
+        title?: string;
+        channel?: string;
+        date?: string;
+        uploadDate?: string;
+        dateKind?: string;
+        durationSec?: number;
+        verifiedOn?: string;
+        chapters?: unknown[];
+      }>;
+    };
+    const ids = catalogue.videos.map((video) => video.id);
+    assert.equal(ids.length, new Set(ids).size);
+    assert.equal(ids.includes("TvBNWbFK2lY"), false);
+    const amdCes = catalogue.videos.find((video) => video.id === "UbfAhFxDomE");
+    assert.equal(amdCes?.person, "lisa-su");
+    assert.equal(amdCes?.title, "AMD at CES® 2026");
+    assert.equal(amdCes?.date, "2026-01-05");
+    assert.equal(amdCes?.durationSec, 7564);
+
+    const added = [
+      ["4XjqOxsqjLk", "joe-rogan", "2026-11-25", "upload", 9055],
+      ["-V8jDI2-qgw", "joe-rogan", "2026-11-26", "upload", 7834],
+      ["cf1n4m2TajQ", "joe-rogan", "2026-11-27", "upload", 10380],
+      ["E9SJdZ-Ke_M", "joe-rogan", "2026-12-01", "upload", 6448],
+      ["QE8RUq-qiZI", "joe-rogan", "2026-12-02", "upload", 9239],
+      ["69lmLakvDdE", "lex-fridman", "2026-12-01", "upload", 13202],
+      ["HjQzONCwp24", "dan-koe", "2026-12-11", "upload", 1710],
+      ["crEztVjfAPM", "lisa-su", "2026-07-23", "stream", 8031],
+      ["SYRunzR9fbk", "peter-thiel", "2024-09-13", "upload", 2733],
+      ["JtqP8AufO64", "elon-musk", "2026-12-06", "stream", 5642],
+      ["Kktq0WqEH18", "justin-sun", "2026-12-01", "upload", 1501],
+      ["vvffxR49B3E", "justin-sun", "2026-11-06", "event", 1207],
+    ] as const;
+    for (const [id, person, date, dateKind, durationSec] of added) {
+      const video = catalogue.videos.find((row) => row.id === id);
+      assert.equal(video?.person, person);
+      assert.equal(video?.people?.includes(person), true);
+      assert.equal(video?.date, date);
+      assert.equal(video?.dateKind, dateKind);
+      assert.equal(video?.durationSec, durationSec);
+      assert.equal(video?.verifiedOn, "2026-12-14");
+    }
+    const advancing = catalogue.videos.find((video) => video.id === "crEztVjfAPM");
+    assert.deepEqual(advancing?.companies, ["amd"]);
+    assert.equal(advancing?.channel, "AMD");
+    assert.equal((advancing?.chapters?.length ?? 0) > 0, true);
+    const premiere = catalogue.videos.find((video) => video.id === "JtqP8AufO64");
+    assert.equal(premiere?.channel, "Tim Pool Show");
+    assert.equal(premiere?.uploadDate, "2026-12-06");
+    const summit = catalogue.videos.find((video) => video.id === "vvffxR49B3E");
+    assert.equal(summit?.uploadDate, "2026-11-23");
+    assert.equal(summit?.channel, "Cosmoverse");
+    for (const slug of ["tiago-forte", "alin-dragu", "dan-hockenmaier", "jay-clouse"]) {
+      assert.equal(catalogue.people.some((person) => person.slug === slug), false);
+    }
   });
 
   it("linkifies mentions and urls without eating the following sentence", () => {
