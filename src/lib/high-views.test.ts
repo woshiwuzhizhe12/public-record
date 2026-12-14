@@ -407,24 +407,28 @@ describe("high views plus long essays", () => {
   };
   const merged = mergeHighViewPosts(floor.posts, highViewPostsFromLongform(essays.authors));
   const expected: Record<string, number> = {
-    ChrisWillx: 25,
-    ItsKieranDrew: 25,
-    JensenHuang: 5,
-    Nicolascole77: 50,
-    SahilBloom: 21,
-    SpaceX: 1,
-    Tesla: 1,
-    Tim_Denning: 52,
-    dickiebush: 25,
-    elonmusk: 18,
-    stijnnoorman: 24,
     thedankoe: 13,
+    elonmusk: 18,
+    JensenHuang: 5,
+    Tesla: 1,
+    SpaceX: 1,
+    SahilBloom: 21,
+    Tim_Denning: 52,
+    stijnnoorman: 24,
+    danhockenmaier: 4,
+    dickiebush: 25,
+    ChrisWillx: 25,
+    Nicolascole77: 50,
+    fortelabs: 13,
+    AlinDragu: 23,
+    ItsKieranDrew: 25,
+    jayclouse: 3,
   };
 
-  it("lists the 38 floor posts plus all 222 essays, deduped by post id", () => {
+  it("lists the 38 floor posts plus all 265 essays, deduped by post id", () => {
     assert.equal(floor.posts.length, 38);
-    assert.equal(essays.authors.reduce((sum, author) => sum + author.posts.length, 0), 222);
-    assert.equal(merged.length, 260);
+    assert.equal(essays.authors.reduce((sum, author) => sum + author.posts.length, 0), 265);
+    assert.equal(merged.length, 303);
     const counts: Record<string, number> = {};
     for (const post of merged) counts[post.handle] = (counts[post.handle] ?? 0) + 1;
     assert.deepEqual(counts, expected);
@@ -432,7 +436,7 @@ describe("high views plus long essays", () => {
     assert.equal(merged[0]?.handle, "thedankoe");
     const floorIds = new Set(floor.posts.map((post) => post.id));
     const essayIds = essays.authors.flatMap((author) => author.posts.map((post) => post.id));
-    assert.equal(new Set(essayIds).size, 222);
+    assert.equal(new Set(essayIds).size, 265);
     assert.equal(essayIds.every((id) => merged.some((post) => post.id === id)), true);
     assert.equal(floor.posts.every((post) => merged.some((item) => item.id === post.id)), true);
     const overlap = essayIds.filter((id) => floorIds.has(id));
