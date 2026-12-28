@@ -423,12 +423,15 @@ describe("high views plus long essays", () => {
     AlinDragu: 23,
     ItsKieranDrew: 25,
     jayclouse: 3,
+    TaylinSimmonds: 12,
+    waronweakness: 7,
+    EdLatimore: 22,
   };
 
-  it("lists the 38 floor posts plus all 265 essays, deduped by post id", () => {
+  it("lists the 38 floor posts plus all 306 essays, deduped by post id", () => {
     assert.equal(floor.posts.length, 38);
-    assert.equal(essays.authors.reduce((sum, author) => sum + author.posts.length, 0), 265);
-    assert.equal(merged.length, 303);
+    assert.equal(essays.authors.reduce((sum, author) => sum + author.posts.length, 0), 306);
+    assert.equal(merged.length, 344);
     const counts: Record<string, number> = {};
     for (const post of merged) counts[post.handle] = (counts[post.handle] ?? 0) + 1;
     assert.deepEqual(counts, expected);
@@ -436,7 +439,7 @@ describe("high views plus long essays", () => {
     assert.equal(merged[0]?.handle, "thedankoe");
     const floorIds = new Set(floor.posts.map((post) => post.id));
     const essayIds = essays.authors.flatMap((author) => author.posts.map((post) => post.id));
-    assert.equal(new Set(essayIds).size, 265);
+    assert.equal(new Set(essayIds).size, 306);
     assert.equal(essayIds.every((id) => merged.some((post) => post.id === id)), true);
     assert.equal(floor.posts.every((post) => merged.some((item) => item.id === post.id)), true);
     const overlap = essayIds.filter((id) => floorIds.has(id));

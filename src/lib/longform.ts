@@ -18,6 +18,9 @@ export const LONGFORM_AUTHOR_ORDER = [
   "AlinDragu",
   "danhockenmaier",
   "jayclouse",
+  "TaylinSimmonds",
+  "waronweakness",
+  "EdLatimore",
 ] as const;
 
 export type LongformPost = XPost & {
